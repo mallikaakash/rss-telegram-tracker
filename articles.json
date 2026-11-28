@@ -109240,5 +109240,18 @@
    "Release: datasette-mcp 0.4 Simon Willison’s Weblog Newsletter Sponsored by: Greptile — Review code faster with Greptile’s new PR inbox. It puts everything you need to understand a change and merge it on one screen. Try it for free 27th November 2026 Release datasette-mcp 0.4 — Adds a /-/mcp MCP server to any Datasette instance Fixed for compatibility with Datasette 1.0a44 ."
   ],
   "published_on": "2026-11-27"
+ },
+ "e5aa967d6a6dc599": {
+  "feed": "Technica",
+  "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+  "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+  "date": "2026-11-28",
+  "tier": "low_priority",
+  "why": "This is a consumer hardware review of an e-reader, completely unrelated to ML, backend systems, or engineering deep-dives.",
+  "points": [
+   "Amazon's 2026 Kindle line brings back page-turn buttons but introduces noticeable price hikes across models."
+  ],
+  "published_on": "2026-11-28",
+  "reject_reason": "off_topic"
  }
 }
