@@ -8381,5 +8381,16 @@
   "why": "",
   "points": [],
   "published_on": "2026-11-24"
+ },
+ "111c87c66e693918": {
+  "url": "https://dangxingyu.github.io/blog/t3.html",
+  "title": "Training-Time Testing",
+  "domain": "dangxingyu.github.io",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-11-28",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-12"
  }
 }
