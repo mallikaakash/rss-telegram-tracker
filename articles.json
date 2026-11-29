@@ -109253,5 +109253,29 @@
   ],
   "published_on": "2026-11-28",
   "reject_reason": "off_topic"
+ },
+ "8b6b82f76dc9d661": {
+  "feed": "Simon Willison",
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "date": "2026-11-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive."
+  ],
+  "published_on": "2026-11-28"
+ },
+ "03ae51522c063f07": {
+  "feed": "Simon Willison",
+  "title": "datasette-charts-pie 0.1a0",
+  "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+  "date": "2026-11-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization"
+  ],
+  "published_on": "2026-11-28"
  }
 }
