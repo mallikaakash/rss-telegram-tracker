@@ -8392,5 +8392,27 @@
   "why": "",
   "points": [],
   "published_on": "2026-11-12"
+ },
+ "bb1e67336df2399c": {
+  "url": "https://dev.to/andrewrober/what-earns-a-phrase-its-own-token-pretraining-34-transformers-to-fix-superword-tokenization-cgj",
+  "title": "What Earns a Phrase Its Own Token? Pretraining 34 Transformers to Fix Superword Tokenization - DEV Community",
+  "domain": "dev.to",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-11-30",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-24"
+ },
+ "99992230f7b8df91": {
+  "url": "https://everettlacey.com/dgx-spark-snapshot-restore/",
+  "title": "vLLM cold start from 272 s to 32 s with CRIU and cuda-checkpoint · Everett Lacey",
+  "domain": "everettlacey.com",
+  "query": "A deep technical postmortem or war story about running large-scale GPU training or inference infrastructure in production, from a small team or individual, not a big lab's PR blog.",
+  "date": "2026-11-30",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-01"
  }
 }
