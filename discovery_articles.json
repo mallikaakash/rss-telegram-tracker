@@ -8414,5 +8414,38 @@
   "why": "",
   "points": [],
   "published_on": "2026-11-01"
+ },
+ "94e65c5219e1cb6e": {
+  "url": "https://www.radicalnumerics.ai/blog/geometric-imprinting-pretraining",
+  "title": "Geometric imprinting in pretraining — Radical Numerics",
+  "domain": "radicalnumerics.ai",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-02",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-26"
+ },
+ "9ae1b1955369abba": {
+  "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+  "title": "\n            \n            Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips\n            \n            \n            - Google Developers Blog\n            \n        ",
+  "domain": "developers.googleblog.com",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-02",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-30"
+ },
+ "1ac35ff6343f1914": {
+  "url": "https://www.falcary.com/blogs/distributed-training/",
+  "title": "Distributed LLM Training: Sharding, Collectives, and Parallelism | Chaoran Feng",
+  "domain": "falcary.com",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-02",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-10-12"
  }
 }
