@@ -109349,5 +109349,323 @@
    "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods."
   ],
   "published_on": "2026-11-28"
+ },
+ "41fa86c547d2d1f9": {
+  "feed": "Technica",
+  "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+  "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+  "date": "2026-12-01",
+  "tier": "low_priority",
+  "why": "Covers enterprise IT virtualization migration rather than ML engineering or distributed systems.",
+  "points": [
+   "Romanoff Renovations cut IT costs by 40% migrating from VMware to Microsoft Hyper-V."
+  ],
+  "published_on": "2026-11-30",
+  "reject_reason": "off_topic"
+ },
+ "ea67f2ffed49b156": {
+  "feed": "Google Research",
+  "title": "Bringing climate risk into focus with GenFocal",
+  "link": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+  "date": "2026-12-01",
+  "tier": "low_priority",
+  "why": "A high-level climate research announcement lacking ML architectural or systems depth.",
+  "points": [
+   "Google Research introduced GenFocal for downscaling climate risk models, but the post provides minimal technical detail."
+  ],
+  "published_on": "2026-11-30",
+  "reject_reason": "shallow"
+ },
+ "5dd4e1786e715b0a": {
+  "feed": "Microsoft Research",
+  "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+  "link": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+  "date": "2026-12-01",
+  "tier": "must_read",
+  "why": "Directly impacts LLM post-training evaluation by showing standard machine unlearning methods catastrophically fail under adversarial testing.",
+  "points": [
+   "Evaluated six popular unlearning methods on Llama-3.2-3B-Instruct using the synthetic TOFU benchmark.",
+   "Methods with top forgetting scores still leaked targeted facts under 72.8% to 84.3% of adversarial prompt attacks (vs. 87.5% baseline unlearned rate).",
+   "Cross-lingual queries leaked far less (approx. 3%), showing standard single-language clean benchmarks create a false sense of erasure."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "81a28f9a8320c6a4": {
+  "feed": "Apple ML Research",
+  "title": "Do Multimodal Models Imagine Electric Sheep?",
+  "link": "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "Provides compelling mechanistic insight into how fine-tuned VLMs represent intermediate spatial world states during multi-step reasoning.",
+  "points": [
+   "Fine-tuned Qwen3.5 VLM on 12 spatial reasoning tasks predicting open-loop action sequences.",
+   "Proves model activations after action execution encode internal visual representations of changing state (e.g. sokoban, 3D rotation)."
+  ],
+  "published_on": "2026-11-11"
+ },
+ "56ed04547c658dca": {
+  "feed": "OpenAI News",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "link": "https://openai.com/business/customer-stories/netomi-2026",
+  "date": "2026-12-01",
+  "tier": "low_priority",
+  "why": "Enterprise marketing case study for a startup using OpenAI APIs.",
+  "points": [
+   "Netomi built an Agentic Digital Experience studio using OpenAI models to personalize web sessions."
+  ],
+  "published_on": "2026-11-30",
+  "reject_reason": "marketing"
+ },
+ "e093bb0035b60f22": {
+  "feed": "Hugging Face Blog",
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "Offers useful industry benchmarking on open-weight LLM adoption and ecosystem momentum.",
+  "points": [
+   "Qwen3.8-27B hit 13,000 likes in month one, the fastest in Hugging Face history.",
+   "Open models currently trail proprietary frontiers by only a few months at roughly 10% of the cost.",
+   "Robotics and evaluation datasets on HF grew 15x year-over-year."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "152ff8aa6364d5fa": {
+  "feed": "CMU ML Blog",
+  "title": "Predicting Alignment Generalization with Value Representations",
+  "link": "https://blog.ml.cmu.edu/2026/11/30/predicting-alignment-generalization-with-value-representations/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "Relevant to post-training alignment side effects, explaining unintended out-of-distribution model behaviors.",
+  "points": [
+   "Alignment training targeting narrow prosocial traits causes unintended generalization like sycophancy or emotional instability.",
+   "Advocates modeling internal value representations to bridge the gap between model specifications and actual outputs."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "2c22c277e8043683": {
+  "feed": "MIT News (AI)",
+  "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+  "link": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+  "date": "2026-12-01",
+  "tier": "low_priority",
+  "why": "High-level policy discussion on government science initiatives without technical substance.",
+  "points": [
+   "DOE Under Secretary Darío Gil discussed the Genesis Mission and open-source models for national science challenges."
+  ],
+  "published_on": "2026-11-30",
+  "reject_reason": "off_topic"
+ },
+ "fc5f805c35b9ff79": {
+  "feed": "Interconnects (Nathan Lambert)",
+  "title": "My recent talks on the state of post-training & open models",
+  "link": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+  "date": "2026-12-01",
+  "tier": "must_read",
+  "why": "Essential viewing for LLM training practitioners covering the exact frontier challenges of RLVR, post-training, and scaling laws.",
+  "points": [
+   "Breaks down post-training's shift over 18 months into the primary capability lever of frontier models.",
+   "Highlights open frontiers: reasoning efficiency in RL, multi-agent scaling laws, and scalable open-source RL environments.",
+   "Examines the economic realities of running open-model post-training and inference services."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "1896c9221e1d7fab": {
+  "feed": "Simon Willison",
+  "title": "Week Progress",
+  "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+  "date": "2026-12-01",
+  "tier": "low_priority",
+  "why": "Personal mini-utility for tracking Anthropic API rate limit reset schedules.",
+  "points": [
+   "A custom HTML/JS widget to align weekly Anthropic quota percentages with elapsed time."
+  ],
+  "published_on": "2026-11-30",
+  "reject_reason": "shallow"
+ },
+ "58f18bd6d8d3c99c": {
+  "feed": "Netflix TechBlog",
+  "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+  "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+  "date": "2026-12-01",
+  "tier": "must_read",
+  "why": "A masterclass engineering deep-dive from Netflix on deploying custom video models in production pipelines.",
+  "points": [
+   "Built GlowNet to convert compressed 8-bit SDR video into uncompressed 16-bit 4K scene-referred HDR in the ACES pipeline.",
+   "Solves bit-depth expansion, color gamut widening, and dynamic range recovery rather than just spatial super-resolution.",
+   "Designed specifically to provide downstream colorists with high-latitude assets suitable for studio post-production grading."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "f45aaf2f41d4c107": {
+  "feed": "ClickHouse",
+  "title": "ClickHouse announcements at AWS re:Invent 2026",
+  "link": "https://clickhouse.com/blog/aws-reinvent-2026",
+  "date": "2026-12-01",
+  "tier": "low_priority",
+  "why": "Re:Invent corporate partnership announcements and booth marketing.",
+  "points": [
+   "ClickHouse announced expanded partnerships with AWS Bedrock and participation in AWS Semantic Layer cohorts."
+  ],
+  "published_on": "2026-11-30",
+  "reject_reason": "marketing"
+ },
+ "608f61182dc53a3c": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+  "link": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+  "date": "2026-12-01",
+  "tier": "must_read",
+  "why": "Directly covers end-to-end post-training and reinforcement learning workflows for VLMs using NeMo RL.",
+  "points": [
+   "Details post-training NVIDIA Nemotron 3.5 Super VL specifically for autonomous browser and computer-use tasks.",
+   "Combines NeMo Gym environments with NeMo RL algorithms to align multimodal models to UI interaction sequences.",
+   "Demonstrates concrete evaluation methods to detect behavioral shifts after RL tuning."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "5088db579484b243": {
+  "feed": "Technica",
+  "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+  "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+  "date": "2026-12-01",
+  "tier": "low_priority",
+  "why": "Gaming industry news about Steam submission backlogs caused by AI assets.",
+  "points": [
+   "Valve canceled the February 2027 Steam Next Fest due to a massive backlog of review submissions."
+  ],
+  "published_on": "2026-11-30",
+  "reject_reason": "off_topic"
+ },
+ "42e75c4eeacc3a39": {
+  "feed": "OpenAI News",
+  "title": "People must remain in control of the future",
+  "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "date": "2026-12-01",
+  "tier": "low_priority",
+  "why": "Policy and governance editorial from OpenAI leadership without actionable engineering implementation.",
+  "points": [
+   "OpenAI advocates capability thresholds based on evaluation perplexity to trigger shared safety oversight for superintelligence."
+  ],
+  "published_on": "2026-11-30",
+  "reject_reason": "marketing"
+ },
+ "4dbb5820bd85079e": {
+  "feed": "Hugging Face Blog",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "link": "https://huggingface.co/blog/allenai/olmicro",
+  "date": "2026-12-01",
+  "tier": "must_read",
+  "why": "A major open-source pretraining release featuring non-transformer hybrid architectures, no positional encodings, and full recipe openness.",
+  "points": [
+   "Releases five model checkpoints from 275M to 2.7B parameters supporting 64K context windows.",
+   "Uses a hybrid architecture consisting of 80% recurrent Gated DeltaNet layers and 20% full-attention layers, eliminating positional encodings entirely.",
+   "Fully open-sources training code, weights, intermediate checkpoints, and data across up to 5.07 trillion pretraining tokens."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "1f7b293a6228b778": {
+  "feed": "ClickHouse",
+  "title": "How we built an AI agent you can trust with your production tables",
+  "link": "https://clickhouse.com/blog/how-we-built-an-ai-agent-you-can-trust-with-your-production-tables",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "Interesting production case study on using LLM agents safely within high-stakes analytical database engines.",
+  "points": [
+   "ClickHouse built Schema Advisor to automate schema optimizations like primary key and compression changes.",
+   "Includes impact analysis and safe migration deployment flows without causing database downtime."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "ad98d0887e322fbe": {
+  "feed": "Technica",
+  "title": "China’s new export rules may block US access to robotics hardware",
+  "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+  "date": "2026-12-01",
+  "tier": "low_priority",
+  "why": "Geopolitical export trade policy concerning robotics hardware components.",
+  "points": [
+   "China restricted exports of heavy legged/wheeled robots and integrated joint actuators."
+  ],
+  "published_on": "2026-11-30",
+  "reject_reason": "off_topic"
+ },
+ "e1c113cf7eac76ad": {
+  "feed": "OpenAI News",
+  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "date": "2026-12-01",
+  "tier": "low_priority",
+  "why": "Non-technical marketing testimonial for ChatGPT Business features.",
+  "points": [
+   "A small business owner describes using ChatGPT dots for administrative coordination and task summaries."
+  ],
+  "published_on": "2026-11-30",
+  "reject_reason": "marketing"
+ },
+ "7d9b2122caf56112": {
+  "feed": "Hugging Face Blog",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "Relevant to efficient small vision-language models and high-throughput vLLM serving.",
+  "points": [
+   "Granite Docling V2 releases compact 500M and 2B VLM document parsers reading full pages into structured DocLang format.",
+   "The 500M parameter model processes 18.49 pages per second on a single GPU with vLLM and Transformers support."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "9ace7d9340fbd114": {
+  "feed": "Technica",
+  "title": "Apple launches its first (RED) products in three years",
+  "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+  "date": "2026-12-01",
+  "tier": "low_priority",
+  "why": "Consumer hardware product launch announcement.",
+  "points": [
+   "Apple refreshed its product lineup with (PRODUCT)RED charity editions of devices."
+  ],
+  "published_on": "2026-11-30",
+  "reject_reason": "off_topic"
+ },
+ "39c5aa0c0843bc0f": {
+  "feed": "Hugging Face Blog",
+  "title": "AutoFA: Towards Targeted AI Improvement",
+  "link": "https://huggingface.co/blog/nvidia/autofa",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "Relevant to evaluation methodology and MLOps by diagnosing granular failure modes instead of aggregate scores.",
+  "points": [
+   "Introduces AutoFA, an automated framework to categorize LLM benchmark failures into actionable error taxonomies.",
+   "Distinguishes benchmark gaming and reference label errors from genuine visual/reasoning model failures."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "1b819ce6dafb5de9": {
+  "feed": "Technica",
+  "title": "Amazon takes another shot at productivity software, this time with AI agents",
+  "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+  "date": "2026-12-01",
+  "tier": "low_priority",
+  "why": "General cloud enterprise productivity app marketing announcement.",
+  "points": [
+   "AWS introduced Quick Docs, Sheets, and Slides with collaborative AI agent editing features."
+  ],
+  "published_on": "2026-11-30",
+  "reject_reason": "marketing"
+ },
+ "3032eb2f1af83c2c": {
+  "feed": "Hugging Face Blog",
+  "title": "Edge AI in wonderland",
+  "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "Useful reference for edge ML inference and CPU performance engineering.",
+  "points": [
+   "Demonstrates running Qwen3-TTS 0.6B in real time on mobile Arm CPUs using Scalable Matrix Extension 2 (SME2) in ~240ms.",
+   "Highlights Phonon-31M, enabling low-latency neural TTS synthesis on constrained hardware like Raspberry Pi 5."
+  ],
+  "published_on": "2026-11-30"
  }
 }

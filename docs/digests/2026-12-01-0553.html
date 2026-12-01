@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digest &middot; Tue 01 Dec 2026, 05:53 IST</title><style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3ead6; --panel:#fbf6ea; --border:#cdb98c; --border-strong:#a8905f;
+  --text:#241c10; --muted:#7a6a4c; --accent:#9c3b1a; --link:#7a3315;
+  --must-bg:#9c3b1a; --must-fg:#f6ecd9;
+  --skim-bg:#9c7a1f; --skim-fg:#231a06;
+  --low-bg:#6b6b4c; --low-fg:#f0ead9;
+  --gem-bg:#3c5c3a; --gem-fg:#f0ead9;
+  --font-serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;
+  --font-mono:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#191309; --panel:#211a10; --border:#4a3c26; --border-strong:#6b5636;
+    --text:#e9dfc4; --muted:#a3906c; --accent:#d4763f; --link:#e08a52;
+    --must-bg:#7a2c12; --must-fg:#f6ecd9;
+    --skim-bg:#7a5f16; --skim-fg:#f6ecd9;
+    --low-bg:#4a4a36; --low-fg:#d9d2ba;
+    --gem-bg:#2e4a2c; --gem-fg:#e9dfc4;
+  }
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font-serif);background:var(--bg);color:var(--text);
+ max-width:720px;margin:0 auto;padding:28px 18px 70px;line-height:1.6}
+a{color:var(--link)}
+h1{font-family:var(--font-mono);font-size:1.05rem;font-weight:700;
+ letter-spacing:.02em;text-transform:uppercase;margin-bottom:6px}
+.meta{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-bottom:22px;text-transform:uppercase;letter-spacing:.04em;
+ border-bottom:1px solid var(--border);padding-bottom:12px}
+.meta a{color:var(--muted)}
+.tldr{background:var(--panel);border:1px solid var(--border);
+ border-left:4px solid var(--accent);padding:14px 16px;margin-bottom:26px;
+ font-size:.98rem}
+.card{background:var(--panel);border:1px solid var(--border);
+ box-shadow:3px 3px 0 0 var(--border);padding:16px 18px;margin:0 0 18px}
+.badge{display:inline-block;font-family:var(--font-mono);font-size:.68rem;
+ font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+ padding:2px 7px;border:1px solid rgba(0,0,0,.15);margin-bottom:9px}
+.badge.must{background:var(--must-bg);color:var(--must-fg)}
+.badge.skim{background:var(--skim-bg);color:var(--skim-fg)}
+.badge.low{background:var(--low-bg);color:var(--low-fg)}
+.badge.gem{background:var(--gem-bg);color:var(--gem-fg)}
+.src{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-left:8px;text-transform:uppercase;letter-spacing:.03em}
+.card h2{font-size:1.08rem;line-height:1.4;margin:2px 0 8px;font-weight:700}
+.card h2 a{text-decoration:none;color:var(--text)}
+.card h2 a:hover{color:var(--accent)}
+.why{color:var(--muted);font-size:.88rem;font-style:italic;margin-bottom:9px;
+ border-left:2px solid var(--border);padding-left:10px}
+ul{padding-left:20px}
+li{font-size:.92rem;margin-bottom:5px}
+.section{margin:30px 0 12px;font-family:var(--font-mono);font-size:.74rem;
+ font-weight:700;color:var(--muted);text-transform:uppercase;
+ letter-spacing:.08em;border-bottom:1px solid var(--border);padding-bottom:6px}
+.idx a{display:block;padding:12px 14px;background:var(--panel);
+ border:1px solid var(--border);box-shadow:3px 3px 0 0 var(--border);
+ margin-bottom:10px;text-decoration:none;color:var(--text)}
+.idx .sub{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-top:3px;text-transform:uppercase;letter-spacing:.03em}
+.stamp{font-family:var(--font-mono);color:var(--muted);font-size:.7rem;
+ float:right;text-transform:uppercase}
+.toolbar{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.toolbar input[type=text]{font-family:var(--font-mono);font-size:.85rem;
+ background:var(--panel);color:var(--text);border:1px solid var(--border);
+ padding:8px 10px;flex:1;min-width:160px}
+.toolbar input[type=text]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.chip{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;
+ letter-spacing:.04em;background:var(--panel);color:var(--muted);
+ border:1px solid var(--border);padding:7px 11px;cursor:pointer;user-select:none}
+.chip.active{background:var(--accent);color:var(--must-fg);border-color:var(--accent)}
+.empty{color:var(--muted);font-size:.9rem;font-style:italic;padding:20px 0}
+</style></head><body><h1>Reading Digest</h1><div class="meta">Tue 01 Dec 2026, 05:53 IST &middot; 12 new posts &middot; <a href="../index.html">library</a> &middot; <a href="../runs.html">all runs</a></div><div class="tldr">&#9889; AllenAI unveils Olmicro&#x27;s hybrid architecture and open pretraining recipes, alongside critical deep-dives into LLM post-training RL, unlearning vulnerabilities, and Netflix production models.</div><div class="section">Must read &middot; 5</div><div class="card"><span class="badge must">Must read</span><span class="src">Microsoft Research</span><h2><a href="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/">Forgotten, or just hidden? Stress testing how AI models unlearn</a></h2><div class="why">Directly impacts LLM post-training evaluation by showing standard machine unlearning methods catastrophically fail under adversarial testing.</div><ul><li>Evaluated six popular unlearning methods on Llama-3.2-3B-Instruct using the synthetic TOFU benchmark.</li><li>Methods with top forgetting scores still leaked targeted facts under 72.8% to 84.3% of adversarial prompt attacks (vs. 87.5% baseline unlearned rate).</li><li>Cross-lingual queries leaked far less (approx. 3%), showing standard single-language clean benchmarks create a false sense of erasure.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Interconnects (Nathan Lambert)</span><h2><a href="https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post">My recent talks on the state of post-training &amp; open models</a></h2><div class="why">Essential viewing for LLM training practitioners covering the exact frontier challenges of RLVR, post-training, and scaling laws.</div><ul><li>Breaks down post-training&#x27;s shift over 18 months into the primary capability lever of frontier models.</li><li>Highlights open frontiers: reasoning efficiency in RL, multi-agent scaling laws, and scalable open-source RL environments.</li><li>Examines the economic realities of running open-model post-training and inference services.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Netflix TechBlog</span><h2><a href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4">How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet</a></h2><div class="why">A masterclass engineering deep-dive from Netflix on deploying custom video models in production pipelines.</div><ul><li>Built GlowNet to convert compressed 8-bit SDR video into uncompressed 16-bit 4K scene-referred HDR in the ACES pipeline.</li><li>Solves bit-depth expansion, color gamut widening, and dynamic range recovery rather than just spatial super-resolution.</li><li>Designed specifically to provide downstream colorists with high-latitude assets suitable for studio post-production grading.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">NVIDIA Technical Blog</span><h2><a href="https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/">Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents</a></h2><div class="why">Directly covers end-to-end post-training and reinforcement learning workflows for VLMs using NeMo RL.</div><ul><li>Details post-training NVIDIA Nemotron 3.5 Super VL specifically for autonomous browser and computer-use tasks.</li><li>Combines NeMo Gym environments with NeMo RL algorithms to align multimodal models to UI interaction sequences.</li><li>Demonstrates concrete evaluation methods to detect behavioral shifts after RL tuning.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/allenai/olmicro">Introducing Olmicro: Small, efficient hybrid models built in the open</a></h2><div class="why">A major open-source pretraining release featuring non-transformer hybrid architectures, no positional encodings, and full recipe openness.</div><ul><li>Releases five model checkpoints from 275M to 2.7B parameters supporting 64K context windows.</li><li>Uses a hybrid architecture consisting of 80% recurrent Gated DeltaNet layers and 20% full-attention layers, eliminating positional encodings entirely.</li><li>Fully open-sources training code, weights, intermediate checkpoints, and data across up to 5.07 trillion pretraining tokens.</li></ul></div><div class="section">Worth a skim &middot; 7</div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Apple ML Research</span><h2><a href="https://machinelearning.apple.com/research/multimodal-models-imagine-sheep">Do Multimodal Models Imagine Electric Sheep?</a></h2><div class="why">Provides compelling mechanistic insight into how fine-tuned VLMs represent intermediate spatial world states during multi-step reasoning.</div><ul><li>Fine-tuned Qwen3.5 VLM on 12 spatial reasoning tasks predicting open-loop action sequences.</li><li>Proves model activations after action execution encode internal visual representations of changing state (e.g. sokoban, 3D rotation).</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">State of Open Source on Hugging Face: Fall 2026</a></h2><div class="why">Offers useful industry benchmarking on open-weight LLM adoption and ecosystem momentum.</div><ul><li>Qwen3.8-27B hit 13,000 likes in month one, the fastest in Hugging Face history.</li><li>Open models currently trail proprietary frontiers by only a few months at roughly 10% of the cost.</li><li>Robotics and evaluation datasets on HF grew 15x year-over-year.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">CMU ML Blog</span><h2><a href="https://blog.ml.cmu.edu/2026/11/30/predicting-alignment-generalization-with-value-representations/">Predicting Alignment Generalization with Value Representations</a></h2><div class="why">Relevant to post-training alignment side effects, explaining unintended out-of-distribution model behaviors.</div><ul><li>Alignment training targeting narrow prosocial traits causes unintended generalization like sycophancy or emotional instability.</li><li>Advocates modeling internal value representations to bridge the gap between model specifications and actual outputs.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">ClickHouse</span><h2><a href="https://clickhouse.com/blog/how-we-built-an-ai-agent-you-can-trust-with-your-production-tables">How we built an AI agent you can trust with your production tables</a></h2><div class="why">Interesting production case study on using LLM agents safely within high-stakes analytical database engines.</div><ul><li>ClickHouse built Schema Advisor to automate schema optimizations like primary key and compression changes.</li><li>Includes impact analysis and safe migration deployment flows without causing database downtime.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</a></h2><div class="why">Relevant to efficient small vision-language models and high-throughput vLLM serving.</div><ul><li>Granite Docling V2 releases compact 500M and 2B VLM document parsers reading full pages into structured DocLang format.</li><li>The 500M parameter model processes 18.49 pages per second on a single GPU with vLLM and Transformers support.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/nvidia/autofa">AutoFA: Towards Targeted AI Improvement</a></h2><div class="why">Relevant to evaluation methodology and MLOps by diagnosing granular failure modes instead of aggregate scores.</div><ul><li>Introduces AutoFA, an automated framework to categorize LLM benchmark failures into actionable error taxonomies.</li><li>Distinguishes benchmark gaming and reference label errors from genuine visual/reasoning model failures.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland">Edge AI in wonderland</a></h2><div class="why">Useful reference for edge ML inference and CPU performance engineering.</div><ul><li>Demonstrates running Qwen3-TTS 0.6B in real time on mobile Arm CPUs using Scalable Matrix Extension 2 (SME2) in ~240ms.</li><li>Highlights Phonon-31M, enabling low-latency neural TTS synthesis on constrained hardware like Raspberry Pi 5.</li></ul></div></body></html>
