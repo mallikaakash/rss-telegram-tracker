@@ -109667,5 +109667,256 @@
    "Highlights Phonon-31M, enabling low-latency neural TTS synthesis on constrained hardware like Raspberry Pi 5."
   ],
   "published_on": "2026-11-30"
+ },
+ "f2549ba1b540ae36": {
+  "feed": "Technica",
+  "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+  "link": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Sara Brenner will once again stand in as the leader of the Food and Drug Administration after President Trump abandoned his previous nominee for the permanent role, Heidi Overton, after she drew criticism from Republicans and Democrats. Brenner, a preventive medicine and public health physician, has held several prominent health roles under President Trump and is a close ally of anti-vaccine Health Secretary Robert F."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "5568840391b08b4b": {
+  "feed": "Google DeepMind",
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "CellGemma: Predicting cell responses to help accelerate cancer research Skip to main content CellGemma: Predicting cell responses to help accelerate cancer research Innovation & AI Products & platforms Company news Feed Newsletter Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Back Products & platforms See all in Products & platforms Products Search Maps Chrome Google Health Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog Back Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Innovation & AI Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Products & platforms Products & platforms See all in Products & platforms Products Search Maps Chrome Google Health Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog Company news Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed CellGemma: Predicting cell responses to help accelerate cancer research Share x.com Facebook LinkedIn Mail Copy link [] Preferences Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) Malaysia (English) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) Links Images RSS feed x.com Facebook LinkedIn Mail Copy link Newsletter Breadcrumb Home Innovation & AI Models & research Google DeepMind CellGemma: Predicting cell responses to help accelerate cancer research Dec 01, 2026 | x.com Facebook LinkedIn Mail Copy link Our new open model predicts how human cells respond to candidate treatments."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "574d73863e278ecf": {
+  "feed": "OpenAI News",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "link": "https://openai.com/index/openai-aws-reinvent-2026",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "OpenAI and AWS expand partnership at re:Invent | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 1, 2026 Company Security OpenAI and AWS expand partnership at re:Invent Share Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "8ce253a3f85cd04a": {
+  "feed": "Hugging Face Blog",
+  "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+  "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments Enterprise Article Published December 1, 2026 Upvote 5 Kyle Wiggers Ai2Comms Follow allenai :last-child]:mb-0\"> Why train in simulation?"
+  ],
+  "published_on": "2026-12-01"
+ },
+ "84c55c0383d437a7": {
+  "feed": "Simon Willison",
+  "title": "Quoting Josh Dunsterville",
+  "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor"
+  ],
+  "published_on": "2026-12-01"
+ },
+ "b5c1188981808647": {
+  "feed": "Cloudflare Blog",
+  "title": "Post-quantum cryptography is still safe",
+  "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "On November 30, Anthropic published four math papers about lattice-based cryptography , along with their Lean formalization. The main paper uncovers new strategies that may help tackle the lattice-based math problems that underpin widely used post-quantum cryptography algorithms, ML-DSA and ML-KEM. This research is purely theoretical, and does not impact the security of deployed cryptosystems."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "96bd6a9a9cf37fdc": {
+  "feed": "ClickHouse",
+  "title": "ClickHouse release 26.11",
+  "link": "https://clickhouse.com/blog/clickhouse-release-26-11",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> ClickHouse release 26.11 | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "5ae7a4f918b7eaf1": {
+  "feed": "GitHub Engineering",
+  "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+  "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can’t read every line of that growing volume, so teams are using AI to help. An AI reviewer has to clear a hard bar, though. If it misses real bugs, nobody trusts its silence. If it buries those bugs in false alarms, nobody reads its comments."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "a867f48210e397b0": {
+  "feed": "Notion",
+  "title": "How to turn tribal knowledge into SOPs with Notion Notetaker",
+  "link": "https://www.notion.com/blog/how-to-turn-tribal-knowledge-into-sops-with-notion-notetaker",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How to turn tribal knowledge into SOPs with Notion Notetaker Product How to Enterprise Resources Notion for Enterprise Small businesses Startups Developers Discover What's New Customer stories Webinars Templates Consultants Blog Learn Academy Product tours Help Center New: Agent can build forms. See what’s new Download the Notion app Pricing Request a demo Download Try Notion Try Notion More ways to try Notion Company OS Get started on Notion Start with your agent Copy prompt Prompt copied Copy failed."
+  ]
+ },
+ "3d6cb8928b312546": {
+  "feed": "Technica",
+  "title": "Is accountability coming for Trump administration's war on science?",
+  "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Representative Zoe Lofgren, who has served in Congress since 1995, currently represents California's 18th district , which runs south from San Jose, incorporating both some of Silicon Valley and large rural areas of the state. In the present Congress, she has been the ranking Democratic member of the House Committee on Science, Space, and Technology."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "64c64f6e043c2a3e": {
+  "feed": "Google DeepMind",
+  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Google Antigravity: Agentic Scientific Literature Workflows â Google DeepMind Skip to main content Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with audio Lyria Generate high fidelity music and audio Genie Generate and explore interactive worlds Gemini Robotics Perceive, reason, use tools and interact Open models Gemma Build responsible AI applications at scale Our latest AI breakthroughs and updates from the lab Explore research Breakthroughs SIMA An agent that plays, reasons, and learns with you Genie Generate and explore interactive worlds AlphaGo Mastering the game of Go Gemini Robotics Perceive, reason, use tools and interact Learn more Evals Publications Responsibility Frontier safety Unlocking a new era of discovery with AI Explore science Breakthroughs AlphaFold Predict protein structures with high accuracy AlphaGenome Using AI to understand the human genome WeatherNext Fast and accurate AI weather forecasting AlphaEarth Map our planet in unprecedented detail AlphaEvolve Design advanced algorithms for math and applications in computing Learn more Gemini for Science Experimental Tools Science on Antigravity Our mission is to build AI responsibly to benefit humanity About Google DeepMind Responsibility Ensuring AI safety through proactive security, even against evolving threats News Discover our latest AI breakthroughs, projects, and updates Careers Weâre looking for people who want to make a real, positive impact on the world Learn more Education Our National Partnerships for AI Accelerator programs The Podcast DeepMind Institute Models Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with audio Lyria Generate high fidelity music and audio Genie Generate and explore interactive worlds Gemini Robotics Perceive, reason, use tools and interact Open models Gemma Build responsible AI applications at scale Research Our latest AI breakthroughs and updates from the lab Explore research Breakthroughs SIMA An agent that plays, reasons, and learns with you Genie Generate and explore interactive worlds AlphaGo Mastering the game of Go Gemini Robotics Perceive, reason, use tools and interact Learn more Evals Publications Responsibility Frontier safety Science Unlocking a new era of discovery with AI Explore science Breakthroughs AlphaFold Predict protein structures with high accuracy AlphaGenome Using AI to understand the human genome WeatherNext Fast and accurate AI weather forecasting AlphaEarth Map our planet in unprecedented detail AlphaEvolve Design advanced algorithms for math and applications in computing Learn more Gemini for Science Experimental Tools Science on Antigravity About Our mission is to build AI responsibly to benefit humanity About Google DeepMind Learn more Education Our National Partnerships for AI Accelerator programs The Podcast DeepMind Institute Responsibility Ensuring AI safety through proactive security, even against evolving threats News Discover our latest AI breakthroughs, projects, and updates Careers Weâre looking for people who want to make a real, positive impac"
+  ],
+  "published_on": "2026-12-01"
+ },
+ "9481c9bad7bc5229": {
+  "feed": "Hugging Face Blog",
+  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Harness Engineering Through Configuration: What VAKRA Taught CUGA Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Harness Engineering Through Configuration: What VAKRA Taught CUGA Enterprise Article Published December 1, 2026 Upvote 5 Segev Shlomov segevshlomov Follow ibm-research Ankita Naik ankita-naik Follow ibm-research Harold Ship haroldshipibm Follow ibm-research Anupama Murthi anupamamurthi Follow ibm-research Hamid Adebayo harmedox Follow ibm-research Erez Bilgory erezbi Follow ibm-research Asaf Adi AsafAdi Follow ibm-research Merve Unuvar mrvnvr Follow ibm-research :last-child]:mb-0\"> Why the harness matters for open-weight models The starting point What VAKRA taught us Three new configuration points Why this matters for enterprise automation Results What the numbers do not show Configuration, not benchmark code Related reading On CUGA On VAKRA Acknowledgements TL;DR: How much can we improve an AI agent without changing its model?"
+  ],
+  "published_on": "2026-12-01"
+ },
+ "9fdd1b8ba77fde31": {
+  "feed": "Simon Willison",
+  "title": "llm-glm 0.1",
+  "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Release: llm-glm 0.1 Simon Willison’s Weblog Newsletter Sponsored by: Greptile — Review code faster with Greptile’s new PR inbox. It puts everything you need to understand a change and merge it on one screen. Try it for free 23rd November 2026 Release llm-glm 0.1 — Access models via the Z.ai API See my coverage of GLM 5.4 . Posted 23rd November 2026 at 8:19 pm Recent articles Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026 Three LLM inflection points in twelve months - 24th November 2026 Ladybird's first alpha release - 23rd November 2026 Running the full server-side Datasette Python app in the browser with service workers and Pyodide - 17th November 2026 This is a beat by Simon Willison, posted on 23rd November 2026 ."
+  ],
+  "published_on": "2026-11-23"
+ },
+ "d44bffc6305dec85": {
+  "feed": "GitHub Engineering",
+  "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+  "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage. Private vulnerability reporting (PVR) supports this coordination, giving security researchers and maintainers a private place to disclose, discuss, and fix vulnerabilities in public repositories."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "1c5f0979b056e8e3": {
+  "feed": "Technica",
+  "title": "Earth just spent a full week above 2° C of warming for the first time",
+  "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Average global temperatures surged to over 2° Celsius above pre-industrial levels for the first consecutive week on record in late November, according to data from the European Union’s Copernicus Climate Change Service. It puts this month on track to be the hottest November on record and represents the longest streak of global temperatures exceeding the 2° warming threshold established by the 2015 Paris Accords."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "2cf2874659006129": {
+  "feed": "Simon Willison",
+  "title": "datasette 1.0a44",
+  "link": "https://simonwillison.net/2026/Nov/23/datasette/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Release: datasette 1.0a44 Simon Willison’s Weblog Newsletter Sponsored by: Greptile — Review code faster with Greptile’s new PR inbox. It puts everything you need to understand a change and merge it on one screen. Try it for free 23rd November 2026 Release datasette 1.0a44 — An open source multi-tool for exploring and publishing data Alpha release that settles a great deal of the outstanding JSON and internal APIs needed prior to the stable 1.0 release."
+  ],
+  "published_on": "2026-11-23"
+ },
+ "7fe89bdcdca06801": {
+  "feed": "GitHub Engineering",
+  "title": "Art of play in the age of AI",
+  "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "As kids, we spent hours tinkering and building and just messing with things. As an adult, I could watch my own young kiddos figure out how certain shapes and movement work all day. Through that play, we improved our problem-solving and language skills, and it’s probably not a stretch to say it was good for our early engineering skills. In this era of development now, we’re starting to get a taste of that again."
+  ],
+  "published_on": "2026-11-25"
+ },
+ "aff35535e94fac52": {
+  "feed": "Technica",
+  "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+  "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Federal Communications Commission Chairman Brendan Carr made it clear that he will keep policing speech on broadcast TV despite a judge's ruling last week that the Trump FCC must stop its retaliatory review of ABC's station licenses. Carr has repeatedly claimed the FCC's public interest standard gives him extensive power over the content on broadcast networks, unlike previous FCC chairs who said the First Amendment prevents the FCC from revoking licenses based on news content."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "c75d249f96deb833": {
+  "feed": "GitHub Engineering",
+  "title": "How to choose the next safe step in application modernization",
+  "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "A request to modernize an application often starts with a technology question: Which framework should replace the old one? Before you choose, find out what still works. Then collect evidence that can act as a regression net for that behavior and show where modernization is necessary. I used an evidence-first method on four public applications, from a small Node.js game to a large Java enterprise resource planning (ERP) application."
+  ],
+  "published_on": "2026-11-25"
+ },
+ "f0162bc97d3a6e5e": {
+  "feed": "Technica",
+  "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+  "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "As Nvidia CEO Jensen Huang prepares to face Congress for the first time, his company remains in damage-control mode. Nvidia must defend its decision to reinstate Huang while confronting evidence that some of its most advanced chips were illegally diverted to China on his watch. This weekend, Bloomberg reported that evidence includes powerful Blackwell chips found in a Chinese data center linked to Alice Huang, the former Megaspeed founder, accused Chinese spy , and one of the women with whom Huang admitted to having an affair."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "e786fe05bf48790d": {
+  "feed": "GitHub Engineering",
+  "title": "These are the gifts developers will actually want",
+  "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+  "date": "2026-12-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Some people tell you exactly what they want for the holidays, but some people just don’t. The gifts, the decor, the food, for all of it, you have to guess at what they might like. You trawl thousands of gift guide lists titled “the definitive gift guide for 2026,” but none of the guides are quite right for that special person. That is, until this one came along."
+  ],
+  "published_on": "2026-11-24"
  }
 }
