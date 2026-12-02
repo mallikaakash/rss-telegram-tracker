@@ -109918,5 +109918,303 @@
    "Some people tell you exactly what they want for the holidays, but some people just don’t. The gifts, the decor, the food, for all of it, you have to guess at what they might like. You trawl thousands of gift guide lists titled “the definitive gift guide for 2026,” but none of the guides are quite right for that special person. That is, until this one came along."
   ],
   "published_on": "2026-11-24"
+ },
+ "ece1909f31b8bac6": {
+  "feed": "Technica",
+  "title": "Our 24 favorite Michael Caine performances",
+  "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Beloved legendary actor Sir Michael Caine, a two-time Oscar winner, has died at 93 . No cause of death has been disclosed, but the actor had been in poor health in recent years. He is survived by his wife, Shakira Baksh; daughters Dominique and Natasha Haleema; and several grandchildren. “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning as he would have wished; at home, surrounded by his family—his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much,” the family said in a statement ."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "10efd2d033faf6b0": {
+  "feed": "Google DeepMind",
+  "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+  "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Gemini 4 Live & Gemini 4 Live Translate: Real-time AI Skip to main content Introducing Gemini 4 Live and Gemini 4 Live Translate Innovation & AI Products & platforms Company news Feed Newsletter Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Back Products & platforms See all in Products & platforms Products Search Maps Chrome Google Health Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog Back Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Innovation & AI Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Products & platforms Products & platforms See all in Products & platforms Products Search Maps Chrome Google Health Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog Company news Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed Introducing Gemini 4 Live and Gemini 4 Live Translate Share x.com Facebook LinkedIn Mail Copy link [] Preferences Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) Malaysia (English) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) Dark mode Links Images RSS feed x.com Facebook LinkedIn Mail Copy link Newsletter Breadcrumb Home Innovation & AI Models & research Gemini Models Introducing Gemini 4 Live and Gemini 4 Live Translate Dec 02, 2026 | x.com Facebook LinkedIn Mail Copy link Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices."
+  ],
+  "published_on": "2026-11-18"
+ },
+ "1b3f7d3c331e0e54": {
+  "feed": "Apple ML Research",
+  "title": "On the Efficiency of Structured Pruning in Small Language Model Pretraining",
+  "link": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Companies that deploy generative language models on edge devices often need to train small models from scratch due to legal, data-governance, or product-customization requirements. An alternative approach is to train an enlarged model and compress it to the target size via structured pruning, but this advantage becomes unclear once the cost of pretraining the enlarged model is included."
+  ],
+  "published_on": "2026-11-30"
+ },
+ "f2921a4160401be4": {
+  "feed": "OpenAI News",
+  "title": "The demand for frontier intelligence",
+  "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The demand for frontier intelligence | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 2, 2026 Research The demand for frontier intelligence Business users now send three times as many requests to large reasoning models as they did seven months ago."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "622a06fa28d80911": {
+  "feed": "Hugging Face Blog",
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "link": "https://huggingface.co/blog/allenai/molmoweb2",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning Enterprise Article Published December 2, 2026 Upvote 12 +6 Kyle Wiggers Ai2Comms Follow allenai :last-child]:mb-0\"> Learning through RL Building the skills to benefit from RL Teaching agents when to refuse How MolmoWeb 2 performs An open recipe for building your own agents 📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo Today, we’re introducing MolmoWeb 2 , a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "e289e7a8c5145587": {
+  "feed": "BAIR (Berkeley AI)",
+  "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+  "link": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog correspondence: lihanc@berkeley.edu FrontierCS 2: 48 tasks in 13 domains, each built from a published paper."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "95a8dde0fcb05a74": {
+  "feed": "CMU ML Blog",
+  "title": "Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
+  "link": "https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Figure 1: Safety Nudges user interface. Image 1 shows an example conversation with a nudge, highlighting an inline “evidence span” that grounds the identified issue (A), the Issues detected chip appended to the most recent assistant message (B), and the nudge panel that opens when the chip is clicked, containing a description of the identified issue (C1), classification and risk level (C2), and feedback mechanism (C3)."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "78add1e324d46d15": {
+  "feed": "MIT News (AI)",
+  "title": "Children, AI, and chatbots",
+  "link": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The recent Arthur Miller Lecture on Science and Ethics focused on advances in children's toys with artificial intelligence capabilities and the implications for childhood and society. “Artificial Companions: What AI Toys Mean for the Future of Childhood,” held Monday, Oct. 26, in the MIT Welcome Center, featured research presentations and a panel discussion moderated by Eden Medina , professor and head of MIT’s Program in Science, Technology, and Society (STS)."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "ca736531097e2947": {
+  "feed": "Interconnects (Nathan Lambert)",
+  "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+  "link": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects. We're doing quick reactions on debates on the most important issues unfolding in the AI world. This is the recent models, such as Amazon Ergo and Thinky’s Inking 2 Small. As we get into the flow of these, let us know what you love, what you don't, what we should do more of, etc."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "950eee3f42c89b6c": {
+  "feed": "Simon Willison",
+  "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+  "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "cf405a048faf7e60": {
+  "feed": "Modal Blog",
+  "title": "Introducing the Modal Cyber Defense Program",
+  "link": "https://modal.com/blog/introducing-cyber-defense-program",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Introducing the Modal Cyber Defense Program Skip to content Modal has been independently audited for zero data retention (ZDR) compliance Modal has been independently audited for zero data retention (ZDR) compliance Learn more Download mark as .svg Download lockup as .svg Go to brand kit Product Resources Customers Pricing Docs Log in Sign up Product Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security Featured models Kimi K3.1 Pro DeepSeek v4.1 Flash 1017 GLM 5.3 Muse Spark Open See all models Tools GPU Glossary A fast guide to GPU concepts LLM Engine Advisor Pick the right model Resources Blog Changelog Startup Credits Partners Slack Community Company About Careers Events Featured Scaling to 1 million concurrent sandboxes in seconds Engineering Product Product Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security Featured models Kimi K3.1 Pro DeepSeek v4.1 Flash 1017 GLM 5.3 Muse Spark Open See all models Resources Tools GPU Glossary A fast guide to GPU concepts LLM Engine Advisor Pick the right model Resources Blog Changelog Startup Credits Partners Slack Community Company About Careers Events Featured Scaling to 1 million concurrent sandboxes in seconds Engineering Customers Pricing Docs Log in Sign up Introduction Artificial intelligence has expanded the capabilities of attackers."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "a0f67fbdb58cf3aa": {
+  "feed": "Cloudflare Blog",
+  "title": "Varlock is joining Cloudflare",
+  "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Can you keep a secret? Varlock , the open-source toolkit for managing environment variables and secrets, is joining Cloudflare. But don’t worry, Varlock will remain actively developed, open source (MIT), and vendor-neutral for everyone. Secrets management underpins almost every application, yet most projects lack a single source of truth and rely on bespoke logic to load and validate configuration."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "dc7c531835cd4b68": {
+  "feed": "Stripe Blog",
+  "title": "Launch global cards faster with Stripe’s managed stablecoin card program",
+  "link": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Launch global cards faster with Stripe’s managed stablecoin card program 8 sales reps available We're here to discuss your business needs. Chat now with sales Stripe logo Products Solutions Developers Resources Pricing Dashboard Sign in Sign in Contact sales Stripe logo Back Products Solutions Developers Resources Pricing Dashboard Sign in Sign in See all products Explore our full product catalog Payments Payments Online payments Terminal In-person payments Agentic commerce Buy, sell, or build with agents Managed Payments Merchant of record solution Checkout Optimized payment experiences Payment links No-code payments Link Accelerated checkout Payment methods Access to 125+ Financial Connections Linked financial account data Authorization Boost Acceptance optimizations Revenue Billing Recurring revenue Metronome Usage-based billing Subscriptions Subscription management Invoicing One-time or recurring Tax Sales tax & VAT automation Revenue Recognition Accounting automation Stripe Sigma Custom reports Data Pipeline Data sync Money management Treasury Business finances Global Payouts Payouts to third parties Capital Business financing Crypto Wallet, stablecoin issuing, and card infrastructure Crypto Onramp Embeddable crypto purchases Embedded Finance Connect Payments for platforms Capital for platforms Customer financing Treasury for platforms Embedded financial services Issuing Physical and virtual cards More Product roadmap See what’s ahead Radar Fraud prevention Atlas Startup incorporation Climate Carbon removal Identity Online identity verification Stripe Sessions 2027 Join us in San Francisco to see what’s next for the AI economy."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "89e6096f83e9f5f2": {
+  "feed": "Sakana AI",
+  "title": "スタートアップ向け「Sakana Startup Program」を開始、Antlerが初のエコシステムパートナーに",
+  "link": "/startup-program/",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "（English Announcement Below.） Sakana AIは本日、創業初期のスタートアップがSakana AIのモデルを使って開発を始められる「Sakana Startup Program」を開始しました。初のエコシステムパートナーとして、グローバルなアーリーステージ投資家のAntlerが参画します。対象となるAntlerの投資先企業は、Sakana AIのAPIクレジットを1社あたり最大1,500米ドル分（有効期間6ヶ月）申請できます。クレジットはSakana Fugu MaxとSakana Namazuに使えます。 申請方法: Antlerの投資先企業は、Antlerの特典プラットフォームから申請できます。Antlerが提供する特典の概要は、Antler Perks（ https://perks.antler.co/ ）で公開されています。 なぜスタートアップなのか 創業初期のチームは、限られた資金と時間のなかで、アイデアを顧客が使えるプロダクトに変えていきます。その過程で使うモデルは、タスクに応じて最適なものを選べることが望ましく、特定のベンダーに縛られないことが、のちの選択肢を広げます。 Sakana AIは、複数のモデルを編成して一つの知能として使う技術を研究し、製品として提供してきました。この技術を最初に、最も大胆に使いこなすのは、ゼロからプロダクトを立ち上げるスタートアップだと考えています。本プログラムは、そうしたチームの最初の一歩を支えるために始めました。 提供するモデル 対象企業は、OpenAI互換のAPIを通じて次の2つのモデルを使えます。 Sakana Fugu Max は、Sakana Fuguファミリーの一つで、複数のモデルを編成するモデルです。大規模なモデルプールから効率のよい組み合わせを選び、複雑で多段階のタスクに対応しながら、性能とコスト効率の両立を目指しています。特定のベンダーに依存せずにフロンティアレベルの性能を引き出せるため、エージェント処理や長時間の開発・分析タスク、高度な自動化に向いています。 Sakana Namazu は、オープンウェイトモデルを日本語と日本の文化、業務の文脈に合わせてポストトレーニングしたSakana AIのモデルです。日本語の文書の理解と生成、調査、情報抽出に加え、Web検索とコード実行を組み込んで使えます。日本の顧客に向けたプロダクトを作るチームに向いています。 Antler Japanのアソシエイト・パートナー、フロリアン・ガイヤ氏 は次のように述べています。 「最先端のAIモデルを活用できれば、優れたアーリーステージのスタートアップがより速くアイデアを形にできます。Antlerはそうした卓越したスタートアップに創業初期から伴走し、世界26拠点および数多くのテクノロジーパートナーから成るプラットフォームを提供しています。このたび、Sakana AIのモデルがこのプラットフォームに加わり、スタートアップの成長を後押しする機会が増えたことを、嬉しく思います。Antler Japanが一貫して目指してきた、日本から世界へ成長するスタートアップへの貢献を、より一層果たして参ります。」 Antlerについて Antlerは、世界の卓越した起業家に投資し、創業からスケールアップまで伴走するグローバル・ベンチャーキャピタルです。2017年の設立以来、世界26拠点で2,000社を超える企業に投資しています。各拠点で実施するInception Residencyや、グロースファンドAntler Elevateを通じて、スタートアップがプレシードからPre-IPOまで一貫した事業検証と資金調達の環境を提供しています。Antler Japanは2026年11月2日、東京で第7期のInception Residencyを開始し、10カ国超から集結した起業家たちが、日本を起点に世界市場を見据えた事業を構築しています。 Sakana AIは、Antlerの250社超からなるグローバル特典パートナーのネットワークに参加しました。本プログラムは、Antlerの投資先企業向けの特典の一つとして提供されます。 プログラム概要 項目 内容 プログラム名 Sakana Startup Program 対象企業 Antlerの対象ポートフォリオ企業 提供内容 1社あたり最大1,500米ドル分のAPIクレジット 有効期間 6ヶ月 対象モデル Sakana Fugu Max、Sakana Namazu 申請方法 Antlerの特典プラットフォームから申請 採択 Sakana AIの判断に基づきます 提供地域 GDPR対応のため、現在、EU域内、英国およびスイスで事業を行う企業は対象外です これから Sakana AIは本プログラムを通じて、日本を起点に世界に挑む起業家をSakana AIのモデルで支えていきます。 Sakana AIでは、こうしたモデルと仕組みを日本で作り、世界中の人の手元に届けていく仲間を募集しています。当社の 募集要項 をご覧ください。 English Announcement Introducing the Sakana Startup Program, with Antler as our first ecosystem partner Sakana AI today launched the Sakana Startup Program, which helps early-stage startups start building with Sakana AI's models."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "1fc6faaca89c2bb8": {
+  "feed": "ClickHouse",
+  "title": "How Genentech scales cancer target evaluation with AI agents and genomic data on ClickHouse Cloud",
+  "link": "https://clickhouse.com/blog/genentech-ai-agents-clickhouse",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> How Genentech scales cancer target evaluation with AI agents and genomic data on ClickHouse Cloud | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "27debf082148d7e7": {
+  "feed": "Shopify Engineering",
+  "title": "Inside Shopify’s 2026 BFCM skate game",
+  "link": "https://shopify.engineering/bfcm-skate-game",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Inside Shopify’s 2026 BFCM skate game - Shopify Skip to Content Solutions Start Start your business . Build your brand Create your website . Online store editor Customize your store . Store themes Find business apps . Shopify app store Own your site domain . Domains & hosting Explore free business tools . Tools to run your business Sell Sell your products ."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "5725bdac12bda83c": {
+  "feed": "GitHub Engineering",
+  "title": "How do you build securely when AI is writing more of the code?",
+  "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Your agent has finished making a change. The tests pass, and the code looks plausible, but you don't have the time to closely review every line. How do you know what you're shipping is secure? AI agents are accelerating software development, but they can also unintentionally introduce vulnerable code, expose secrets, or suggest nonexistent dependencies."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "1fd25da8866ebb7f": {
+  "feed": "Pinterest Engineering",
+  "title": "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools",
+  "link": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Author: Tan Wang | Staff Software Engineer, Agent Platform Introduction At Pinterest, we want engineers to leverage AI and have the flexible funding to do so. Builders need budget to develop, test, and iterate on our products, without needing to wait for one of their managers to assign them more when needs arise. Managers and leaders need to see their team’s spend and shape its budget without spending their week on individual adjustments."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "de2c2c7f6efa6531": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+  "link": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design. The... Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design. The CodonFM family of open RNA foundation models is expanding with two new 5-billion-parameter models to help researchers tackle this challenge and analyze genetic variants."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "f9294f6478cfdc69": {
+  "feed": "Prime Intellect",
+  "title": "Fusing Distributed Load Balancing Inside Mega MoE Kernel",
+  "link": "https://www.primeintellect.ai/blog/fused-load-balancing-mega-moe",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Fusing Distributed Load Balancing Inside Mega MoE Kernel Introducing Model Factory. Read the announcement model factory inference compute research resources careers 35 open roles book a demo Login get started Login get started Blog / Research Fusing Distributed Load Balancing Inside Mega MoE Kernel DEC 1ST, 2026 Xuan-Phi Nguyen Fusing Distributed Load Balancing Inside Mega MoE Kernel Introduction In our previous post , we made MoE training fast by fusing routing, communication, expert compute, and the return trip into one overlapping kernel."
+  ]
+ },
+ "3d5dce7e4b62d5a2": {
+  "feed": "LinkedIn Engineering",
+  "title": "Liger-Kernel: Towards a multi-DSL kernel library",
+  "link": "https://www.linkedin.com/blog/engineering/infrastructure/liger-kernel-towards-a-multi-dsl-kernel-library",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Liger-Kernel: Towards a multi-DSL kernel library Skip to main content Engineering Blog Data Graph System Economic Graph Skills Graph Knowledge Graph Data Management Data Streams/Processing Data Science Research A/B Testing/Experimentation AI Machine Learning Natural Language Processing Generative AI Data Modeling Responsible AI Trust & Safety Fairness Verification Security Product Design Marketing Sales Learning Hiring Profile Messaging/Notifications Feed Profile Groups Accessibility Member/Customer Experience Search Recommendations Skills Infrastructure Code Scalability Distributed Systems Graph Systems Architecture Analytics Automation Platforms/Platformization Cloud Computing Open Source Additional Innovations Talent Culture Developer Experience/Productivity Leadership Data Graph System Economic Graph Skills Graph Knowledge Graph Data Management Data Streams/Processing Data Science Research A/B Testing/Experimentation AI Machine Learning Natural Language Processing Generative AI Data Modeling Responsible AI Trust & Safety Fairness Verification Security Product Design Marketing Sales Learning Hiring Profile Messaging/Notifications Feed Profile Groups Accessibility Member/Customer Experience Search Recommendations Skills Infrastructure Code Scalability Distributed Systems Graph Systems Architecture Analytics Automation Platforms/Platformization Cloud Computing Open Source Additional Innovations Talent Culture Developer Experience/Productivity Leadership Infrastructure Liger-Kernel: Towards a multi-DSL kernel library Authored by Vaibhav Jindal December 1, 2026 Co-authors: Co-authored by Vaibhav Jindal , Co-authored by Arup De , Co-authored by Chun-Mao Lai , Co-authored by Yiming Yue , Co-authored by Jari Kolehmainen , and Co-authored by Animesh Singh Large language models are at the heart of many modern AI applications, and training them efficiently requires getting the most out of accelerated computing infrastructure."
+  ]
+ },
+ "5e47e844f4ba196f": {
+  "feed": "Technica",
+  "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+  "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Independent environmental scientists in Iowa said on Wednesday that early data from their air monitoring and surface dust sampling suggest that the Army's detonation last week of several tons of deteriorated lead azide did not launch a miles-long plume of neurotoxic lead , as modeling had suggested. \"I think overall, our preliminary findings, while work is still ongoing, is all very good news,” David Cwiertny told WBUR Wednesday ."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "a9e9b1dcd72200be": {
+  "feed": "Apple ML Research",
+  "title": "TIDE: Every Layer Knows the Token Beneath the Context",
+  "link": "https://machinelearning.apple.com/research/tide-token-embedding",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "We revisit a universally accepted but under-examined design choice in every modern LLM: a token index is looked up once at the input embedding layer and then permanently discarded. This single-injection assumption induces two structural failures: (i) the Rare Token Problem, where a Zipf-type distribution of vocabulary causes rare-token embeddings are chronically under-trained due to receiving a fraction of the cumulative gradient signal compared to common tokens; and (ii) the Contextual Collapse Problem, where limited parameters models map distributionally similar tokens to indistinguishable…"
+  ],
+  "published_on": "2026-11-11"
+ },
+ "a7ba952ed867e5a7": {
+  "feed": "OpenAI News",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 2, 2026 Company OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots Teams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "1892b127ca8ef8d1": {
+  "feed": "Hugging Face Blog",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "date": "2026-12-03",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "EVA-Bench Goes Multilingual: What English Scores Don't Tell You Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> EVA-Bench Goes Multilingual: What English Scores Don't Tell You Enterprise Article Published December 2, 2026 Upvote 28 +22 Tara Bogavelli tarabogavelli Follow ServiceNow-AI Raghav Mehndiratta rmehndir Follow ServiceNow-AI Fanny Riols FannyRiols Follow ServiceNow-AI Katrina Stankiewicz kstankiewicz Follow ServiceNow-AI Gabrielle Gauthier Melancon gabegma Follow ServiceNow-AI Joseph Marinier Joseph-Marinier Follow ServiceNow-AI Lindsay Brin lindsaybrin Follow ServiceNow-AI Shama Gupta shamagupta Follow ServiceNow-AI Nifemi Bamgbose onifemibam Follow ServiceNow-AI :last-child]:mb-0\"> Multilingual Challenges for Voice Agents Extending EVA-Bench to Realistic Multilingual Settings Localized Data Language-Aware Metrics Language-Specific Failures in Practice Letter–Digit Homophones Speaker Gender Agreement Spelled Identifiers Across Scripts How We Characterize Multilingual Performance Results Finding 1: English Rankings Don't Hold in Every Language Finding 2: Some Languages Are Much Harder Than Others Finding 3: Systems Struggle More on Some Metrics Than Others Finding 4: No System Is Accurate Across All Languages Limitations Extension to Additional Languages Takeaways Future Work References Most existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]."
+  ],
+  "published_on": "2026-12-02"
  }
 }
