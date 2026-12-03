@@ -8447,5 +8447,16 @@
   "why": "",
   "points": [],
   "published_on": "2026-10-12"
+ },
+ "e5ac4ac02b4b075d": {
+  "url": "https://hs-black.github.io/posts/scaling-gpu-kernels/",
+  "title": "GPU 内核与 FlashAttention · Zunzhe Zhang",
+  "domain": "hs-black.github.io",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-03",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-10-19"
  }
 }
