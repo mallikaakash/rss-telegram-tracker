@@ -8458,5 +8458,16 @@
   "why": "",
   "points": [],
   "published_on": "2026-10-19"
+ },
+ "b7cd64c01ea87b52": {
+  "url": "https://doi.org/10.48550/arxiv.2611.26756",
+  "title": "[2611.26756] Reinforcement Learning Restores Reasoning after Corrupted SFT",
+  "domain": "doi.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-04",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-19"
  }
 }
