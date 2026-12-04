@@ -110816,5 +110816,341 @@
    "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding.... Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding. Fast decoding is essential for correcting errors as a quantum computer runs, making it a key challenge for fault-tolerant quantum computing."
   ],
   "published_on": "2026-12-02"
+ },
+ "28b623dd60bf5fbc": {
+  "feed": "YC Hacker News",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "link": "https://an.dywa.ng/ecc.html",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Speculative cryptography analysis that is tangential to backend engineering and LLM training priorities.",
+  "points": [
+   "Speculates that recent cryptographic advisories against 256-bit elliptic curves stem from AI models independently discovering known weaknesses."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "ffe471c205ef6283": {
+  "feed": "Technica",
+  "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+  "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "General viral news story completely unrelated to ML, backend systems, or engineering.",
+  "points": [
+   "An influencer was arrested following a stunt in the flooded LA River."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "964880bd9fecdd7f": {
+  "feed": "Google Research",
+  "title": "Commitment tuning: Training reasoning models without annotated rationales",
+  "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+  "date": "2026-12-05",
+  "tier": "must_read",
+  "why": "Directly targets LLM reasoning and post-training methods without requiring expensive annotated rationale datasets.",
+  "points": [
+   "Introduces 'Commitment tuning' and a novel post-training loss family (J_Q) for training reasoning models.",
+   "Enables models to develop strong chain-of-thought and reasoning capabilities without human-annotated rationales.",
+   "Provides an alternative post-training paradigm for reasoning models that bypasses costly rationale curation."
+  ],
+  "published_on": "2026-12-04"
+ },
+ "9d20888656615720": {
+  "feed": "OpenAI News",
+  "title": "Expanding AI access for California’s public servants",
+  "link": "https://openai.com/index/expanding-ai-access-california-government",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Corporate partnership and public sector sales announcement with zero engineering substance.",
+  "points": [
+   "OpenAI partners with the State of California to offer discounted ChatGPT Enterprise access to government workers."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "marketing"
+ },
+ "294380d1fa5d8b93": {
+  "feed": "Hugging Face Blog",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "date": "2026-12-05",
+  "tier": "worth_a_skim",
+  "why": "Useful case study on compressing a 3.6B robotics VLA model for real-time edge hardware execution.",
+  "points": [
+   "Compresses π0.5 from 3.62B to ~1.5B parameters (~60% reduction) using CompactifAI while improving MolmoSpaces accuracy from 20.5% to 30.8%.",
+   "Reduces inference latency by 40-50% and peak memory to under 3.7 GB, enabling deployment on Jetson Orin Nano (230 ms).",
+   "Demonstrates that aggressively compressed small models can outperform full-size baselines under domain adaptation."
+  ],
+  "published_on": "2026-12-04"
+ },
+ "14801dcea69b8d95": {
+  "feed": "Simon Willison",
+  "title": "November sponsors-only newsletter",
+  "link": "https://simonwillison.net/2026/Dec/4/november/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Paywalled sponsor newsletter recap containing no original technical details.",
+  "points": [
+   "Summary post linking to monthly sponsor newsletter topics covering coding agents and model releases."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "shallow"
+ },
+ "8f6961c6d98b0948": {
+  "feed": "Meta Engineering",
+  "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+  "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+  "date": "2026-12-05",
+  "tier": "must_read",
+  "why": "Top-tier engineering deep dive from Meta on scaling long-context sequence retrieval for large-scale recommendation systems.",
+  "points": [
+   "Adapts RAG architectures to user engagement history, delivering a 1% CTR lift and 1.2% conversion rate lift across Facebook Feed and Reels.",
+   "Achieves 5-10x compute efficiency compared to traditional linear history scaling.",
+   "Replaces rigid LastN rolling windows with query-based retrieval against indexed event histories to mitigate catastrophic forgetting."
+  ],
+  "published_on": "2026-12-04"
+ },
+ "d7c7209c77f379fa": {
+  "feed": "Modal Blog",
+  "title": "How Kepler built a model factory on Modal to read every number in a firm's documents",
+  "link": "https://modal.com/blog/kepler-case-study",
+  "date": "2026-12-05",
+  "tier": "worth_a_skim",
+  "why": "Practical look at building a hybrid enterprise ML architecture on Modal combining proprietary small models and frontier LLMs.",
+  "points": [
+   "Architects a system splitting tasks: frontier LLMs handle conversational reasoning, while in-house models handle OCR, extraction, and entity resolution.",
+   "Runs the complete ML lifecycle (data prep, distributed training, evaluation, inference) serverless on Modal's GPU infrastructure.",
+   "Highlights the challenge where document footnotes sit a median of 559 tokens away from associated financial figures."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "b245a279424981c1": {
+  "feed": "Shopify Engineering",
+  "title": "Inside Shopify's BFCM war room",
+  "link": "https://shopify.engineering/bfcm-war-room",
+  "date": "2026-12-05",
+  "tier": "worth_a_skim",
+  "why": "Impressive production metrics and infrastructure war story demonstrating massive peak scale during BFCM.",
+  "points": [
+   "Handled peak edge traffic of 13.1M rps and 3.42 Tbps across dual CDNs (Cloudflare and Google).",
+   "Database fleet scaled to 71.2M MySQL QPS, 315M Memcached commands/sec, and 8.2M Spanner requests/sec.",
+   "Ingested ~305 GB of logs, traces, and telemetry per second while processing 698K background jobs per second."
+  ],
+  "published_on": "2026-12-04"
+ },
+ "fddf6e2341bf2439": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+  "link": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+  "date": "2026-12-05",
+  "tier": "must_read",
+  "why": "Directly tackles production inference serving performance engineering, KV cache tuning, and kernel optimization.",
+  "points": [
+   "Automates inference performance tuning across KV cache sizing, dynamic batch sizes, CUDA graphs, and speculative decoding.",
+   "Delivers up to 2x throughput improvements on open-weight models without manual weeks-long optimization loops.",
+   "Standardizes deployment runtimes across diverse GPU targets using NVIDIA NIM."
+  ],
+  "published_on": "2026-12-04"
+ },
+ "977b13d55e777f24": {
+  "feed": "YC Hacker News",
+  "title": "Claude still falls for old jailbreak exploits",
+  "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Brief news snippet regarding existing Claude jailbreak prompts with minimal technical depth.",
+  "points": [
+   "IEEE Spectrum reports that Anthropic's Claude remains susceptible to previously documented jailbreak techniques."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "shallow"
+ },
+ "7c8057d636e34d4b": {
+  "feed": "Technica",
+  "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+  "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Political hearing coverage and CEO controversies irrelevant to technical infrastructure or ML engineering.",
+  "points": [
+   "Jensen Huang faced questioning before the US Senate regarding national security and chip smuggling allegations."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "257bab04e1f6a924": {
+  "feed": "OpenAI News",
+  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "link": "https://openai.com/business/customer-stories/godaddy",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Marketing case study highlighting enterprise adoption of OpenAI security tooling.",
+  "points": [
+   "GoDaddy uses OpenAI Daybreak Blue and Red models for code reviews, automated pentesting, and threat modeling."
+  ],
+  "published_on": "2026-12-02",
+  "reject_reason": "marketing"
+ },
+ "6b603d60703f95d7": {
+  "feed": "Simon Willison",
+  "title": "datasette 1.0a46",
+  "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Minor release notes for an open-source alpha library.",
+  "points": [
+   "Datasette 1.0a46 adds support for importing large CSV files and displays incoming foreign key relationships."
+  ],
+  "published_on": "2026-12-01",
+  "reject_reason": "shallow"
+ },
+ "a76e023376855b9c": {
+  "feed": "Shopify Engineering",
+  "title": "Product option standardization: Making product choices clear to AI",
+  "link": "https://shopify.engineering/option-standardization",
+  "date": "2026-12-05",
+  "tier": "worth_a_skim",
+  "why": "Good applied ML walkthrough on resolving sparse, messy tabular and categorical entities using LLMs.",
+  "points": [
+   "Uses LLM-based entity standardization to normalize mismatched product options and variants across merchants into a unified catalog.",
+   "Addresses multimodal naming discrepancies across languages and merged attributes (e.g., separating combined style and size tags).",
+   "Exposes structured catalog data to downstream AI shopping agents via unified APIs."
+  ],
+  "published_on": "2026-12-04"
+ },
+ "da23ca7d125d3a07": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+  "link": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+  "date": "2026-12-05",
+  "tier": "must_read",
+  "why": "Essential read for distributed LLM pretraining infrastructure and tracking hardware efficiency at scale.",
+  "points": [
+   "Introduces Tensor Flop Utilization (TFU) as a scalable, hardware-telemetry-driven proxy for Model FLOPs Utilization (MFU).",
+   "Solves the limitation of MFU formulas by pulling empirical execution counters directly from large GPU fleets during training.",
+   "Provides actionable validation metrics to diagnose GPU pipeline stalls and distributed communication overhead."
+  ],
+  "published_on": "2026-12-04"
+ },
+ "d5621efc9913a329": {
+  "feed": "YC Hacker News",
+  "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+  "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Local interest human story regarding damaged books.",
+  "points": [
+   "A collection of rare occult books was destroyed in a highway truck accident."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "d11da8cbbe9cb677": {
+  "feed": "Technica",
+  "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+  "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Startup governance drama and legal disputes unrelated to core engineering.",
+  "points": [
+   "Humanoid robotics startup Foundation Future Industries faces executive fallout and lawsuits over missed payroll and personal loans."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "f9f78bf750281d1a": {
+  "feed": "OpenAI News",
+  "title": "Momentic builds software tests that adapt as products change",
+  "link": "https://openai.com/business/customer-stories/momentic",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Vendor promotional story focused on commercial QA agent software.",
+  "points": [
+   "Momentic leverages GPT-6.2 Sol and Luna to power self-updating automated UI end-to-end tests."
+  ],
+  "published_on": "2026-12-02",
+  "reject_reason": "marketing"
+ },
+ "65d50cc0e29f8cad": {
+  "feed": "Simon Willison",
+  "title": "ty 1.0",
+  "link": "https://simonwillison.net/2026/Dec/1/ty/",
+  "date": "2026-12-05",
+  "tier": "worth_a_skim",
+  "why": "Highly relevant backend tooling upgrade with impressive real-world performance benchmarks at OpenAI scale.",
+  "points": [
+   "Astral's fast Python type checker 'ty' hits 1.0 and is now production-ready.",
+   "OpenAI migrated multi-million-line Python codebases to ty, achieving a median 24x speedup and 73% peak memory reduction.",
+   "Includes built-in support for Django codebases via django-types."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "1ca4ddcfe3123660": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+  "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+  "date": "2026-12-05",
+  "tier": "worth_a_skim",
+  "why": "Relevant to AI agent infrastructure and minimizing guardrail decision latency during inference pipelines.",
+  "points": [
+   "Explores deploying low-latency models for real-time security checking of agent tool calls and prompts.",
+   "Optimizes inference latency using specialized LPX hardware to ensure security policies do not bottleneck agent runtime."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "feb46bcae4230a36": {
+  "feed": "YC Hacker News",
+  "title": "Into which trinitarian heresy hath ye fallen?",
+  "link": "https://blesswrong.com",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Content-free forum post on theological concepts.",
+  "points": [
+   "A Hacker News post linking to an external humor/theology discussion with no technical content."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "3a60597f214b974a": {
+  "feed": "Technica",
+  "title": "Chrome will stop trusting popular HTTPS certificates in March",
+  "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+  "date": "2026-12-05",
+  "tier": "worth_a_skim",
+  "why": "Critical infrastructure security alert for backend engineers managing TLS certificates and web traffic.",
+  "points": [
+   "Chrome will untrust CA keys using ECDSA P-256 starting March 15, 2027, triggering full-page browser security warnings.",
+   "An estimated 27.5% of active TLS certificates issued in November 2026 rely on P-256 and will require rotation.",
+   "Google recommends migrating to CNSA 1.0-compliant suites, hybrid ML-KEM post-quantum key exchange, and Merkle Tree Certificates."
+  ],
+  "published_on": "2026-12-04"
+ },
+ "472e764eb88a464d": {
+  "feed": "OpenAI News",
+  "title": "Bringing dots to more people in ChatGPT",
+  "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Consumer product feature launch announcement for ChatGPT Plus.",
+  "points": [
+   "OpenAI expands 'dots', a proactive personal assistant feature in ChatGPT, across international paid tiers."
+  ],
+  "published_on": "2026-12-02",
+  "reject_reason": "marketing"
+ },
+ "a72faa6ecb7af703": {
+  "feed": "Simon Willison",
+  "title": "AT Protocol: The Spaces Public Beta is Now Live",
+  "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+  "date": "2026-12-05",
+  "tier": "worth_a_skim",
+  "why": "Insightful distributed protocol design for introducing private group access controls onto decentralized data stores.",
+  "points": [
+   "AT Protocol adds 'Spaces' to enable selective, private data sharing on top of previously public-only networks.",
+   "Data remains hosted on user Personal Data Servers (PDS) but can now be scoped to private groups and communities.",
+   "Provides a new decentralized architecture for building private and authenticated peer-to-peer applications."
+  ],
+  "published_on": "2026-12-01"
  }
 }

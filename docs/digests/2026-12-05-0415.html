@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digest &middot; Sat 05 Dec 2026, 04:15 IST</title><style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3ead6; --panel:#fbf6ea; --border:#cdb98c; --border-strong:#a8905f;
+  --text:#241c10; --muted:#7a6a4c; --accent:#9c3b1a; --link:#7a3315;
+  --must-bg:#9c3b1a; --must-fg:#f6ecd9;
+  --skim-bg:#9c7a1f; --skim-fg:#231a06;
+  --low-bg:#6b6b4c; --low-fg:#f0ead9;
+  --gem-bg:#3c5c3a; --gem-fg:#f0ead9;
+  --font-serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;
+  --font-mono:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#191309; --panel:#211a10; --border:#4a3c26; --border-strong:#6b5636;
+    --text:#e9dfc4; --muted:#a3906c; --accent:#d4763f; --link:#e08a52;
+    --must-bg:#7a2c12; --must-fg:#f6ecd9;
+    --skim-bg:#7a5f16; --skim-fg:#f6ecd9;
+    --low-bg:#4a4a36; --low-fg:#d9d2ba;
+    --gem-bg:#2e4a2c; --gem-fg:#e9dfc4;
+  }
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font-serif);background:var(--bg);color:var(--text);
+ max-width:720px;margin:0 auto;padding:28px 18px 70px;line-height:1.6}
+a{color:var(--link)}
+h1{font-family:var(--font-mono);font-size:1.05rem;font-weight:700;
+ letter-spacing:.02em;text-transform:uppercase;margin-bottom:6px}
+.meta{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-bottom:22px;text-transform:uppercase;letter-spacing:.04em;
+ border-bottom:1px solid var(--border);padding-bottom:12px}
+.meta a{color:var(--muted)}
+.tldr{background:var(--panel);border:1px solid var(--border);
+ border-left:4px solid var(--accent);padding:14px 16px;margin-bottom:26px;
+ font-size:.98rem}
+.card{background:var(--panel);border:1px solid var(--border);
+ box-shadow:3px 3px 0 0 var(--border);padding:16px 18px;margin:0 0 18px}
+.badge{display:inline-block;font-family:var(--font-mono);font-size:.68rem;
+ font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+ padding:2px 7px;border:1px solid rgba(0,0,0,.15);margin-bottom:9px}
+.badge.must{background:var(--must-bg);color:var(--must-fg)}
+.badge.skim{background:var(--skim-bg);color:var(--skim-fg)}
+.badge.low{background:var(--low-bg);color:var(--low-fg)}
+.badge.gem{background:var(--gem-bg);color:var(--gem-fg)}
+.src{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-left:8px;text-transform:uppercase;letter-spacing:.03em}
+.card h2{font-size:1.08rem;line-height:1.4;margin:2px 0 8px;font-weight:700}
+.card h2 a{text-decoration:none;color:var(--text)}
+.card h2 a:hover{color:var(--accent)}
+.why{color:var(--muted);font-size:.88rem;font-style:italic;margin-bottom:9px;
+ border-left:2px solid var(--border);padding-left:10px}
+ul{padding-left:20px}
+li{font-size:.92rem;margin-bottom:5px}
+.section{margin:30px 0 12px;font-family:var(--font-mono);font-size:.74rem;
+ font-weight:700;color:var(--muted);text-transform:uppercase;
+ letter-spacing:.08em;border-bottom:1px solid var(--border);padding-bottom:6px}
+.idx a{display:block;padding:12px 14px;background:var(--panel);
+ border:1px solid var(--border);box-shadow:3px 3px 0 0 var(--border);
+ margin-bottom:10px;text-decoration:none;color:var(--text)}
+.idx .sub{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-top:3px;text-transform:uppercase;letter-spacing:.03em}
+.stamp{font-family:var(--font-mono);color:var(--muted);font-size:.7rem;
+ float:right;text-transform:uppercase}
+.toolbar{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.toolbar input[type=text]{font-family:var(--font-mono);font-size:.85rem;
+ background:var(--panel);color:var(--text);border:1px solid var(--border);
+ padding:8px 10px;flex:1;min-width:160px}
+.toolbar input[type=text]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.chip{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;
+ letter-spacing:.04em;background:var(--panel);color:var(--muted);
+ border:1px solid var(--border);padding:7px 11px;cursor:pointer;user-select:none}
+.chip.active{background:var(--accent);color:var(--must-fg);border-color:var(--accent)}
+.empty{color:var(--muted);font-size:.9rem;font-style:italic;padding:20px 0}
+</style></head><body><h1>Reading Digest</h1><div class="meta">Sat 05 Dec 2026, 04:15 IST &middot; 12 new posts &middot; <a href="../index.html">library</a> &middot; <a href="../runs.html">all runs</a></div><div class="tldr">&#9889; Google Research introduces commitment tuning for reasoning models, while Meta details ad history context scaling and NVIDIA unveils telemetry-based Tensor Flop Utilization for training efficiency.</div><div class="section">Must read &middot; 4</div><div class="card"><span class="badge must">Must read</span><span class="src">Google Research</span><h2><a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">Commitment tuning: Training reasoning models without annotated rationales</a></h2><div class="why">Directly targets LLM reasoning and post-training methods without requiring expensive annotated rationale datasets.</div><ul><li>Introduces &#x27;Commitment tuning&#x27; and a novel post-training loss family (J_Q) for training reasoning models.</li><li>Enables models to develop strong chain-of-thought and reasoning capabilities without human-annotated rationales.</li><li>Provides an alternative post-training paradigm for reasoning models that bypasses costly rationale curation.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Meta Engineering</span><h2><a href="https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/">Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling</a></h2><div class="why">Top-tier engineering deep dive from Meta on scaling long-context sequence retrieval for large-scale recommendation systems.</div><ul><li>Adapts RAG architectures to user engagement history, delivering a 1% CTR lift and 1.2% conversion rate lift across Facebook Feed and Reels.</li><li>Achieves 5-10x compute efficiency compared to traditional linear history scaling.</li><li>Replaces rigid LastN rolling windows with query-based retrieval against indexed event histories to mitigate catastrophic forgetting.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">NVIDIA Technical Blog</span><h2><a href="https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/">How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models</a></h2><div class="why">Directly tackles production inference serving performance engineering, KV cache tuning, and kernel optimization.</div><ul><li>Automates inference performance tuning across KV cache sizing, dynamic batch sizes, CUDA graphs, and speculative decoding.</li><li>Delivers up to 2x throughput improvements on open-weight models without manual weeks-long optimization loops.</li><li>Standardizes deployment runtimes across diverse GPU targets using NVIDIA NIM.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">NVIDIA Technical Blog</span><h2><a href="https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/">Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</a></h2><div class="why">Essential read for distributed LLM pretraining infrastructure and tracking hardware efficiency at scale.</div><ul><li>Introduces Tensor Flop Utilization (TFU) as a scalable, hardware-telemetry-driven proxy for Model FLOPs Utilization (MFU).</li><li>Solves the limitation of MFU formulas by pulling empirical execution counters directly from large GPU fleets during training.</li><li>Provides actionable validation metrics to diagnose GPU pipeline stalls and distributed communication overhead.</li></ul></div><div class="section">Worth a skim &middot; 8</div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model">Ash: a leading Physical AI model built for the edge</a></h2><div class="why">Useful case study on compressing a 3.6B robotics VLA model for real-time edge hardware execution.</div><ul><li>Compresses π0.5 from 3.62B to ~1.5B parameters (~60% reduction) using CompactifAI while improving MolmoSpaces accuracy from 20.5% to 30.8%.</li><li>Reduces inference latency by 40-50% and peak memory to under 3.7 GB, enabling deployment on Jetson Orin Nano (230 ms).</li><li>Demonstrates that aggressively compressed small models can outperform full-size baselines under domain adaptation.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Modal Blog</span><h2><a href="https://modal.com/blog/kepler-case-study">How Kepler built a model factory on Modal to read every number in a firm&#x27;s documents</a></h2><div class="why">Practical look at building a hybrid enterprise ML architecture on Modal combining proprietary small models and frontier LLMs.</div><ul><li>Architects a system splitting tasks: frontier LLMs handle conversational reasoning, while in-house models handle OCR, extraction, and entity resolution.</li><li>Runs the complete ML lifecycle (data prep, distributed training, evaluation, inference) serverless on Modal&#x27;s GPU infrastructure.</li><li>Highlights the challenge where document footnotes sit a median of 559 tokens away from associated financial figures.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Shopify Engineering</span><h2><a href="https://shopify.engineering/bfcm-war-room">Inside Shopify&#x27;s BFCM war room</a></h2><div class="why">Impressive production metrics and infrastructure war story demonstrating massive peak scale during BFCM.</div><ul><li>Handled peak edge traffic of 13.1M rps and 3.42 Tbps across dual CDNs (Cloudflare and Google).</li><li>Database fleet scaled to 71.2M MySQL QPS, 315M Memcached commands/sec, and 8.2M Spanner requests/sec.</li><li>Ingested ~305 GB of logs, traces, and telemetry per second while processing 698K background jobs per second.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Shopify Engineering</span><h2><a href="https://shopify.engineering/option-standardization">Product option standardization: Making product choices clear to AI</a></h2><div class="why">Good applied ML walkthrough on resolving sparse, messy tabular and categorical entities using LLMs.</div><ul><li>Uses LLM-based entity standardization to normalize mismatched product options and variants across merchants into a unified catalog.</li><li>Addresses multimodal naming discrepancies across languages and merged attributes (e.g., separating combined style and size tags).</li><li>Exposes structured catalog data to downstream AI shopping agents via unified APIs.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Simon Willison</span><h2><a href="https://simonwillison.net/2026/Dec/1/ty/">ty 1.0</a></h2><div class="why">Highly relevant backend tooling upgrade with impressive real-world performance benchmarks at OpenAI scale.</div><ul><li>Astral&#x27;s fast Python type checker &#x27;ty&#x27; hits 1.0 and is now production-ready.</li><li>OpenAI migrated multi-million-line Python codebases to ty, achieving a median 24x speedup and 73% peak memory reduction.</li><li>Includes built-in support for Django codebases via django-types.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">NVIDIA Technical Blog</span><h2><a href="https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/">Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX</a></h2><div class="why">Relevant to AI agent infrastructure and minimizing guardrail decision latency during inference pipelines.</div><ul><li>Explores deploying low-latency models for real-time security checking of agent tool calls and prompts.</li><li>Optimizes inference latency using specialized LPX hardware to ensure security policies do not bottleneck agent runtime.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Technica</span><h2><a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/">Chrome will stop trusting popular HTTPS certificates in March</a></h2><div class="why">Critical infrastructure security alert for backend engineers managing TLS certificates and web traffic.</div><ul><li>Chrome will untrust CA keys using ECDSA P-256 starting March 15, 2027, triggering full-page browser security warnings.</li><li>An estimated 27.5% of active TLS certificates issued in November 2026 rely on P-256 and will require rotation.</li><li>Google recommends migrating to CNSA 1.0-compliant suites, hybrid ML-KEM post-quantum key exchange, and Merkle Tree Certificates.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Simon Willison</span><h2><a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">AT Protocol: The Spaces Public Beta is Now Live</a></h2><div class="why">Insightful distributed protocol design for introducing private group access controls onto decentralized data stores.</div><ul><li>AT Protocol adds &#x27;Spaces&#x27; to enable selective, private data sharing on top of previously public-only networks.</li><li>Data remains hosted on user Personal Data Servers (PDS) but can now be scoped to private groups and communities.</li><li>Provides a new decentralized architecture for building private and authenticated peer-to-peer applications.</li></ul></div></body></html>
