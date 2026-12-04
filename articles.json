@@ -110516,5 +110516,305 @@
    "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most... Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most advanced infrastructure in the data center, but integrating every layer remains challenging."
   ],
   "published_on": "2026-12-03"
+ },
+ "aee9a77e6c0c98ef": {
+  "feed": "YC Hacker News",
+  "title": "How I almost found the eMudhra d=4 Private Key",
+  "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How I almost found the eMudhra d=4 Private Key - Hanno's blog How I almost found the eMudhra d=4 Private Key Hanno's Blog Thursday, December 3. 2026 How I almost found the eMudhra d=4 Private Key Recently, it was discovered that the private keys belonging to multiple issuing certificates from the certificate authority eMudhra were insecure . While there have been plenty of security incidents affecting WebPKI certificate authorities in the past, something like that has never happened before: a full compromise of private keys able to issue trusted web certificates."
+  ],
+  "published_on": "2026-12-04"
+ },
+ "d00aad773cc65cf4": {
+  "feed": "Technica",
+  "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+  "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "It's once again that special time of year when we give you a chance to do well by doing good. That's right—it's the 2026 edition of our annual Charity Drive. Every year since 2007 , we've encouraged readers to give to Penny Arcade's Child's Play charity , which provides toys and games to kids being treated in hospitals around the world. In recent years, we've added the Electronic Frontier Foundation to our charity push, aiding in their efforts to defend Internet freedom."
+  ],
+  "published_on": "2026-12-04"
+ },
+ "469bfc875ded5c06": {
+  "feed": "Apple ML Research",
+  "title": "Statistically Optimal and Near Linear Time Hypothesis Selection",
+  "link": "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "In hypothesis selection we are given n distributions q_1, …, q_n on a countable domain X and samples from an unknown distribution p. The goal is a distribution q with TV(p, q) ≤ α min_i TV(p, q_i) + ε. The factor α = 2 is optimal for algorithms using a number of samples from p that is independent of |X|, and in general only improper learners achieve it."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "66a22631f3539625": {
+  "feed": "OpenAI News",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "link": "https://openai.com/business/customer-stories/pillsbury",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Pillsbury is rethinking access to its collective legal knowledge | OpenAI Skip to main content Why OpenAI Products Solutions Resources Customers Pricing Try OpenAI Contact sales Why OpenAI Products Solutions Resources Customers Pricing Contact sales Try OpenAI OpenAI December 3, 2026 Pillsbury is rethinking access to its collective legal knowledge Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "89c5d2b005a4a44c": {
+  "feed": "Hugging Face Blog",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs Team Article Published December 3, 2026 Upvote 23 +17 Khurram Azeem Hashmi Khashmi Follow qvac Rishabh Jain rishabhja Follow qvac Nicholas Moratelli NicholasMoratelli Follow qvac Changdae Park cdpark Follow qvac Louis Louis1239 Follow qvac pengfei pfwei Follow qvac Tianchi Liu liu-tianchi Follow qvac Amril Nurman Nurman Follow qvac :last-child]:mb-0\"> Key Highlights</strong>\",\"children\":[],\"isValid\":true,\"title\":\"Key Highlights\"},{\"id\":\"copyright-complaints\",\"label\":\"<strong>Copyright Complaints</strong>\",\"children\":[],\"isValid\":true,\"title\":\"Copyright Complaints\"},{\"id\":\"broader-vision\",\"label\":\"<strong>Broader Vision</strong>\",\"children\":[],\"isValid\":true,\"title\":\"Broader Vision\"},{\"id\":\"1-document-understanding--dense-ocr-cloud-level-fidelity-on-device\",\"label\":\"<strong>1."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "6c68edb83f2ac10f": {
+  "feed": "MIT News (AI)",
+  "title": "A new form of memory helps robots learn complex skills",
+  "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "If “to err is human,” you could say robots are superhuman. They’re more error-prone than we are, even when tasked with things like home and factory chores that we might consider easy. One reason for these mistakes is that robots struggle to extract relevant details from the past and act on them in real-time, even with vision-language models (VLMs), which interpret visual inputs, such as videos and images, along with natural language."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "f1e3b90038dc1fab": {
+  "feed": "Simon Willison",
+  "title": "Quoting Matthew Prince",
+  "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare"
+  ],
+  "published_on": "2026-12-03"
+ },
+ "daf2c2f04fe75fb8": {
+  "feed": "ClickHouse",
+  "title": "Atlys accelerates travel-visa analytics by 28x with ClickHouse Cloud",
+  "link": "https://clickhouse.com/blog/atlys-rebuilds-data-stack-on-clickhouse-cloud",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> Atlys accelerates travel-visa analytics by 28x with ClickHouse Cloud | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "1f29bad36629b955": {
+  "feed": "GitHub Engineering",
+  "title": "Building the Agent Host Protocol for sessions that continue across devices",
+  "link": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Models are now good enough to work for hours or even days on their own. You don’t have to watch over every thing they do, but you still need to be able to check in, no matter where you are. An agent can’t live only inside one application. The work should continue even If you close a window or switch devices. In GitHub Copilot you can start an agent session in one place and pick it up in another."
+  ],
+  "published_on": "2026-11-17"
+ },
+ "43de80fe983cace2": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+  "link": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and... As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an extension of NVIDIA Alpamayo beyond passenger vehicles to additional embodiments and new navigation domains."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "8a932c0e64dc1d0a": {
+  "feed": "YC Hacker News",
+  "title": "An OS with no threads: The Actor Model",
+  "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "An OS with no threads - The Actor Model // TimDbg TimDbg About - Tags The art and science of debugging. And other stuff like that. Former debugger/hypervisor/emulator engineer. Co-founded Augmend Github YouTube An OS with no threads - The Actor Model calendar Dec 3, 2026 clock 15 min read If you read my last post , you know that I’m making my own OS, DbgOS ."
+  ],
+  "published_on": "2026-12-04"
+ },
+ "179f3baca03445f7": {
+  "feed": "Technica",
+  "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+  "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Amazon has begun requiring that AI-enabled children's toys go through an \"enhanced safety listing compliance\" pre-approval process before they can be sold on the platform. The move comes after a number of investigations found many of these toys sharing dangerous and/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "7cc7cf0edc0be18f": {
+  "feed": "Apple ML Research",
+  "title": "Points That Matter: Informative Point Selection for Training-Free Referring Segmentation",
+  "link": "https://machinelearning.apple.com/research/informative-point-selection",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "A small set of point prompts can connect language-based localization to pixel-level segmentation, but its usefulness depends on which points are selected. A coarse bounding box may include distractors and background, and poorly chosen points can further misdirect the segmenter. We study how to construct informative prompts under a small point budget without task-specific training."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "94e1925493f4c6d4": {
+  "feed": "OpenAI News",
+  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "link": "https://openai.com/business/customer-stories/leave-a-nest",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How Leave a Nest’s CIO caught an outdated slide with his dot | OpenAI Skip to main content Why OpenAI Products Solutions Resources Customers Pricing Try OpenAI Contact sales Why OpenAI Products Solutions Resources Customers Pricing Contact sales Try OpenAI OpenAI December 2, 2026 How Leave a Nest’s CIO caught an outdated slide with his dot His dot flagged an outdated slide and changed an employee’s usage limit at his direction."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "d477ee79a8a9d96e": {
+  "feed": "Hugging Face Blog",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "link": "https://huggingface.co/blog/voice-code-bench",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Voice Code Bench joins the Open ASR Leaderboard Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Voice Code Bench joins the Open ASR Leaderboard Published December 2, 2026 Update on GitHub Upvote 8 +2 Yi Zhong yizz-z Follow besimple-ai Eric Bezzam bezzam Follow :last-child]:mb-0\"> What happens when a voice agent gets your email or member ID wrong?"
+  ],
+  "published_on": "2026-12-02"
+ },
+ "e8a2dcab469a8a42": {
+  "feed": "Simon Willison",
+  "title": "Datasette Charts: Datasette Advent Day 2",
+  "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts"
+  ],
+  "published_on": "2026-12-02"
+ },
+ "132483240bb3d2ef": {
+  "feed": "ClickHouse",
+  "title": "Follow the WAL: Postgres to analytics on ClickHouse, Snowflake and Databricks",
+  "link": "https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> Follow the WAL: Postgres to analytics on ClickHouse, Snowflake and Databricks | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "df80b19f8850569f": {
+  "feed": "GitHub Engineering",
+  "title": "GitHub availability report: October 2026",
+  "link": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "We continue to share monthly updates on the work behind GitHub’s availability and reliability. The short version of October: we added substantial independently scalable Azure capacity and removed several ways that failures could escalate. However, write outages, monitoring gaps during data migrations, and a regional network disruption reinforced the need for capacity growth to be paired with safer operations, stronger isolation, and validated regional recovery."
+  ],
+  "published_on": "2026-11-13"
+ },
+ "44eb291473bb29d8": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+  "link": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents... Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents independently plan tasks, execute simulations, evaluate results, and self-correct across multiple iterations."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "c5cd353e3e396630": {
+  "feed": "YC Hacker News",
+  "title": "Why Aren't We Working Less?",
+  "link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Why Aren't We Working Less? Teodor Dermendzhiev Writing A data story · United States and Europe, 1870–2026 Why Aren't We Working Less? In 1930 Keynes predicted a fifteen-hour week by 2030. Output per hour has since risen as much as he said but the hours barely moved. And it looks like most of the money went somewhere else. Teodor Dermendzhiev · October 2026 · every number traceable to the sources at the end What's your guess?"
+  ],
+  "published_on": "2026-12-04"
+ },
+ "3540b55a16852343": {
+  "feed": "Technica",
+  "title": "Two intact royal tombs discovered in Guatemalan jungle",
+  "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Credit: National Geographic Credit: National Geographic Archaeologists have discovered two 1,650-year-old royal tombs in the Guatemalan jungle that could help resolve a long-standing debate about a crucial period in Maya history, according to a new article in National Geographic. While looters ransacked the area between the 1970s and the 1990s, these tombs remained undisturbed, enabling the team to retrieve several cultural treasures."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "97eeb16efc6f3bb5": {
+  "feed": "OpenAI News",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Joint statement on transition to post-quantum cryptography | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 2, 2026 Security Joint statement on transition to post-quantum cryptography A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "8e49ed977203b2c3": {
+  "feed": "Hugging Face Blog",
+  "title": "Evaluating agents entirely on the Hub",
+  "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Evaluating agents entirely on the Hub Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Evaluating agents on the Hub: a benchmark run with no machine of your own Published November 28, 2026 Update on GitHub Upvote 3 Niels Rogge nielsr Follow :last-child]:mb-0\"> In short Why run evaluations on the Hub The stack Adapter 1: Harbor environments on HF Jobs sandboxes Adapter 2: task images that a Space can't build Adapter 3: models from inside the sandbox Results on PLE What it cost Limitations What broke, and what we changed What's next Openings: run your own benchmark this way Acknowledgments and sources TDLR: Agents can now be evaluated on realistic, long-running benchmarks entirely on the Hugging Face Hub."
+  ],
+  "published_on": "2026-11-28"
+ },
+ "0f0397f300935ad1": {
+  "feed": "Simon Willison",
+  "title": "datasette 1.0a47",
+  "link": "https://simonwillison.net/2026/Dec/2/datasette/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "5b0c3979e1f0ab3b": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+  "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+  "date": "2026-12-04",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding.... Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding. Fast decoding is essential for correcting errors as a quantum computer runs, making it a key challenge for fault-tolerant quantum computing."
+  ],
+  "published_on": "2026-12-02"
  }
 }
