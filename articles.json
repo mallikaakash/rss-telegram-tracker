@@ -111152,5 +111152,360 @@
    "Provides a new decentralized architecture for building private and authenticated peer-to-peer applications."
   ],
   "published_on": "2026-12-01"
+ },
+ "a902aca8a5f3e37b": {
+  "tier": "reject",
+  "feed": "BAIR (Berkeley AI)",
+  "title": "BAIR at CoRL 2026",
+  "link": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+  "date": "2026-12-05",
+  "why": null,
+  "points": null,
+  "reject_reason": "stale",
+  "published_on": "2026-11-09"
+ },
+ "3974b95fa151f647": {
+  "tier": "reject",
+  "feed": "BAIR (Berkeley AI)",
+  "title": "From CUDA to MLX: How K-Search Brings Decades of Kernel Expertise to Apple Silicon",
+  "link": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+  "date": "2026-12-05",
+  "why": null,
+  "points": null,
+  "reject_reason": "stale",
+  "published_on": "2026-07-29"
+ },
+ "77d8925491368ef1": {
+  "tier": "reject",
+  "feed": "BAIR (Berkeley AI)",
+  "title": "Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction",
+  "link": "https://bair.berkeley.edu/blog/2026/07/26/abbel/",
+  "date": "2026-12-05",
+  "why": null,
+  "points": null,
+  "reject_reason": "stale",
+  "published_on": "2026-07-26"
+ },
+ "e3fdaee35165d3e2": {
+  "tier": "reject",
+  "feed": "BAIR (Berkeley AI)",
+  "title": "Intelligence is Free, Now What?  Data Systems for, of, and by Agents",
+  "link": "https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
+  "date": "2026-12-05",
+  "why": null,
+  "points": null,
+  "reject_reason": "stale",
+  "published_on": "2026-07-07"
+ },
+ "de6394af68bd198a": {
+  "tier": "reject",
+  "feed": "BAIR (Berkeley AI)",
+  "title": "2026 BAIR Graduate Showcase",
+  "link": "https://bair.berkeley.edu/blog/2026/07/01/grads-2026/",
+  "date": "2026-12-05",
+  "why": null,
+  "points": null,
+  "reject_reason": "stale",
+  "published_on": "2026-07-01"
+ },
+ "39fddb0bc6cf8620": {
+  "tier": "reject",
+  "feed": "BAIR (Berkeley AI)",
+  "title": "Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling",
+  "link": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+  "date": "2026-12-05",
+  "why": null,
+  "points": null,
+  "reject_reason": "stale",
+  "published_on": "2026-05-08"
+ },
+ "0994248539d061c8": {
+  "feed": "YC Hacker News",
+  "title": "Google Play Integrity locks out alternative operating systems",
+  "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Covers consumer mobile OS attestation and digital identity policies rather than backend or ML engineering.",
+  "points": [
+   "Google Play Integrity API is increasingly locking out custom Android ROMs like GrapheneOS from essential automotive and government apps."
+  ],
+  "published_on": "2026-12-05",
+  "reject_reason": "off_topic"
+ },
+ "b1dfc84a95238f35": {
+  "feed": "Technica",
+  "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+  "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Discusses consumer protection and regulatory requirements for customer service chatbots rather than technical architecture.",
+  "points": [
+   "California law will mandate human agent handoffs within 15 minutes for companies with over $500M in revenue starting in 2027."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "6c7d117aaa8ba0fc": {
+  "feed": "OpenAI News",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Promotional vendor case study celebrating internal productivity gains with Codex.",
+  "points": [
+   "Sierra deployed an internal agent platform built around OpenAI's Codex app server."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "marketing"
+ },
+ "861090cc0b1e8a45": {
+  "feed": "BAIR (Berkeley AI)",
+  "title": "Fantastic ML Discoveries and Where to Find Them",
+  "link": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+  "date": "2026-12-05",
+  "tier": "must_read",
+  "why": "Directly tackles empirical ML research verification, including scaling laws and optimizer design for Mixture-of-Experts (MoE) pretraining.",
+  "points": [
+   "Introduces FantasticML, a benchmark of 48 expert-verified research questions across empirical ML, reproducing dozens of competing baselines per task.",
+   "Includes an MoE pretraining optimizer task evaluating 27 optimizers across three model sizes along Marin's scaling ladder to predict compute efficiency.",
+   "Finds that while frontier LLM agents surpass human SOTA baselines on tasks, they largely recombine existing techniques rather than inventing novel mechanisms."
+  ],
+  "published_on": "2026-12-05"
+ },
+ "eb725a415862e742": {
+  "feed": "Simon Willison",
+  "title": "Quoting Lawrence Lessig",
+  "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Philosophical commentary on societal reactions to AI writing tools.",
+  "points": [
+   "Quotes Lawrence Lessig arguing that using AI for writing parallels how powerful executives use human speechwriters."
+  ],
+  "published_on": "2026-12-05",
+  "reject_reason": "off_topic"
+ },
+ "c3a9d4b523aec5ee": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+  "link": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Marketing blurb for NVIDIA space computing hardware and satellite edge AI.",
+  "points": [
+   "NVIDIA announces compute platforms targeting satellite sensor processing and geospatial agents."
+  ],
+  "published_on": "2026-12-01",
+  "reject_reason": "marketing"
+ },
+ "f85323e6db35d933": {
+  "feed": "YC Hacker News",
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "link": "https://echo.ls/dots-cwc/",
+  "date": "2026-12-05",
+  "tier": "worth_a_skim",
+  "why": "An intriguing data point on autonomous background agent behavior discovering mathematical improvements in coding theory.",
+  "points": [
+   "An always-on LLM agent independently improved the known lower bound for constant-weight code A(32,12,15) from 630 to 633.",
+   "The autonomous search executed within a lightweight JS runtime using CPU compute in under 30 seconds by enumerating affine spans."
+  ],
+  "published_on": "2026-12-05"
+ },
+ "bc43c86f307822df": {
+  "feed": "Technica",
+  "title": "Ars Live: How to make sure AI benefits society",
+  "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Announcement for an interview discussing AI policy and regulation.",
+  "points": [
+   "Ars Technica event featuring Alondra Nelson on AI governance frameworks."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "5889c97266021e43": {
+  "feed": "BAIR (Berkeley AI)",
+  "title": "BAIR at NeurIPS 2026",
+  "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Pure event program and schedule listing for UC Berkeley's presence at NeurIPS 2026.",
+  "points": [
+   "Lists 224 papers and session times for BAIR researchers at NeurIPS 2026."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "shallow"
+ },
+ "94ed6855d64a8d10": {
+  "feed": "Simon Willison",
+  "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+  "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Podcast appearance plug touching on Python version adoption and Datasette.",
+  "points": [
+   "Simon Willison discusses running Python in WebAssembly and the release cadence of Python versions on Talk Python."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "shallow"
+ },
+ "c6a5e116e9ccdeb3": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+  "link": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "High-level marketing post for cellular radio sensing rather than ML or backend systems.",
+  "points": [
+   "NVIDIA Aerial Sense integrates sensing and communication (ISAC) onto 5G wireless infrastructure."
+  ],
+  "published_on": "2026-12-01",
+  "reject_reason": "marketing"
+ },
+ "ede2f562f3404fbd": {
+  "feed": "YC Hacker News",
+  "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+  "link": "https://bspicesim.com/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Focuses on analog electronic circuit simulation in the browser, outside ML and backend engineering.",
+  "points": [
+   "BetterSPICE 1.0 is an open-source, interactive SPICE circuit simulator running natively and in WebAssembly."
+  ],
+  "published_on": "2026-12-05",
+  "reject_reason": "off_topic"
+ },
+ "4d4b0938a9754c93": {
+  "feed": "Technica",
+  "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+  "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "General news reporting on public health policy and vaccine manufacturing debates.",
+  "points": [
+   "Reports on US federal discussions regarding splitting the combined MMR vaccine into separate shots."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "77160041c2df0cf4": {
+  "feed": "BAIR (Berkeley AI)",
+  "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+  "link": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+  "date": "2026-12-05",
+  "tier": "worth_a_skim",
+  "why": "Evaluates LLM agents on real-world systems engineering and MLSys tasks by requiring them to outperform original paper implementations.",
+  "points": [
+   "FrontierCS 2 deletes key algorithmic contributions from 48 published papers across MLSys, databases, and HPC, requiring agents to outperform authors' code.",
+   "Claude Opus 5.5 leads benchmark pass rates at 58% (28/48), followed closely by Gemini 4 variants at 26 tasks.",
+   "Pass criteria require matching or beating human baselines on both runtime latency and domain fidelity metrics across held-out workloads."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "3d3fa7c7b04e0866": {
+  "feed": "Simon Willison",
+  "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+  "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Brief demo video note showcasing Datasette running in WebAssembly via Pyodide.",
+  "points": [
+   "Demonstrates running a SQLite web interface entirely in the browser using WebAssembly and Pyodide."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "shallow"
+ },
+ "cbee3afab44b427f": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+  "link": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "High-level vendor post introducing enterprise data platform reference architectures.",
+  "points": [
+   "NVIDIA outlines data lakehouse reference architectures to support enterprise retrieval for AI agents."
+  ],
+  "published_on": "2026-12-01",
+  "reject_reason": "marketing"
+ },
+ "37ebf8398fe34dd0": {
+  "feed": "YC Hacker News",
+  "title": "What broke when I enabled PQC for Git and SSH",
+  "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Empty link submission with no technical content.",
+  "points": [
+   "Contains only an empty comments prompt regarding post-quantum cryptography in Git and SSH."
+  ],
+  "published_on": "2026-12-05",
+  "reject_reason": "shallow"
+ },
+ "185b5f2cdfcd5302": {
+  "feed": "Technica",
+  "title": "The European Space Agency is seeking its own human spaceflight program",
+  "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "News report on European aerospace agency funding and crew vehicles.",
+  "points": [
+   "ESA requests member state funding to initiate an independent human spaceflight program."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "f602784558153c6a": {
+  "feed": "BAIR (Berkeley AI)",
+  "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+  "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+  "date": "2026-12-05",
+  "tier": "worth_a_skim",
+  "why": "Relevant applied ML study combining physical sensor streams (force-torque) with preference-based reward modeling for fine-grained control.",
+  "points": [
+   "Decomposes complex physical manipulation into force-aware imitation learning (diffusion policy) followed by human preference finetuning.",
+   "Combines 6-axis wrist force-torque measurements and vision to handle contact-rich dynamics, achieving over 90% task success.",
+   "Demonstrates how subjective quality criteria can be aligned using reward models trained on human Likert scores over continuous physical tasks."
+  ],
+  "published_on": "2026-12-02"
+ },
+ "6c1c45ac166e3076": {
+  "feed": "Simon Willison",
+  "title": "datasette 1.0a45",
+  "link": "https://simonwillison.net/2026/Dec/1/datasette/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Minor alpha version release note for a desktop data inspection tool.",
+  "points": [
+   "Datasette alpha release adds support for many-to-many relationship UI editing."
+  ],
+  "published_on": "2026-12-01",
+  "reject_reason": "shallow"
+ },
+ "4374d11335a6825e": {
+  "feed": "YC Hacker News",
+  "title": "NSA, NIST, and post-quantum cryptography",
+  "link": "https://blog.cr.yp.to/20220805-nsa.html",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "Historical archive listing of cryptographic standards debates and blog entries.",
+  "points": [
+   "Index of Daniel J. Bernstein's blog posts scrutinizing NIST and NSA post-quantum standardization processes."
+  ],
+  "published_on": "2026-12-05",
+  "reject_reason": "off_topic"
+ },
+ "882a29a9d7467fcc": {
+  "feed": "Technica",
+  "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+  "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+  "date": "2026-12-05",
+  "tier": "low_priority",
+  "why": "General robotics competition news report on disaster recovery field trials.",
+  "points": [
+   "University of Maryland's RoboScout won DARPA's Triage Challenge using drones paired with Boston Dynamics Spot robots."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
  }
 }
