@@ -111507,5 +111507,176 @@
   ],
   "published_on": "2026-12-04",
   "reject_reason": "off_topic"
+ },
+ "e60e38ec0b08d98a": {
+  "feed": "YC Hacker News",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "date": "2026-12-06",
+  "tier": "worth_a_skim",
+  "why": "Signals a monumental capability milestone where frontier models broke mathematical cryptography, driving rapid post-quantum migration.",
+  "points": [
+   "Unreleased models from OpenAI and Anthropic independently identified structural mathematical weaknesses in existing public-key cryptography.",
+   "Flaws do not affect NIST post-quantum standards, accelerating corporate and government migration targets to early 2027.",
+   "Both labs are withholding discovery timelines and exact methods while hardening model safeguards."
+  ],
+  "published_on": "2026-12-05"
+ },
+ "e919dcf8d106c3eb": {
+  "feed": "Technica",
+  "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+  "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+  "date": "2026-12-06",
+  "tier": "low_priority",
+  "why": "Non-technical policy and psychological report on social media algorithms and adolescent mental health.",
+  "points": [
+   "Examines algorithmic amplification of toxic body-image and looksmaxxing content targeting teen boys on TikTok."
+  ],
+  "published_on": "2026-12-05",
+  "reject_reason": "off_topic"
+ },
+ "0c8c8bc9076ef3f8": {
+  "feed": "Apple ML Research",
+  "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+  "link": "https://machinelearning.apple.com/research/core-contextual-representations",
+  "date": "2026-12-06",
+  "tier": "must_read",
+  "why": "Directly tackles novel small-scale multimodal architecture design, learning joint text-image representations from scratch without pretrained backbones.",
+  "points": [
+   "Introduces CoRe, uniting understanding and continuous flow generation in a single 383M-parameter model trained from scratch on CC12M.",
+   "Eliminates dependencies on pretrained language models, external text encoders, or VAE latent spaces at inference.",
+   "Achieves 10.10 COCO-30K FID and matches contrastive baseline understanding performance despite its compact footprint."
+  ],
+  "published_on": "2026-12-05"
+ },
+ "819f28e69b8a52d5": {
+  "feed": "OpenAI News",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "date": "2026-12-06",
+  "tier": "low_priority",
+  "why": "Duplicate announcement of the joint cryptography weakness statement already covered in Post 0.",
+  "points": [
+   "Identical joint statement from OpenAI regarding AI-discovered mathematical flaws in current internet encryption."
+  ],
+  "published_on": "2026-12-05",
+  "reject_reason": "shallow"
+ },
+ "eae8be8904435bdd": {
+  "feed": "Simon Willison",
+  "title": "Quoting Joint statement from OpenAI and Anthropic",
+  "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+  "date": "2026-12-06",
+  "tier": "low_priority",
+  "why": "Extremely brief blockquote excerpt of the OpenAI and Anthropic cryptography announcement.",
+  "points": [
+   "Short quotation advising migration to post-quantum cryptography standards."
+  ],
+  "published_on": "2026-12-05",
+  "reject_reason": "shallow"
+ },
+ "6fb3a0fe553ac66d": {
+  "feed": "YC Hacker News",
+  "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+  "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "date": "2026-12-06",
+  "tier": "worth_a_skim",
+  "why": "Relevant security infrastructure update documenting a major default cipher shift in core networking tools.",
+  "points": [
+   "OpenSSH upstream switches default generated key type from Ed25519 to ECDSA NISTP384.",
+   "Directly adjusts ssh-keygen defaults in ssh-keygen.c, reflecting broader shifts in cryptographic recommendations."
+  ],
+  "published_on": "2026-12-05"
+ },
+ "0f0f821da59a9f71": {
+  "feed": "Technica",
+  "title": "Research roundup: 6 cool science stories we almost missed",
+  "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+  "date": "2026-12-06",
+  "tier": "low_priority",
+  "why": "General consumer science trivia digest covering metamaterials, history, and animal behavior.",
+  "points": [
+   "Summarizes pop-science discoveries including 3D-printed metamaterial xylophones."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "9de5b8e68768018f": {
+  "feed": "YC Hacker News",
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "link": "https://mistral.ai/products/vibe/",
+  "date": "2026-12-06",
+  "tier": "low_priority",
+  "why": "Product marketing and download landing page for Mistral's rebranded coding assistant.",
+  "points": [
+   "Mistral rebrands Le Chat to Vibe, promoting desktop and mobile clients for repository-level coding tasks."
+  ],
+  "published_on": "2026-12-05",
+  "reject_reason": "marketing"
+ },
+ "774b859ebbdda7db": {
+  "feed": "Technica",
+  "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+  "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+  "date": "2026-12-06",
+  "tier": "low_priority",
+  "why": "Aerospace industry news and satellite launch logistics.",
+  "points": [
+   "Covers commercial satellite launch contracts and rocket test schedules."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "063580fd709b7ba4": {
+  "feed": "YC Hacker News",
+  "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+  "link": "https://dreamstation.systems/personal/dkimdebian.html",
+  "date": "2026-12-06",
+  "tier": "worth_a_skim",
+  "why": "High-quality infrastructure autopsy exploring long-term cryptographic entropy failure in email protocols.",
+  "points": [
+   "Scraped top 1M domains to reveal 96 still publish vulnerable DKIM keys originating from the 2008 Debian OpenSSL PRNG flaw.",
+   "Demonstrates how lack of key rotation requirements allows arbitrary email spoofing for vulnerable high-profile domains."
+  ],
+  "published_on": "2026-12-05"
+ },
+ "6df86d8c2a9ac180": {
+  "feed": "Technica",
+  "title": "An unprecedented El Niño is making a bad climate situation worse",
+  "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+  "date": "2026-12-06",
+  "tier": "low_priority",
+  "why": "Meteorological news regarding global weather events.",
+  "points": [
+   "World Meteorological Organization reports on extended severe El Niño impacts."
+  ],
+  "published_on": "2026-12-04",
+  "reject_reason": "off_topic"
+ },
+ "0ff6fe705a29c0ef": {
+  "feed": "YC Hacker News",
+  "title": "Why not rewrite ESLint in Rust?",
+  "link": "https://github.com/eslint/eslint/discussions/21626",
+  "date": "2026-12-06",
+  "tier": "worth_a_skim",
+  "why": "Insightful engineering leadership perspective on the hidden costs and ecosystem trade-offs of rewriting mature tools in Rust.",
+  "points": [
+   "Details why pure execution speed in Rust does not justify rewriting ESLint due to limited maintainer capacity.",
+   "Highlights catastrophic ecosystem risks, such as breaking thousands of JavaScript-based plugins and custom rules."
+  ],
+  "published_on": "2026-12-05"
+ },
+ "1583cf6bbc8b69ed": {
+  "feed": "Technica",
+  "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+  "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+  "date": "2026-12-06",
+  "tier": "low_priority",
+  "why": "Entertainment and film prop trivia.",
+  "points": [
+   "Reveals spaceflight memorabilia hidden as background set pieces in the movie Rocky."
+  ],
+  "published_on": "2026-12-03",
+  "reject_reason": "off_topic"
  }
 }
