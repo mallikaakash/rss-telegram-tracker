@@ -111678,5 +111678,123 @@
   ],
   "published_on": "2026-12-03",
   "reject_reason": "off_topic"
+ },
+ "5995cf01a403c69e": {
+  "feed": "YC Hacker News",
+  "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+  "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+  "date": "2026-12-06",
+  "tier": "worth_a_skim",
+  "why": "Relevant for backend security and cryptography infrastructure as OpenSSH begins rolling out post-quantum signature composites.",
+  "points": [
+   "Adds support for composite ML-DSA 87 / ECDSA p384 signatures ('ssh-mldsa87-p384') based on IETF draft specs.",
+   "Not enabled by default yet, but sets up future post-quantum transport security."
+  ],
+  "published_on": "2026-12-06"
+ },
+ "e60bd22b534cf60c": {
+  "feed": "Technica",
+  "title": "US official: China tested a new kind of space weapon nobody else has",
+  "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+  "date": "2026-12-06",
+  "tier": "low_priority",
+  "why": "Geopolitical defense news completely unrelated to ML training, distributed systems, or backend engineering.",
+  "points": [
+   "US official confirms China tested an unprecedented space-based weapon system."
+  ],
+  "published_on": "2026-12-05",
+  "reject_reason": "off_topic"
+ },
+ "4fae83403793704c": {
+  "feed": "Together AI",
+  "title": "StepFun Step 5 API: pricing, context window and code",
+  "link": "https://www.together.ai/blog/step-5-api",
+  "date": "2026-12-06",
+  "tier": "worth_a_skim",
+  "why": "Covers API availability, pricing, and context limits for a flagship agentic LLM hosted on Together AI.",
+  "points": [
+   "StepFun Step 5 is launched on Together AI targeting agentic workloads with a 1M-token context window.",
+   "Provides serverless pricing details and code snippets for integrating into inference pipelines."
+  ],
+  "published_on": "2026-12-05"
+ },
+ "3472e9852ecd16f2": {
+  "feed": "Simon Willison",
+  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+  "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+  "date": "2026-12-06",
+  "tier": "low_priority",
+  "why": "A short video demo and product announcement for an end-user SQLite AI assistant with no technical backend depth.",
+  "points": [
+   "Datasette Agent integrates with Datasette Charts to annotate and analyze SQLite database contents via LLMs."
+  ],
+  "published_on": "2026-12-05",
+  "reject_reason": "shallow"
+ },
+ "a7a4aabf90b2de93": {
+  "feed": "YC Hacker News",
+  "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+  "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+  "date": "2026-12-06",
+  "tier": "worth_a_skim",
+  "why": "A notable speech model release highlighting state-of-the-art transcription speed and inference cost efficiency.",
+  "points": [
+   "MAI Transcribe 2.5 transcribes an hour of audio in under 6 seconds at $0.10/hour across 65 languages.",
+   "Supports up to 10,000 custom keywords with improved transcription and diarization accuracy."
+  ],
+  "published_on": "2026-12-06"
+ },
+ "78c9d60c21dd67d7": {
+  "feed": "Simon Willison",
+  "title": "datasette-llm 0.2a0",
+  "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+  "date": "2026-12-06",
+  "tier": "low_priority",
+  "why": "Minor release announcement for a CLI utility wrapper with minimal technical substance.",
+  "points": [
+   "datasette-llm 0.2a0 bundles a CLI subcommand for setting API keys directly within Datasette."
+  ],
+  "published_on": "2026-12-05",
+  "reject_reason": "shallow"
+ },
+ "98cd7671b794d7d9": {
+  "feed": "YC Hacker News",
+  "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+  "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+  "date": "2026-12-06",
+  "tier": "must_read",
+  "why": "Crucial low-level microarchitecture and hardware reliability erratum affecting server and dev environments across multiple Intel CPU generations.",
+  "points": [
+   "Documented unfixable hardware erratum ('No Fix' in silicon) affecting Alder Lake, Raptor Lake, and Meteor Lake CPUs.",
+   "Long-latency instructions under specific microarchitectural conditions cause one logical thread to stall the other thread sharing the physical core.",
+   "Workaround relies on potential BIOS/firmware mitigations or disabling Hyper-Threading entirely."
+  ],
+  "published_on": "2026-12-06"
+ },
+ "096e562cfe0f2b93": {
+  "feed": "YC Hacker News",
+  "title": "Minisign 2 Is Here",
+  "link": "https://00f.net/2026/12/04/minisign2/",
+  "date": "2026-12-06",
+  "tier": "worth_a_skim",
+  "why": "High-quality engineering perspective on designing minimal cryptographic tooling and navigating post-quantum signature schemes.",
+  "points": [
+   "Details design rationale for Minisign 2 and the search for post-quantum signature replacements beyond Ed25519.",
+   "Evaluates the trade-offs of SQISign and FAEST (small keys/signatures, but lacking mature NIST standardization)."
+  ],
+  "published_on": "2026-12-06"
+ },
+ "a95398b28961cb13": {
+  "feed": "YC Hacker News",
+  "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+  "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+  "date": "2026-12-06",
+  "tier": "low_priority",
+  "why": "Astronomy announcement and landing page with zero relevance to ML, backend infra, or process optimization.",
+  "points": [
+   "ESA Gaia mission releases a two-billion-star map of the Milky Way."
+  ],
+  "published_on": "2026-12-06",
+  "reject_reason": "off_topic"
  }
 }
