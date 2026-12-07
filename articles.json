@@ -111901,5 +111901,101 @@
   ],
   "published_on": "2026-12-01",
   "reject_reason": "off_topic"
+ },
+ "83c6f4f37d0a90d5": {
+  "feed": "YC Hacker News",
+  "title": "Hardware design rules you should never break",
+  "link": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+  "date": "2026-12-07",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "21 Hardware Design Rules You Should NEVER Break Skip to content HOME ABOUT LESSONS CONTACT DESIGN REVIEW ACADEMY 🔒 MEMBER LOGIN All articles 21 Hardware Design Rules You Should NEVER Break Published on December 2, 2026 Breaking just one of the rules in this video can mean a failed certification test, a pile of returns, or a battery fire in a customer’s home."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "45c4358ba9848d78": {
+  "feed": "CMU ML Blog",
+  "title": "Carnegie Mellon at NeurIPS 2026",
+  "link": "https://blog.ml.cmu.edu/2026/12/06/carnegie-mellon-at-neurips-2026/",
+  "date": "2026-12-07",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "CMU researchers are presenting 246 papers at the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), held from December 6-12 at the International Convention Centre in Sydney, Australia. Here is a quick overview of the areas our researchers are working on: Here are our most frequent collaborator institutions: CMU at NeurIPS 2026 Table of Contents Oral Papers Spotlight Papers Poster Papers Applications Computer Vision Data-centric AI Deep Learning General Machine Learning Optimization Probabilistic Methods Reinforcement Learning Social Aspects Theory Uncategorized Oral Papers CausalBind: Causal Modeling and Learning for Protein-Molecule Virtual Screening Authors: Loka Li (MBZUAI), Jin Tian (Mohamed bin Zayed University of Artificial Intelligence), Kun Zhang (CMU & MBZUAI) Finding a new medicine is like searching for a needle in a haystack: which of millions of candidate molecules will attach to a disease-related protein?"
+  ],
+  "published_on": "2026-12-07"
+ },
+ "21811669dfc5d265": {
+  "feed": "Simon Willison",
+  "title": "LLM UI Smells & How to Avoid Them",
+  "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+  "date": "2026-12-07",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "34b6cb99c4dc8ce1": {
+  "feed": "YC Hacker News",
+  "title": "FreeCAD 26.3 released, moving to three releases a year",
+  "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+  "date": "2026-12-07",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Release FreeCAD 26.3 · FreeCAD/FreeCAD · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "e9a5d0e989d3121e": {
+  "feed": "Simon Willison",
+  "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+  "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+  "date": "2026-12-07",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data."
+  ],
+  "published_on": "2026-12-06"
+ },
+ "d8fbf81ea0c1ea44": {
+  "feed": "YC Hacker News",
+  "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+  "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+  "date": "2026-12-07",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus — LessWrong x This website requires javascript to properly function. Consider activating javascript to get access to all site functionality. LESSWRONG LW Login Community World Modeling Frontpage 111 I spent $715 trying to claim the Pangram bounty using the LessWrong corpus by Ruby 7th Dec 2026 5 min read 9 111 I failed."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "37bb516037a4a181": {
+  "feed": "YC Hacker News",
+  "title": "Visited Links Are Purple",
+  "link": "https://dbushell.com/2026/11/16/visited-links/",
+  "date": "2026-12-07",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Visited links are purple â David Bushell â Web Dev (UK) Skip to main content dbushell.com valleyfold.co.uk Light/dark mode Menu Visited links are purple Subscribe Blog RSS feed Notes RSS feed or Combined RSS feed and follow Mastodon Bluesky Monday 16 Nov 2026 A few weeks ago Kev Quirk asked: Do you use :visited on links? â and I said to myself: No!"
+  ],
+  "published_on": "2026-12-04"
+ },
+ "95e8b4532190e3dd": {
+  "feed": "YC Hacker News",
+  "title": "Chess Openings",
+  "link": "https://chess-visualization.joshuadam.com/",
+  "date": "2026-12-07",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2026-12-03"
  }
 }
