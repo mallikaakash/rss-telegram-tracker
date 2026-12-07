@@ -8796,5 +8796,104 @@
    "Explains why nvidia-smi status polls fail to surface ephemeral fatal driver errors that only manifest in dmesg/kernel logs."
   ],
   "published_on": "2026-11-17"
+ },
+ "5cca34a6190415d7": {
+  "url": "https://doi.org/10.48550/arxiv.2610.15965",
+  "title": "[2610.15965] Scaling Repeated-Data Pretraining: Batch Size, Regularization, and GPU-Time Tradeoffs",
+  "domain": "doi.org",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-07",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-10-11"
+ },
+ "afd54592b43e56cd": {
+  "url": "https://doi.org/10.48550/arxiv.2610.32141",
+  "title": "[2610.32141] Beyond Data Schedule: Fast LLM Pretraining on Data Mixtures by Loss-Reweighting",
+  "domain": "doi.org",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-07",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-10-23"
+ },
+ "cd78119ccfbdbad6": {
+  "url": "https://doi.org/10.48550/arxiv.2610.15254",
+  "title": "[2610.15254] Cascade: GPU-Accelerated Out-of-Core Suffix Array Construction for LLM Corpora",
+  "domain": "doi.org",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-07",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-10-11"
+ },
+ "a90e9591fbf79825": {
+  "url": "https://pinghaoyang.com.cn/articles/insights/posts/xqa-decode-attention-kernel/",
+  "title": "TensorRT-LLM 源码完全拆解（二十九）：XQA 解码注意力内核——分页 KV、GQA 与 FP8 如何被 Warp 特化流水吃下 - HaoyangPing",
+  "domain": "pinghaoyang.com.cn",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-07",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-02"
+ },
+ "122dacd45495dd35": {
+  "url": "https://doi.org/10.48550/arxiv.2610.14277",
+  "title": "[2610.14277] Echo: Error-Compensated 4-Bit Tensor-Parallel Communication for LLM Training and Inference",
+  "domain": "doi.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-07",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-10-09"
+ },
+ "43182b2532f1fdca": {
+  "url": "https://doi.org/10.48550/arxiv.2611.07477",
+  "title": "[2611.07477] KOSMOS: Self-scheduling Persistent Kernels for Communication-Compute Overlap",
+  "domain": "doi.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-07",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-05"
+ },
+ "22f5da268e0a82ad": {
+  "url": "https://arxiv.org/abs/2612.03368v1",
+  "title": "[2612.03368v1] Fewer Tokens Are Not Enough: A Devanagari Tokenizer with Protected Letter Units, Tested at the Model Level",
+  "domain": "arxiv.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-07",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-02"
+ },
+ "a177aa3ce4e4aebc": {
+  "url": "https://doi.org/10.48550/arxiv.2610.26030",
+  "title": "[2610.26030] Truncate or Not? A Scaling Study of Looped Transformers with Truncated Backpropagation",
+  "domain": "doi.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-07",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-10-19"
+ },
+ "8b354f17ac3752f2": {
+  "url": "https://medium.com/@christianmary2020/the-deploy-that-could-kill-a-training-run-11975230aaf1",
+  "title": "The Deploy That Could Kill a Training Run | by Christian Ikwu | Nov, 2026 | Medium",
+  "domain": "medium.com",
+  "query": "A deep technical postmortem or war story about running large-scale GPU training or inference infrastructure in production, from a small team or individual, not a big lab's PR blog.",
+  "date": "2026-12-07",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-17"
  }
 }
