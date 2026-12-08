@@ -112292,5 +112292,161 @@
   ],
   "published_on": "2026-12-07",
   "reject_reason": "off_topic"
+ },
+ "fe0f0e23c00a3b98": {
+  "feed": "YC Hacker News",
+  "title": "Ten years ago I asked HN for help",
+  "link": "https://news.ycombinator.com/item?id=50805617",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Ten years ago I asked HN for help | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login Ten years ago I asked HN for help 535 points by throwAwayXYZ69 4 hours ago | past | favorite | 76 comments 2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "daa6a3d779a238a9": {
+  "feed": "Technica",
+  "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+  "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "NASA released the first seven images from the new Nancy Grace Roman Space Telescope on Monday, showcasing the observatory's unique combination of deep imaging and wide angle viewing as research teams gear up for a bonanza of cosmic discoveries. Three months since its launch from Kennedy Space Center, Florida , the Roman telescope is nearing the end of its journey to a distant observation post in deep space."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "58b934a41ffdc688": {
+  "feed": "Hugging Face Blog",
+  "title": "Post-quantum SSH on the Hub",
+  "link": "https://huggingface.co/blog/ssh-post-quantum",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Post-quantum SSH on the Hub Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Post-quantum SSH on the Hub Published December 8, 2026 Update on GitHub Upvote 21 +15 Adrien XciD Follow :last-child]:mb-0\"> Who is affected What changes What you need to do On your machine In CI and automation If you still use a DSA key New host key fingerprints known_hosts lines Why post-quantum SSH, and why now Check your key exchange Try a post-quantum key FAQ For our community On Wednesday, December 9, 2026 at 09:00 UTC , we will rotate the SSH host keys of hf.co (Git over SSH), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs)."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "a941d232ddf26b17": {
+  "feed": "Simon Willison",
+  "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+  "link": "https://simonwillison.net/2026/Dec/7/llm/",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "719fb748b2d4e567": {
+  "feed": "YC Hacker News",
+  "title": "Local LLM Development is here?",
+  "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Local LLM Development is here? – Klabbet Skip to content Klabbet A blog about creating software. Local LLM Development is here? Mikael AI 7th Dec 2026 8th Dec 2026 4 Minutes A wet dream for every developer right now is to cast away the Claudes and the Copilots and run the AI (Large Language Model) on your own local machine. Why is this so important? Privacy : The stuff we are coding is mostly propriety and do you trust Sam Altman with your intellectual property?"
+  ],
+  "published_on": "2026-12-08"
+ },
+ "38a8b292d350cba5": {
+  "feed": "Technica",
+  "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+  "link": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The Formula 1 season came to a close this past weekend in Abu Dhabi. The stakes, admittedly, were low: both world championships have been decided for some time, with third place in both the best left to play for. As the cars formed on the grid of what’s easily the most expensive race track ever built, the storyline was about Red Bull’s second driver Isack Hadjar, who scored pole position the night before."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "370e6ca039d198e7": {
+  "feed": "Simon Willison",
+  "title": "datasette-llm 0.3a0",
+  "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s ."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "ea46cd47175c0a8f": {
+  "feed": "YC Hacker News",
+  "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+  "link": "https://carol-lyh.github.io/Jeveration/",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Jeveration: System One Models Now Generate J e v eration 1 How it works 2 Results 3 Ablations J e v eration System One Models Now Generate A frozen vision-language model returns a whole 512 px image as one decision , in a single forward pass . Yuhe Liu * , Qi Li * , Shihua Zhang, Xinchao Wang † National University of Singapore * Equal contribution · † Corresponding author Paper arXiv Code Weights Demo BibTeX Text-to-image samples (top), image-to-image generation and dense prediction (bottom)."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "9b289dccb11530d4": {
+  "feed": "Technica",
+  "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
+  "link": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Lucid provided flights from Washington, DC, to San Francisco, and accommodation so Ars could drive the Gravity GT-S, as well as learn about Lucid’s new midsize platform, which you can read about tomorrow. Ars does not accept paid editorial content. WOODSIDE, CALIF.—The makers of electric vehicles are engaged in a competition that makes the German horsepower war that raged from the 1980s until the late 2000s look quaint."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "5ebfb345c1825fca": {
+  "feed": "YC Hacker News",
+  "title": "Nokia Composer in 512 Bytes",
+  "link": "https://zserge.com/posts/nokia/",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Nokia Composer in 512 bytes Z about posts @me </>me Nokia Composer in 512 bytes Those who ever owned an old Nokia phone like 3310 or 3210 might still remember its wonderful ability to compose your own ringtones straight on the phone’s keyboard. By arranging notes and pauses you could end up with a popular tune beeped out of the phone’s speaker, and furthermore, you could share it with your friends!"
+  ],
+  "published_on": "2026-12-06"
+ },
+ "4f65101ea9206756": {
+  "feed": "Technica",
+  "title": "A love letter to arcades: How I helped make Arcade Dreams",
+  "link": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "You walk into a dark cavern. Laser fire and explosions assault your ears. Flashing lights and glowing paintings compel you onward. You breathe in the smell of flat soda and stale sweat. In the distance, a cascade of coins crashes like a metal waterfall. Then you take a quarter from your pocket and enter another world. Those of us of a certain age can easily remember our first experience walking into a video arcade."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "85f04e5e12599ef9": {
+  "feed": "YC Hacker News",
+  "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+  "link": "https://questdb.com/careers/core-database-engineer/",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Core Database Engineer | Careers at QuestDB | QuestDB Product Compare Developers Enterprise Docs 10.2.0 | 17.5k Roadmap Search Contact sales Open main menu View all jobs Core Database Engineer London, New York or Remote Engineering Full-time About QuestDB QuestDB is the low-latency time-series database on open formats. It ingests millions of events per second, computes on live data in milliseconds, and keeps years of history queryable: one SQL engine spanning messaging, stream processing and tiered storage, so teams can act on what is happening and learn from everything that happened."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "5457142399e32ebe": {
+  "feed": "Technica",
+  "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+  "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "It happened to me—I accidentally listened to AI music. On a recent run, I let the YouTube Music algorithm pick songs until a dance track hit my ears with uncanny repetition; it sounded just a bit off. When I looked at the ChatGPT-style cover art, it confirmed my suspicions: I was unwittingly jamming out to AI slop . I’m not alone in this experience, as AI music has increasingly infiltrated every streaming service ."
+  ],
+  "published_on": "2026-12-07"
  }
 }
