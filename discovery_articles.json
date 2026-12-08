@@ -8895,5 +8895,138 @@
   "why": "",
   "points": [],
   "published_on": "2026-11-17"
+ },
+ "44cb80f79d83d48a": {
+  "url": "https://arxiv.org/html/2610.21679v2",
+  "title": "No Single Tokenizer Feature Reliably Predicts Downstream Language Model Performance",
+  "domain": "arxiv.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-08",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-10-20"
+ },
+ "4aae177e3b6973c1": {
+  "url": "https://doi.org/10.1145/3860945.3860946",
+  "title": "Pipelining the Memory Hierarchy for Ultra-Long-Context Language Model Training | GetMobile: Mobile Computing and Communications",
+  "domain": "doi.org",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-08",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-05"
+ },
+ "2a5266236d714d12": {
+  "url": "https://doi.org/10.48550/arxiv.2612.03183",
+  "title": "[2612.03183] Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
+  "domain": "doi.org",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-08",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-02"
+ },
+ "51256a49e216882c": {
+  "url": "https://doi.org/10.48550/arxiv.2611.18956",
+  "title": "[2611.18956] Supercharging Olmo-core for Efficient and Scalable MoE Training",
+  "domain": "doi.org",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-08",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-13"
+ },
+ "8fc2d6f6f42a6e65": {
+  "url": "https://doi.org/10.48550/arxiv.2612.03912",
+  "title": "[2612.03912] When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct",
+  "domain": "doi.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-08",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-02"
+ },
+ "8298f3f3f88bd25d": {
+  "url": "https://pubsonline.informs.org/doi/10.1287/educ.2026.0311",
+  "title": "A Tutorial on Reinforcement Learning for LLMs: RLHF and Beyond | Operations Research and Artificial Intelligence: Better Together | Tutorials in OR",
+  "domain": "pubsonline.informs.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-08",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-01"
+ },
+ "5ad1bce0b2b92015": {
+  "url": "https://doi.org/10.48550/arxiv.2611.38446",
+  "title": "[2611.38446] Ratio-Free Policy Optimization: A Bias-Variance View of On-Policy Fine-Tuning",
+  "domain": "doi.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-08",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-28"
+ },
+ "c2ae4b03a5ffccc5": {
+  "url": "https://doi.org/10.48550/arxiv.2612.00364",
+  "title": "[2612.00364] Separating Base-Model and RL Contributions to Math Reasoning Gains",
+  "domain": "doi.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-08",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-30"
+ },
+ "5d7a6a55e5433d21": {
+  "url": "https://doi.org/10.48550/arxiv.2611.16467",
+  "title": "[2611.16467] SS-HSDP: Efficient and Flexible Sharded Data Parallelism via Runtime-Update Decoupling",
+  "domain": "doi.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-08",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-12"
+ },
+ "14e6738a2a7c3383": {
+  "url": "https://doi.org/10.48550/arxiv.2610.14935",
+  "title": "[2610.14935] BSIPipe: Bidirectional Sequence-Level Interleaved Pipeline Parallelism for Long-Sequence Large Language Model Training",
+  "domain": "doi.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-08",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-10-10"
+ },
+ "4c08bc27ccc87fd5": {
+  "url": "https://arxiv.org/abs/2612.03368",
+  "title": "[2612.03368] Fewer Tokens Are Not Enough: A Devanagari Tokenizer with Protected Letter Units, Tested at the Model Level",
+  "domain": "arxiv.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-08",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-02"
+ },
+ "5d663673c9709e60": {
+  "url": "https://aymensegni.com/series/distributed-inference",
+  "title": "Distributed AI Inference on Kubernetes - AxS's Journal",
+  "domain": "aymensegni.com",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-08",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-30"
  }
 }
