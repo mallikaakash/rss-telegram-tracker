@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digest &middot; Tue 08 Dec 2026, 06:18 IST</title><style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3ead6; --panel:#fbf6ea; --border:#cdb98c; --border-strong:#a8905f;
+  --text:#241c10; --muted:#7a6a4c; --accent:#9c3b1a; --link:#7a3315;
+  --must-bg:#9c3b1a; --must-fg:#f6ecd9;
+  --skim-bg:#9c7a1f; --skim-fg:#231a06;
+  --low-bg:#6b6b4c; --low-fg:#f0ead9;
+  --gem-bg:#3c5c3a; --gem-fg:#f0ead9;
+  --font-serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;
+  --font-mono:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#191309; --panel:#211a10; --border:#4a3c26; --border-strong:#6b5636;
+    --text:#e9dfc4; --muted:#a3906c; --accent:#d4763f; --link:#e08a52;
+    --must-bg:#7a2c12; --must-fg:#f6ecd9;
+    --skim-bg:#7a5f16; --skim-fg:#f6ecd9;
+    --low-bg:#4a4a36; --low-fg:#d9d2ba;
+    --gem-bg:#2e4a2c; --gem-fg:#e9dfc4;
+  }
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font-serif);background:var(--bg);color:var(--text);
+ max-width:720px;margin:0 auto;padding:28px 18px 70px;line-height:1.6}
+a{color:var(--link)}
+h1{font-family:var(--font-mono);font-size:1.05rem;font-weight:700;
+ letter-spacing:.02em;text-transform:uppercase;margin-bottom:6px}
+.meta{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-bottom:22px;text-transform:uppercase;letter-spacing:.04em;
+ border-bottom:1px solid var(--border);padding-bottom:12px}
+.meta a{color:var(--muted)}
+.tldr{background:var(--panel);border:1px solid var(--border);
+ border-left:4px solid var(--accent);padding:14px 16px;margin-bottom:26px;
+ font-size:.98rem}
+.card{background:var(--panel);border:1px solid var(--border);
+ box-shadow:3px 3px 0 0 var(--border);padding:16px 18px;margin:0 0 18px}
+.badge{display:inline-block;font-family:var(--font-mono);font-size:.68rem;
+ font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+ padding:2px 7px;border:1px solid rgba(0,0,0,.15);margin-bottom:9px}
+.badge.must{background:var(--must-bg);color:var(--must-fg)}
+.badge.skim{background:var(--skim-bg);color:var(--skim-fg)}
+.badge.low{background:var(--low-bg);color:var(--low-fg)}
+.badge.gem{background:var(--gem-bg);color:var(--gem-fg)}
+.src{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-left:8px;text-transform:uppercase;letter-spacing:.03em}
+.card h2{font-size:1.08rem;line-height:1.4;margin:2px 0 8px;font-weight:700}
+.card h2 a{text-decoration:none;color:var(--text)}
+.card h2 a:hover{color:var(--accent)}
+.why{color:var(--muted);font-size:.88rem;font-style:italic;margin-bottom:9px;
+ border-left:2px solid var(--border);padding-left:10px}
+ul{padding-left:20px}
+li{font-size:.92rem;margin-bottom:5px}
+.section{margin:30px 0 12px;font-family:var(--font-mono);font-size:.74rem;
+ font-weight:700;color:var(--muted);text-transform:uppercase;
+ letter-spacing:.08em;border-bottom:1px solid var(--border);padding-bottom:6px}
+.idx a{display:block;padding:12px 14px;background:var(--panel);
+ border:1px solid var(--border);box-shadow:3px 3px 0 0 var(--border);
+ margin-bottom:10px;text-decoration:none;color:var(--text)}
+.idx .sub{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-top:3px;text-transform:uppercase;letter-spacing:.03em}
+.stamp{font-family:var(--font-mono);color:var(--muted);font-size:.7rem;
+ float:right;text-transform:uppercase}
+.toolbar{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.toolbar input[type=text]{font-family:var(--font-mono);font-size:.85rem;
+ background:var(--panel);color:var(--text);border:1px solid var(--border);
+ padding:8px 10px;flex:1;min-width:160px}
+.toolbar input[type=text]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.chip{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;
+ letter-spacing:.04em;background:var(--panel);color:var(--muted);
+ border:1px solid var(--border);padding:7px 11px;cursor:pointer;user-select:none}
+.chip.active{background:var(--accent);color:var(--must-fg);border-color:var(--accent)}
+.empty{color:var(--muted);font-size:.9rem;font-style:italic;padding:20px 0}
+</style></head><body><h1>Reading Digest</h1><div class="meta">Tue 08 Dec 2026, 06:18 IST &middot; 10 new posts &middot; <a href="../index.html">library</a> &middot; <a href="../runs.html">all runs</a></div><div class="tldr">&#9889; Meta and GitHub detail fleet-scale inference optimization and agent cache engineering, while Apple and Hugging Face reveal practical distillation and GRPO harness tuning.</div><div class="section">Must read &middot; 5</div><div class="card"><span class="badge must">Must read</span><span class="src">Apple ML Research</span><h2><a href="https://machinelearning.apple.com/research/rubrics-privileged-information">Rubrics as Privileged Information for Open-Ended Generation</a></h2><div class="why">Directly tackles post-training and RLHF for open-ended generation using privileged information.</div><ul><li>Extends on-policy self-distillation (OPSD) from verifiable math domains to open-ended generation.</li><li>Uses rubrics as dense privileged information for distillation rather than treating them merely as scalar RL rewards.</li><li>Demonstrates that dense rubric guidance provides richer training signals than standard preference learning.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/harness-adapters-for-all">Harness Adapters for All, Now!</a></h2><div class="why">Provides practical post-training and GRPO execution guidance for tool-use adapters.</div><ul><li>Introduces harness adapters (LoRA on frozen base models) improving tool success (e.g. 56.2% to 70.8% on Terminal-Bench).</li><li>Outlines key GRPO execution pitfalls: sufficient groups per step, truncation rates, and learning signals.</li><li>Allows merging LoRAs for deployment to avoid extra latency during serving.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">GitHub Engineering</span><h2><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">Copilot Fusion: #1 among coding agents, at one-third the cost</a></h2><div class="why">Exceptional system design deep dive on multi-model routing, cost reduction, and prompt cache preservation.</div><ul><li>Routes coding tasks across Single, Cascade, and Critique workflows to cut costs by 57-88% over frontier single models.</li><li>Identifies prompt cache churn as the primary hidden cost of multi-model routing (cache hits dropped to 10% across models).</li><li>Fixes cache degradation by enforcing a single root model owning the conversation prefix.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Prime Intellect</span><h2><a href="https://www.primeintellect.ai/blog/prime-edge">Wiring Global GPU Compute Into One Fabric</a></h2><div class="why">Critical ML infrastructure deep dive on unifying multi-cloud and bare-metal GPUs into a low-latency fabric.</div><ul><li>Overcomes lack of VPC peering across bare-metal providers using outbound-only dial-out architecture over port 443.</li><li>Solves competing traffic patterns: bulk multi-TB checkpoint transfers alongside latency-sensitive token streaming.</li><li>Explains how userspace VPN daemons and UDP hole-punching fail under sustained training rollout loads.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Meta Engineering</span><h2><a href="https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/">From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta</a></h2><div class="why">Top-tier infra deep-dive on autonomous fleet optimization for large-scale recommendation and ads inference.</div><ul><li>Built Ads Serving Efficiency Agent (ASEA) to coordinate subagents optimizing autoscaling, routing, and container sizing.</li><li>Achieved two-thirds of the ads inference efficiency target, enabling 2x compute-per-request models within the same footprint.</li><li>Highlights that safety validation—not efficiency discovery—became the engineering bottleneck.</li></ul></div><div class="section">Worth a skim &middot; 5</div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">YC Hacker News</span><h2><a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a></h2><div class="why">Relevant kernel networking security bug involving SO_REUSEPORT socket checks that affects Linux infrastructure hosts.</div><ul><li>CVE-2026-143532 allows unprivileged local users to hijack 0.0.0.0 TCP ports across kernel versions 4.11 to 7.4-rc3.</li><li>Caused by an optimization skipping conflict checks for subsequent SO_REUSEPORT sockets.</li><li>Requires kernel upgrades as no clean workarounds exist without side effects.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Interconnects (Nathan Lambert)</span><h2><a href="https://www.interconnects.ai/p/rsis-human-factors">RSI&#x27;s human factors</a></h2><div class="why">Strategic industry breakdown of frontier lab organization dynamics and recursive self-improvement bottlenecks.</div><ul><li>Argues organizational structure and culture bottleneck frontier AI progress more than star researchers.</li><li>Contrasts Meta&#x27;s pivot to Muse, Anthropic&#x27;s disciplined execution, and xAI&#x27;s talent turnover.</li><li>Explains why AI-in-the-loop improvements will initially concentrate on verifiable tasks like pretraining and inference.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Netflix TechBlog</span><h2><a href="https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4">To Catch an Uplift: Measuring the Impact of Ads on Netflix</a></h2><div class="why">Strong experimentation deep dive from Netflix on causal measurement and uplift modeling.</div><ul><li>Addresses the exposure vs. eligibility bias where standard randomized controls underestimate ad effect by up to 5x.</li><li>Explains the &#x27;ghost ads&#x27; counterfactual framework to reconstruct unexposed control groups during live auctions.</li><li>Outlines engineering trade-offs between placebo ads and counterfactual auction logging.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Pinterest Engineering</span><h2><a href="https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4">How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</a></h2><div class="why">Applied ML and data science architecture for scaling LLM-as-a-judge evaluation across experiments without ballooning costs.</div><ul><li>Reuses a single platform-level calibration across hundreds of A/B experiment arms to eliminate dedicated per-arm labeling.</li><li>Enables daily prevalence and safety reads on thin slices and country cohorts without extra human or LLM labels.</li><li>Combines sampling, ML score stratification, and LLM judges to maintain statistical power.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">YC Hacker News</span><h2><a href="https://ai-circular-economy.com/">AI circular financing, mapped: is there an AI bubble?</a></h2><div class="why">Valuable high-level industry context mapping hyperscaler circular financing and massive compute lease liabilities.</div><ul><li>Maps circular equity and compute guarantees among Nvidia, Anthropic, Google, and Microsoft.</li><li>Highlights that Anthropic committed $901B to compute leases against $81B run-rate revenue.</li><li>Notes industry estimates requiring $4.2T in new annual revenue to sustain current infrastructure build-outs.</li></ul></div></body></html>

@@ -111997,5 +111997,300 @@
    "Comments"
   ],
   "published_on": "2026-12-03"
+ },
+ "80c9984d92315693": {
+  "feed": "YC Hacker News",
+  "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+  "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "Relevant kernel networking security bug involving SO_REUSEPORT socket checks that affects Linux infrastructure hosts.",
+  "points": [
+   "CVE-2026-143532 allows unprivileged local users to hijack 0.0.0.0 TCP ports across kernel versions 4.11 to 7.4-rc3.",
+   "Caused by an optimization skipping conflict checks for subsequent SO_REUSEPORT sockets.",
+   "Requires kernel upgrades as no clean workarounds exist without side effects."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "4bb76ab883e9d973": {
+  "feed": "Technica",
+  "title": "Recovered files expose years of bar exam tampering in Arkansas",
+  "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+  "date": "2026-12-08",
+  "tier": "low_priority",
+  "why": "Legal and administrative scandal unrelated to software, machine learning, or infrastructure.",
+  "points": [
+   "An investigation revealed years of altered bar exam test scores in Arkansas."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "off_topic"
+ },
+ "b33e777afe1a6f3f": {
+  "feed": "Apple ML Research",
+  "title": "Rubrics as Privileged Information for Open-Ended Generation",
+  "link": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+  "date": "2026-12-08",
+  "tier": "must_read",
+  "why": "Directly tackles post-training and RLHF for open-ended generation using privileged information.",
+  "points": [
+   "Extends on-policy self-distillation (OPSD) from verifiable math domains to open-ended generation.",
+   "Uses rubrics as dense privileged information for distillation rather than treating them merely as scalar RL rewards.",
+   "Demonstrates that dense rubric guidance provides richer training signals than standard preference learning."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "40bcf391c440e771": {
+  "feed": "Hugging Face Blog",
+  "title": "Harness Adapters for All, Now!",
+  "link": "https://huggingface.co/blog/harness-adapters-for-all",
+  "date": "2026-12-08",
+  "tier": "must_read",
+  "why": "Provides practical post-training and GRPO execution guidance for tool-use adapters.",
+  "points": [
+   "Introduces harness adapters (LoRA on frozen base models) improving tool success (e.g. 56.2% to 70.8% on Terminal-Bench).",
+   "Outlines key GRPO execution pitfalls: sufficient groups per step, truncation rates, and learning signals.",
+   "Allows merging LoRAs for deployment to avoid extra latency during serving."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "a7b7fb0dd0d3988c": {
+  "feed": "Together AI",
+  "title": "Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code",
+  "link": "https://www.together.ai/blog/kimi-k3-1-pro-api",
+  "date": "2026-12-08",
+  "tier": "low_priority",
+  "why": "API hosting pricing announcement and promotional marketing for Moonshot Kimi on Together AI.",
+  "points": [
+   "Together AI announces API support for Moonshot Kimi K3.1 Pro at $2.00 per 1M input tokens."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "marketing"
+ },
+ "e5c74e5545c13653": {
+  "feed": "MIT News (AI)",
+  "title": "What does it mean to be a scientist in a world with AI?",
+  "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+  "date": "2026-12-08",
+  "tier": "low_priority",
+  "why": "High-level, non-technical fireside chat on AI ethics, science, and societal impact.",
+  "points": [
+   "Demis Hassabis and MIT president discuss academic roles, AI misuse risks, and fast commercialization."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "shallow"
+ },
+ "a472c2a4d6132584": {
+  "feed": "Interconnects (Nathan Lambert)",
+  "title": "RSI's human factors",
+  "link": "https://www.interconnects.ai/p/rsis-human-factors",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "Strategic industry breakdown of frontier lab organization dynamics and recursive self-improvement bottlenecks.",
+  "points": [
+   "Argues organizational structure and culture bottleneck frontier AI progress more than star researchers.",
+   "Contrasts Meta's pivot to Muse, Anthropic's disciplined execution, and xAI's talent turnover.",
+   "Explains why AI-in-the-loop improvements will initially concentrate on verifiable tasks like pretraining and inference."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "a465ea7fa9e60286": {
+  "feed": "Simon Willison",
+  "title": "A web app for running live transcription through Cohere Transcribe 2",
+  "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+  "date": "2026-12-08",
+  "tier": "low_priority",
+  "why": "Shallow hobbyist weekend project wrapper around a vendor model using Claude Code.",
+  "points": [
+   "Builds a small web UI for Cohere Transcribe 2 that chunks speech up to 20 seconds for pseudo-live transcription."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "shallow"
+ },
+ "3ec5d6c4d9ead794": {
+  "feed": "Netflix TechBlog",
+  "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+  "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "Strong experimentation deep dive from Netflix on causal measurement and uplift modeling.",
+  "points": [
+   "Addresses the exposure vs. eligibility bias where standard randomized controls underestimate ad effect by up to 5x.",
+   "Explains the 'ghost ads' counterfactual framework to reconstruct unexposed control groups during live auctions.",
+   "Outlines engineering trade-offs between placebo ads and counterfactual auction logging."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "64a289e0c2658c6f": {
+  "feed": "Meta Engineering",
+  "title": "Meta Is Contributing Velox to the Linux Foundation",
+  "link": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+  "date": "2026-12-08",
+  "tier": "low_priority",
+  "why": "Open-source governance and foundation handoff announcement lacking technical implementation depth.",
+  "points": [
+   "Meta is donating Velox, its C++ vectorized execution engine, to the Linux Foundation."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "marketing"
+ },
+ "18d70e12a014ceb4": {
+  "feed": "GitHub Engineering",
+  "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+  "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+  "date": "2026-12-08",
+  "tier": "must_read",
+  "why": "Exceptional system design deep dive on multi-model routing, cost reduction, and prompt cache preservation.",
+  "points": [
+   "Routes coding tasks across Single, Cascade, and Critique workflows to cut costs by 57-88% over frontier single models.",
+   "Identifies prompt cache churn as the primary hidden cost of multi-model routing (cache hits dropped to 10% across models).",
+   "Fixes cache degradation by enforcing a single root model owning the conversation prefix."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "d9e5042fcada7f74": {
+  "feed": "Pinterest Engineering",
+  "title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+  "link": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "Applied ML and data science architecture for scaling LLM-as-a-judge evaluation across experiments without ballooning costs.",
+  "points": [
+   "Reuses a single platform-level calibration across hundreds of A/B experiment arms to eliminate dedicated per-arm labeling.",
+   "Enables daily prevalence and safety reads on thin slices and country cohorts without extra human or LLM labels.",
+   "Combines sampling, ML score stratification, and LLM judges to maintain statistical power."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "ebf8ba0ca68d0c50": {
+  "feed": "Prime Intellect",
+  "title": "Wiring Global GPU Compute Into One Fabric",
+  "link": "https://www.primeintellect.ai/blog/prime-edge",
+  "date": "2026-12-08",
+  "tier": "must_read",
+  "why": "Critical ML infrastructure deep dive on unifying multi-cloud and bare-metal GPUs into a low-latency fabric.",
+  "points": [
+   "Overcomes lack of VPC peering across bare-metal providers using outbound-only dial-out architecture over port 443.",
+   "Solves competing traffic patterns: bulk multi-TB checkpoint transfers alongside latency-sensitive token streaming.",
+   "Explains how userspace VPN daemons and UDP hole-punching fail under sustained training rollout loads."
+  ]
+ },
+ "067366d28532ac7c": {
+  "feed": "YC Hacker News",
+  "title": "Thank You HN: Six Years of Mathematics",
+  "link": "https://news.ycombinator.com/item?id=50798828",
+  "date": "2026-12-08",
+  "tier": "low_priority",
+  "why": "Personal reflection on completing a remote mathematics degree.",
+  "points": [
+   "Author recounts finishing an Open University Master's in Mathematics over six years."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "off_topic"
+ },
+ "83d27832c8c03fda": {
+  "feed": "Technica",
+  "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+  "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+  "date": "2026-12-08",
+  "tier": "low_priority",
+  "why": "Clinical trial results for a pharmaceutical obesity medication.",
+  "points": [
+   "Eli Lilly reports phase 3 results showing retatrutide led to 29% body weight loss."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "off_topic"
+ },
+ "d1cc4c3f05de10b2": {
+  "feed": "Meta Engineering",
+  "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+  "link": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+  "date": "2026-12-08",
+  "tier": "must_read",
+  "why": "Top-tier infra deep-dive on autonomous fleet optimization for large-scale recommendation and ads inference.",
+  "points": [
+   "Built Ads Serving Efficiency Agent (ASEA) to coordinate subagents optimizing autoscaling, routing, and container sizing.",
+   "Achieved two-thirds of the ads inference efficiency target, enabling 2x compute-per-request models within the same footprint.",
+   "Highlights that safety validation—not efficiency discovery—became the engineering bottleneck."
+  ],
+  "published_on": "2026-12-07"
+ },
+ "70c7d90a09f1948e": {
+  "feed": "YC Hacker News",
+  "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+  "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+  "date": "2026-12-08",
+  "tier": "low_priority",
+  "why": "Vendor marketing blog post covering a legacy networking kernel vulnerability.",
+  "points": [
+   "Covers a 21-year-old IPv6 firewall bypass flaw in the Linux kernel."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "off_topic"
+ },
+ "3328bd51c266f4ee": {
+  "feed": "Technica",
+  "title": "California orders wireless carriers to publish accurate signal strength maps",
+  "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+  "date": "2026-12-08",
+  "tier": "low_priority",
+  "why": "State regulatory policy news regarding mobile telecom coverage maps.",
+  "points": [
+   "California CPUC orders mobile carriers to publish verified indoor and outdoor signal strength maps by 2028."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "off_topic"
+ },
+ "52192d6e5921fb64": {
+  "feed": "YC Hacker News",
+  "title": "AI circular financing, mapped: is there an AI bubble?",
+  "link": "https://ai-circular-economy.com/",
+  "date": "2026-12-08",
+  "tier": "worth_a_skim",
+  "why": "Valuable high-level industry context mapping hyperscaler circular financing and massive compute lease liabilities.",
+  "points": [
+   "Maps circular equity and compute guarantees among Nvidia, Anthropic, Google, and Microsoft.",
+   "Highlights that Anthropic committed $901B to compute leases against $81B run-rate revenue.",
+   "Notes industry estimates requiring $4.2T in new annual revenue to sustain current infrastructure build-outs."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "b6e5ccdd6482024e": {
+  "feed": "Technica",
+  "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+  "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+  "date": "2026-12-08",
+  "tier": "low_priority",
+  "why": "International military and geopolitical incident reporting.",
+  "points": [
+   "Iran claims capture of an unmanned US surface vessel involved in an F-16 pilot rescue."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "off_topic"
+ },
+ "a309e17eedca08fc": {
+  "feed": "YC Hacker News",
+  "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+  "link": "https://cohere.com/blog/transcribe-2",
+  "date": "2026-12-08",
+  "tier": "low_priority",
+  "why": "Promotional product landing page announcement without technical implementation or architecture details.",
+  "points": [
+   "Cohere announces Transcribe 2 and Transcribe 2 Nano open-weight speech models."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "marketing"
+ },
+ "0ab8ce7682bac5d4": {
+  "feed": "Technica",
+  "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+  "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+  "date": "2026-12-08",
+  "tier": "low_priority",
+  "why": "Consumer gaming news regarding developer use of LLMs for video game dialogue.",
+  "points": [
+   "Paradox Interactive admits unreviewed AI-generated text was used in Crusader Kings 3 DLC."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "off_topic"
  }
 }
