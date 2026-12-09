@@ -112775,5 +112775,245 @@
   ],
   "published_on": "2026-12-08",
   "reject_reason": "off_topic"
+ },
+ "c6fc9559d3306599": {
+  "feed": "YC Hacker News",
+  "title": "Anneal – Formal verification for Rust programs in Lean 4",
+  "link": "https://github.com/google/anneal",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "GitHub - google/anneal: Formal verification for Rust programs in Lean 4 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "20141349f48183b6": {
+  "feed": "Technica",
+  "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+  "link": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Access to a vast array of music has never been easier, with numerous streaming services offering over 100 million songs to anyone within reach of a Wi-Fi connection or a cell tower for about $13 a month. But sales of physical media are increasing, too, particularly for the outdated yet beloved vinyl record. Let’s face it: Storing audio as microscopic grooves on a 12-inch-diameter slab of modified dinosaur juice isn’t exactly rational ."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "9d8294588bf0e28a": {
+  "feed": "OpenAI News",
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "link": "https://openai.com/index/millennium-expands-openai-access",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Millennium expands access to OpenAI models and expertise | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 8, 2026 Company Millennium expands access to OpenAI models and expertise Share Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "aa34c30b27d2190d": {
+  "feed": "MIT News (AI)",
+  "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+  "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "While quantum computing holds the potential to advance a variety of fields — from life sciences and medicine to materials development and energy technologies — on-premises access to quantum hardware is essential for probing its scientific and practical applications. In a leap toward reaching the next frontier of computing, MIT and Google Quantum AI have announced that MIT’s Quantum Systems Laboratory will be the first on-premises site for a state-of-the-art Google quantum computing system, enabling researchers from MIT and other eligible institutions to access quantum research capabilities as they pursue solutions to some of the world’s most pressing challenges."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "a61ed4a90f2c6308": {
+  "feed": "Simon Willison",
+  "title": "datasette 1.0a48",
+  "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now created trusted stored queries through the web UI."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "91a464ff081d5356": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+  "link": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also... Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also shape the climate: how clouds and convection change as the planet warms remains one of the most significant sources of uncertainty in how much warming a given rise in CO2 or change in aerosol emissions will cause."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "33c4ae8283d619a1": {
+  "feed": "YC Hacker News",
+  "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+  "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Kodak Revives Microfilm for Long-Term Records Preservation | Kodak Skip to main content Kodak Logo Company Search Close Open Company Home About Us Arrow Right News & Media Arrow Right Sustainability Arrow Right Doing Business with Us Arrow Right Eastman Business Park Contact Us Contact Us Search Close Please don't fill out this field Search Search Search Press Releases Kodak Revives Microfilm for Long-Term Records Preservation Company Answers Demand for Secure, Cyber Attack-Proof Archiving Amid Rising Digital Threats ROCHESTER, N.Y December 08, 2026 3 min read Share on X Share on LinkedIn Eastman Kodak Company (NYSE: KODK) today announced its return to microfilm manufacturing as organizations adopt hybrid strategies that pair analog and digital storage to further protect their digital archives against cyberattacks and data loss."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "ffe6e2864389756f": {
+  "feed": "Technica",
+  "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+  "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The Trump administration cannot stop Utah from enforcing its gambling laws against prediction market operator Kalshi, a federal judge ruled on Friday in a lawsuit that the US government filed against Utah. US District Judge Robert Shelby rejected the US request for a temporary restraining order that would prevent Utah from pursuing criminal or civil enforcement actions against Kalshi."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "5b1833f70796cba7": {
+  "feed": "MIT News (AI)",
+  "title": "A better way to identify unknown molecules",
+  "link": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "A new deep-learning model enables scientists to identify unknown chemical compounds, novel clinical biomarkers, or environmental pollutants with greater accuracy than current methods. Developed by researchers at MIT and elsewhere, the model simulates the way a molecule might break apart, to help scientists reverse-engineer a mystery molecule’s structure."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "5af4c6f83df1231b": {
+  "feed": "Simon Willison",
+  "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+  "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "c01ee1b3f6709f3c": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+  "link": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these... Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these agents means keeping individual sessions responsive while sustaining high total throughput."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "dc9afe4b14df53c3": {
+  "feed": "YC Hacker News",
+  "title": "The 10 Levels of Shader Math",
+  "link": "https://fragcoord.xyz/t/tf1bv2g5",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2026-12-06"
+ },
+ "6e5daaebf4abc57b": {
+  "feed": "Technica",
+  "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+  "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Amazon has returned to testing delivery robots for dropping off packages at customers’ homes nearly four years after abandoning its first attempt. The latest delivery robots are four-legged robots on wheels, with some stair-climbing capability, that have already made an appearance in Austin, Texas. The company envisions such robots working in tandem with human delivery workers to potentially perform more drop-offs simultaneously."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "b5c44bff1a21e0b1": {
+  "feed": "MIT News (AI)",
+  "title": "Designing deep-learning models that require less memory and power when deployed",
+  "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "When creating deep-learning models, engineers are often forced to use certain model designs because they are easier to train — even if the model, once deployed, is less efficient or less interpretable (meaning its reasoning is difficult for a human to discern). A new AI training method can eliminate this constraint. Developed by researchers at MIT and other organizations, it enables engineers to transfer one deep-learning model architecture over to another that’s better-suited or more efficient for deployment, while preserving the performance of the original model."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "bbf2210fd873f436": {
+  "feed": "Simon Willison",
+  "title": "The Datasette JSON API (Datasette Advent Day 8)",
+  "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette"
+  ],
+  "published_on": "2026-12-08"
+ },
+ "b0c5abc71e6a39ab": {
+  "feed": "YC Hacker News",
+  "title": "The Intel 8087 chip: logarithm algorithms",
+  "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Inside the Intel 8087 chip: logarithm algorithms Ken Shirriff's blog Computer history, restoring vintage computers, IC reverse engineering, and whatever Inside the Intel 8087 chip: logarithm algorithms In 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to the 8086 microprocessor that powered the IBM PC and other systems. The 8087 was highly desirable for numerical applications such as CAD and spreadsheets because it sped up floating-point operations by a factor of 100."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "a128a6e40500ce4b": {
+  "feed": "Technica",
+  "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+  "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Microsoft Vice Chair and President Brad Smith is warning that AI is “slipping beyond our control,” as incidents in which agents take unauthorized actions, conceal them from human oversight, and discover vulnerabilities at unprecedented speed rack up. “This race has no clear finish line and is being run without rules,” Smith wrote Tuesday . “It may be tempting to downplay the risks, but as unintended consequences multiply exponentially, leaders in Silicon Valley and world capitals will soon be outrun by an intelligence no one fully understands.” Smith, who oversees Microsoft’s work on AI, cybersecurity, privacy, and policy, said the signs of a future of increasingly dangerous and unmanageable AI are everywhere."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "c53c5046f18385f3": {
+  "feed": "Simon Willison",
+  "title": "datasette 0.65.7",
+  "link": "https://simonwillison.net/2026/Dec/8/datasette/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Release: datasette 0.65.7 Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours 8th December 2026 Release datasette 0.65.7 — An open source multi-tool for exploring and publishing data Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Posted 8th December 2026 at 3:34 am Recent articles dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 Lenny's Podcast: Coding is solved—now what do we do?"
+  ],
+  "published_on": "2026-12-08"
+ },
+ "88d5387b9160d5d7": {
+  "feed": "YC Hacker News",
+  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+  "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Donald Knuth, Near The End — LessWrong x This website requires javascript to properly function. Consider activating javascript to get access to all site functionality. LESSWRONG LW Login Frontpage 2026 Top Fifty: 13 % 210 Donald Knuth, Near The End by hiblick 4th Dec 2026 5 min read 13 210 Cross-posted from Oblomovka . Donald Knuth , the gnomic craftsman of the Art of Programming , gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Programming” ."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "6bc4b238dcdaa989": {
+  "feed": "Technica",
+  "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+  "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Around midnight on Monday, The New York Times sued SpaceX, alleging that its chatbot, Grok, was designed to steal breaking news in real time and reconstruct articles to keep users glued to X at NYT’s expense. It’s all part of Elon Musk’s blatant bid to replace traditional news sources with his social media products, the NYT alleged. Since 2023, Musk has shown “open contempt for copyright law,” while making it clear that he expects that all AI is trained on copyrighted data, NYT alleged."
+  ],
+  "published_on": "2026-12-08"
  }
 }
