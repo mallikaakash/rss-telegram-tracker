@@ -9028,5 +9028,61 @@
   "why": "",
   "points": [],
   "published_on": "2026-11-30"
+ },
+ "aab127e3a4881a1f": {
+  "url": "https://arxiv.org/html/2602.05946v4",
+  "title": "𝑓-GRPO & Beyond: Divergence-Based Reinforcement Learning Algorithms for General LLM Alignment",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-09",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-12-08"
+ },
+ "28f23818f45f4489": {
+  "url": "https://poaboagye.github.io/blog/06-pretraining/",
+  "title": "Pretraining, and the router that collapsed · Prince Osei Aboagye",
+  "domain": "poaboagye.github.io",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-09",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-03"
+ },
+ "d8e23b689edb7dcc": {
+  "url": "https://doi.org/10.20944/preprints202612.0132.v1",
+  "title": "Better Morphological Segmentation Does Not Give a Better Language Model: A Preregistered Study of Tokenization for Sindhi and Urdu[v1] | Preprints.org",
+  "domain": "doi.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-09",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-02"
+ },
+ "d8e02d11382d5b18": {
+  "url": "https://www.marktechpost.com/2026/11/07/buoyant-kinference-open-source-inference-control-plane-kubernetes-vllm/",
+  "title": "Buoyant Releases Kinference: An Open Source Inference Control Plane for Kubernetes and vLLM - MarkTechPost",
+  "domain": "marktechpost.com",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-09",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-07"
+ },
+ "6918f0e95f14f373": {
+  "url": "https://tylerfolkman.substack.com/p/the-model-downloaded-fine-then-it",
+  "title": "The Model Downloaded Fine. Then It Talked Nonsense.",
+  "domain": "tylerfolkman.substack.com",
+  "query": "A deep technical postmortem or war story about running large-scale GPU training or inference infrastructure in production, from a small team or individual, not a big lab's PR blog.",
+  "date": "2026-12-09",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-10-22"
  }
 }
