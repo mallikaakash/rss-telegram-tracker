@@ -112448,5 +112448,332 @@
    "It happened to me—I accidentally listened to AI music. On a recent run, I let the YouTube Music algorithm pick songs until a dance track hit my ears with uncanny repetition; it sounded just a bit off. When I looked at the ChatGPT-style cover art, it confirmed my suspicions: I was unwittingly jamming out to AI slop . I’m not alone in this experience, as AI music has increasingly infiltrated every streaming service ."
   ],
   "published_on": "2026-12-07"
+ },
+ "822d43672cad8f7e": {
+  "feed": "YC Hacker News",
+  "title": "After the Lead Detonation in Iowa",
+  "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "Contains no substantive content or relevant technical discussion.",
+  "points": [
+   "An empty post with no engineering or ML content."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "shallow"
+ },
+ "b9663a9ab3df5da1": {
+  "feed": "Technica",
+  "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+  "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "Medical case report completely unrelated to software engineering or machine learning.",
+  "points": [
+   "Case report on parasitic worm infections from eating bear meat."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "off_topic"
+ },
+ "94f28cd590f8a7ad": {
+  "feed": "Google Research",
+  "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+  "link": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "High-level partnership PR lacking actionable ML engineering or architectural details.",
+  "points": [
+   "Google Research partnered with the WMO on flood forecasting models."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "marketing"
+ },
+ "00e8920eed20fc3b": {
+  "feed": "Google DeepMind",
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "Consumer-focused image generation model release announcement without systems or training details.",
+  "points": [
+   "DeepMind announced Nano Banana 3 with targeted object editing and transparent backgrounds."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "marketing"
+ },
+ "32a73805d6620782": {
+  "feed": "OpenAI News",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "link": "https://openai.com/index/vulnerability-response-with-ai",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "Demonstrates real-world usage of code-analysis models for discovering and triage-validating critical infrastructure exploits.",
+  "points": [
+   "Searchlight Cyber used Codex and Daybreak models to uncover the NemesIIS vulnerability affecting .NET on Exchange and SharePoint.",
+   "OpenAI utilized models to automate cross-version binary analysis and differentiate unauthenticated vs authenticated RCE paths."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "7f54199f24ceec73": {
+  "feed": "Hugging Face Blog",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "link": "https://huggingface.co/blog/allenai/specter3",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "Relevant to modern embedding architectures and representation learning across varying model sizes.",
+  "points": [
+   "Ai2 released SPECTER3 models ranging from 270M to 4B parameters for scientific search and patent retrieval.",
+   "Employs task-specific adapters and citation-graph contrastive training, outperforming previous SciBERT-based iterations."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "3362af64c31619e8": {
+  "feed": "MIT News (AI)",
+  "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+  "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "Useful context on the massive power and emissions footprint of hyperscale AI training clusters.",
+  "points": [
+   "MIT used NASA satellite data to track NOx emissions from xAI's Colossus 2 data center in Memphis.",
+   "Colossus 2's temporary gas turbines produced an average of 870 kg/hr of NOx, highlighting behind-the-meter power reliance."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "dc10e040f6b52737": {
+  "feed": "Simon Willison",
+  "title": "Earshot: speech to text that stays on your device",
+  "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "Practical case study in quantizing and optimizing a small audio model for in-browser edge inference.",
+  "points": [
+   "Quantized Cohere Transcript 2 Nano to 4-bit ONNX, shrinking footprint from 933MB to ~290MB.",
+   "Successfully executed client-side real-time transcription via WebAssembly in Mobile Safari."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "9404155ea2596d6d": {
+  "feed": "Modal Blog",
+  "title": "Reprogramming kernels for Rubin",
+  "link": "https://modal.com/blog/reprogramming-rubin",
+  "date": "2026-12-09",
+  "tier": "must_read",
+  "why": "Deep technical dive into low-level kernel programming and performance engineering on next-gen NVIDIA Rubin hardware.",
+  "points": [
+   "Modal shares kernel patterns for NVIDIA Rubin, highlighting die-local reads and hardware-checked memory copies to slash latency and power.",
+   "Demonstrates deploying Kimi K3.1 Pro (trillion-parameter open weights) via SGLang, achieving superior tokens-per-megawatt efficiency compared to Grace Blackwell.",
+   "Provides foundational microarchitecture insights critical for ML infra engineers optimizing LLM serving engines."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "3afaed5323b88acf": {
+  "feed": "Cloudflare Blog",
+  "title": "Making sites using Cloudflare easier to find",
+  "link": "https://blog.cloudflare.com/ai-discovery/",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "CDN product announcement regarding search indexing metadata, lacking systems or ML depth.",
+  "points": [
+   "Cloudflare introduces automated page and site insight sharing to reduce crawler load."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "marketing"
+ },
+ "80e6343e4231a6c2": {
+  "feed": "Stripe Blog",
+  "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
+  "link": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "High-level macro market report on AI token usage lacking technical systems insights.",
+  "points": [
+   "Stripe report examining commercial LLM adoption metrics via OpenRouter traffic."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "marketing"
+ },
+ "e5e5134547e269f5": {
+  "feed": "ClickHouse",
+  "title": "How epilot powers real-time analytics, a customer data lake, and AI agents with the ClickHouse platform",
+  "link": "https://clickhouse.com/blog/epilot-clickhouse-data-platform",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "Vendor marketing case study showcasing customer migration to ClickHouse Cloud.",
+  "points": [
+   "epilot replaced Redshift with ClickHouse Cloud for tenant analytics and Langfuse agent tracing."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "marketing"
+ },
+ "64e2572cbed53525": {
+  "feed": "Shopify Engineering",
+  "title": "90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust",
+  "link": "https://shopify.engineering/rust",
+  "date": "2026-12-09",
+  "tier": "must_read",
+  "why": "Masterclass in systems rewriting, high-throughput reliability, and large-scale performance engineering from a top engineering team.",
+  "points": [
+   "Shopify rebuilt its core Storefront Renderer from Ruby to Rust in 90 days ahead of Black Friday, serving 80 billion requests/day.",
+   "Cut CPU utilization in half, halved median response times, and accelerated page loads by up to 3x for top merchants.",
+   "Utilized an agent-driven closed-loop verification pipeline that verified behavior parity across millions of lines of code."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "17310eeb8209f8c6": {
+  "feed": "GitHub Engineering",
+  "title": "Secure your repository in two minutes with gh secure",
+  "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "Product feature overview of a simple GitHub CLI security extension.",
+  "points": [
+   "GitHub launched gh secure CLI tool to quickly configure repository protection defaults."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "marketing"
+ },
+ "add9076f2b5362a6": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+  "link": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "Directly addresses node reliability and automated health verification in large distributed GPU training clusters.",
+  "points": [
+   "Details NVIDIA's systematic approach to validating GPU node health prior to distributed workload scheduling.",
+   "Highlights strategies to mitigate single-node silent degradation and faults that stall distributed training jobs."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "e57e32f7c1be4f9e": {
+  "feed": "YC Hacker News",
+  "title": "Nano Banana 3",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "Duplicate product announcement of DeepMind's consumer image editing model.",
+  "points": [
+   "Hacker News link to the Nano Banana 3 release."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "marketing"
+ },
+ "09e522f6756bba1e": {
+  "feed": "Technica",
+  "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+  "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "General consumer software IT update with zero relevance to backend or ML engineering.",
+  "points": [
+   "Microsoft delayed mandatory migrations from classic Outlook to the new client."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "off_topic"
+ },
+ "cc87b25e86111816": {
+  "feed": "OpenAI News",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "Customer marketing case study highlighting OpenAI API usage at Perplexity.",
+  "points": [
+   "Perplexity uses OpenAI's GPT-6 models and Codex for coding and product workflows."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "marketing"
+ },
+ "607e59b8f630af6c": {
+  "feed": "MIT News (AI)",
+  "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+  "link": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "Academic networking event summary focused on theoretical physics postdocs.",
+  "points": [
+   "MIT hosted the annual Leinweber Physics Postdoctoral Fellows conference."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "off_topic"
+ },
+ "ae2745b244287793": {
+  "feed": "Simon Willison",
+  "title": "Quoting Anthropic",
+  "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "A one-sentence quote with no analysis or technical detail.",
+  "points": [
+   "Anthropic restricted Claude from being used for novel cryptanalysis."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "shallow"
+ },
+ "f9701a058b65da61": {
+  "feed": "Modal Blog",
+  "title": "Powering 800B tokens of synthetic data generation in just 14 days with Modal",
+  "link": "https://modal.com/blog/datology-synthetic-data-generation",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "Shows architecture and batch inference considerations for large-scale synthetic data generation used in pretraining.",
+  "points": [
+   "Modal supported DatologyAI in generating 800 billion synthetic tokens over 14 days using Nemotron checkpoints.",
+   "Emphasizes throughput-optimized rather than TTFT-optimized batch serving infrastructure for data curation."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "0fac1ac04d8f4e63": {
+  "feed": "ClickHouse",
+  "title": "What’s new in ClickStack - November",
+  "link": "https://clickhouse.com/blog/whats-new-in-clickstack-november-2026",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "Standard monthly release notes for ClickStack observability dashboards.",
+  "points": [
+   "ClickStack updates trace search heatmaps, RED metrics, and ad hoc dashboard filtering."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "marketing"
+ },
+ "30c40cf2c990f73a": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+  "link": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "Niche bioinformatics application post with little overlap with core ML infrastructure or process optimization.",
+  "points": [
+   "NVIDIA Parabricks uses DeepSAP to improve RNA splice junction detection."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "off_topic"
+ },
+ "c4d12c020c937e9f": {
+  "feed": "YC Hacker News",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "date": "2026-12-09",
+  "tier": "worth_a_skim",
+  "why": "Strategic perspective on frontier LLM mathematical capabilities and government policy restricting cryptanalysis.",
+  "points": [
+   "Chronicles rapid NSA/CISA interventions to restrict frontier model access after recent AI cryptanalytic breakthroughs.",
+   "Argues that blanket LLM cryptography bans risk stifling public academic defense research while driving capabilities behind closed doors."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "8d2ae22c554b19ce": {
+  "feed": "Technica",
+  "title": "US government loosens block on wind power approvals",
+  "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+  "date": "2026-12-09",
+  "tier": "low_priority",
+  "why": "Political and regulatory news concerning wind power permitting.",
+  "points": [
+   "US DOD and court decisions shift regulatory stance on land-based wind farms."
+  ],
+  "published_on": "2026-12-08",
+  "reject_reason": "off_topic"
  }
 }

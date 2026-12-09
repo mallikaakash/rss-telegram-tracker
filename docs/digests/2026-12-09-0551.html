@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digest &middot; Wed 09 Dec 2026, 05:51 IST</title><style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3ead6; --panel:#fbf6ea; --border:#cdb98c; --border-strong:#a8905f;
+  --text:#241c10; --muted:#7a6a4c; --accent:#9c3b1a; --link:#7a3315;
+  --must-bg:#9c3b1a; --must-fg:#f6ecd9;
+  --skim-bg:#9c7a1f; --skim-fg:#231a06;
+  --low-bg:#6b6b4c; --low-fg:#f0ead9;
+  --gem-bg:#3c5c3a; --gem-fg:#f0ead9;
+  --font-serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;
+  --font-mono:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#191309; --panel:#211a10; --border:#4a3c26; --border-strong:#6b5636;
+    --text:#e9dfc4; --muted:#a3906c; --accent:#d4763f; --link:#e08a52;
+    --must-bg:#7a2c12; --must-fg:#f6ecd9;
+    --skim-bg:#7a5f16; --skim-fg:#f6ecd9;
+    --low-bg:#4a4a36; --low-fg:#d9d2ba;
+    --gem-bg:#2e4a2c; --gem-fg:#e9dfc4;
+  }
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font-serif);background:var(--bg);color:var(--text);
+ max-width:720px;margin:0 auto;padding:28px 18px 70px;line-height:1.6}
+a{color:var(--link)}
+h1{font-family:var(--font-mono);font-size:1.05rem;font-weight:700;
+ letter-spacing:.02em;text-transform:uppercase;margin-bottom:6px}
+.meta{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-bottom:22px;text-transform:uppercase;letter-spacing:.04em;
+ border-bottom:1px solid var(--border);padding-bottom:12px}
+.meta a{color:var(--muted)}
+.tldr{background:var(--panel);border:1px solid var(--border);
+ border-left:4px solid var(--accent);padding:14px 16px;margin-bottom:26px;
+ font-size:.98rem}
+.card{background:var(--panel);border:1px solid var(--border);
+ box-shadow:3px 3px 0 0 var(--border);padding:16px 18px;margin:0 0 18px}
+.badge{display:inline-block;font-family:var(--font-mono);font-size:.68rem;
+ font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+ padding:2px 7px;border:1px solid rgba(0,0,0,.15);margin-bottom:9px}
+.badge.must{background:var(--must-bg);color:var(--must-fg)}
+.badge.skim{background:var(--skim-bg);color:var(--skim-fg)}
+.badge.low{background:var(--low-bg);color:var(--low-fg)}
+.badge.gem{background:var(--gem-bg);color:var(--gem-fg)}
+.src{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-left:8px;text-transform:uppercase;letter-spacing:.03em}
+.card h2{font-size:1.08rem;line-height:1.4;margin:2px 0 8px;font-weight:700}
+.card h2 a{text-decoration:none;color:var(--text)}
+.card h2 a:hover{color:var(--accent)}
+.why{color:var(--muted);font-size:.88rem;font-style:italic;margin-bottom:9px;
+ border-left:2px solid var(--border);padding-left:10px}
+ul{padding-left:20px}
+li{font-size:.92rem;margin-bottom:5px}
+.section{margin:30px 0 12px;font-family:var(--font-mono);font-size:.74rem;
+ font-weight:700;color:var(--muted);text-transform:uppercase;
+ letter-spacing:.08em;border-bottom:1px solid var(--border);padding-bottom:6px}
+.idx a{display:block;padding:12px 14px;background:var(--panel);
+ border:1px solid var(--border);box-shadow:3px 3px 0 0 var(--border);
+ margin-bottom:10px;text-decoration:none;color:var(--text)}
+.idx .sub{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-top:3px;text-transform:uppercase;letter-spacing:.03em}
+.stamp{font-family:var(--font-mono);color:var(--muted);font-size:.7rem;
+ float:right;text-transform:uppercase}
+.toolbar{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.toolbar input[type=text]{font-family:var(--font-mono);font-size:.85rem;
+ background:var(--panel);color:var(--text);border:1px solid var(--border);
+ padding:8px 10px;flex:1;min-width:160px}
+.toolbar input[type=text]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.chip{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;
+ letter-spacing:.04em;background:var(--panel);color:var(--muted);
+ border:1px solid var(--border);padding:7px 11px;cursor:pointer;user-select:none}
+.chip.active{background:var(--accent);color:var(--must-fg);border-color:var(--accent)}
+.empty{color:var(--muted);font-size:.9rem;font-style:italic;padding:20px 0}
+</style></head><body><h1>Reading Digest</h1><div class="meta">Wed 09 Dec 2026, 05:51 IST &middot; 9 new posts &middot; <a href="../index.html">library</a> &middot; <a href="../runs.html">all runs</a></div><div class="tldr">&#9889; Modal’s Rubin GPU kernel optimization guide and Shopify’s massive Rust rewrite lead this batch, alongside insights on distributed cluster health and synthetic data generation.</div><div class="section">Must read &middot; 2</div><div class="card"><span class="badge must">Must read</span><span class="src">Modal Blog</span><h2><a href="https://modal.com/blog/reprogramming-rubin">Reprogramming kernels for Rubin</a></h2><div class="why">Deep technical dive into low-level kernel programming and performance engineering on next-gen NVIDIA Rubin hardware.</div><ul><li>Modal shares kernel patterns for NVIDIA Rubin, highlighting die-local reads and hardware-checked memory copies to slash latency and power.</li><li>Demonstrates deploying Kimi K3.1 Pro (trillion-parameter open weights) via SGLang, achieving superior tokens-per-megawatt efficiency compared to Grace Blackwell.</li><li>Provides foundational microarchitecture insights critical for ML infra engineers optimizing LLM serving engines.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Shopify Engineering</span><h2><a href="https://shopify.engineering/rust">90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</a></h2><div class="why">Masterclass in systems rewriting, high-throughput reliability, and large-scale performance engineering from a top engineering team.</div><ul><li>Shopify rebuilt its core Storefront Renderer from Ruby to Rust in 90 days ahead of Black Friday, serving 80 billion requests/day.</li><li>Cut CPU utilization in half, halved median response times, and accelerated page loads by up to 3x for top merchants.</li><li>Utilized an agent-driven closed-loop verification pipeline that verified behavior parity across millions of lines of code.</li></ul></div><div class="section">Worth a skim &middot; 7</div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">OpenAI News</span><h2><a href="https://openai.com/index/vulnerability-response-with-ai">Scaling a coordinated response to critical vulnerabilities</a></h2><div class="why">Demonstrates real-world usage of code-analysis models for discovering and triage-validating critical infrastructure exploits.</div><ul><li>Searchlight Cyber used Codex and Daybreak models to uncover the NemesIIS vulnerability affecting .NET on Exchange and SharePoint.</li><li>OpenAI utilized models to automate cross-version binary analysis and differentiate unauthenticated vs authenticated RCE paths.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/allenai/specter3">SPECTER3: Embeddings for scientific search and patent retrieval</a></h2><div class="why">Relevant to modern embedding architectures and representation learning across varying model sizes.</div><ul><li>Ai2 released SPECTER3 models ranging from 270M to 4B parameters for scientific search and patent retrieval.</li><li>Employs task-specific adapters and citation-graph contrastive training, outperforming previous SciBERT-based iterations.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">MIT News (AI)</span><h2><a href="https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208">Data centers can produce pollution that is detectable from space, MIT study finds</a></h2><div class="why">Useful context on the massive power and emissions footprint of hyperscale AI training clusters.</div><ul><li>MIT used NASA satellite data to track NOx emissions from xAI&#x27;s Colossus 2 data center in Memphis.</li><li>Colossus 2&#x27;s temporary gas turbines produced an average of 870 kg/hr of NOx, highlighting behind-the-meter power reliance.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Simon Willison</span><h2><a href="https://simonwillison.net/2026/Dec/8/earshot/">Earshot: speech to text that stays on your device</a></h2><div class="why">Practical case study in quantizing and optimizing a small audio model for in-browser edge inference.</div><ul><li>Quantized Cohere Transcript 2 Nano to 4-bit ONNX, shrinking footprint from 933MB to ~290MB.</li><li>Successfully executed client-side real-time transcription via WebAssembly in Mobile Safari.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">NVIDIA Technical Blog</span><h2><a href="https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/">Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation</a></h2><div class="why">Directly addresses node reliability and automated health verification in large distributed GPU training clusters.</div><ul><li>Details NVIDIA&#x27;s systematic approach to validating GPU node health prior to distributed workload scheduling.</li><li>Highlights strategies to mitigate single-node silent degradation and faults that stall distributed training jobs.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Modal Blog</span><h2><a href="https://modal.com/blog/datology-synthetic-data-generation">Powering 800B tokens of synthetic data generation in just 14 days with Modal</a></h2><div class="why">Shows architecture and batch inference considerations for large-scale synthetic data generation used in pretraining.</div><ul><li>Modal supported DatologyAI in generating 800 billion synthetic tokens over 14 days using Nemotron checkpoints.</li><li>Emphasizes throughput-optimized rather than TTFT-optimized batch serving infrastructure for data curation.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">YC Hacker News</span><h2><a href="https://web.eecs.umich.edu/~paulgrub/essay.html">Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</a></h2><div class="why">Strategic perspective on frontier LLM mathematical capabilities and government policy restricting cryptanalysis.</div><ul><li>Chronicles rapid NSA/CISA interventions to restrict frontier model access after recent AI cryptanalytic breakthroughs.</li><li>Argues that blanket LLM cryptography bans risk stifling public academic defense research while driving capabilities behind closed doors.</li></ul></div></body></html>
