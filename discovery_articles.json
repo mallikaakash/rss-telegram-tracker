@@ -9084,5 +9084,97 @@
   "why": "",
   "points": [],
   "published_on": "2026-10-22"
+ },
+ "a9347076287f657e": {
+  "url": "https://arxiv.org/pdf/2601.07389v3",
+  "title": "The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-11",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-11-19"
+ },
+ "8b5374fc5b05999e": {
+  "url": "https://arxiv.org/abs/2610.39182",
+  "title": "Reasoning or Pattern Exploitation? Mechanistic Insights from RL-Trained Language Models",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-11",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-10-29"
+ },
+ "cf81cb04b97db09d": {
+  "url": "https://arxiv.org/pdf/2610.24818v1",
+  "title": "Efficiency Measured in English: Tokeniser Coverage BoundsSmall Language Models on Indic Scripts",
+  "domain": "arxiv.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-11",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-10-17"
+ },
+ "f3dd0724b31f6da3": {
+  "url": "https://jiaxingwang10.github.io/blog/2026/from-target-to-operator/",
+  "title": " From Target to Operator: Mixture, Selection, and Synthesis | Jiaxing Wang ",
+  "domain": "jiaxingwang10.github.io",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-11",
+  "tier": "solid_find",
+  "why": "A thoughtful technical blog post formally framing dataset design (mixture, selection, synthesis) as a bilevel optimization problem.",
+  "points": [
+   "Frames dataset curation as a bilevel objective optimizing a target distribution over inner training loss.",
+   "Categorizes dataset curation operators into mixture (domain proportions), selection (token/example weighting), and synthesis (generative augmentation), mapping their distinct feasibility boundaries."
+  ],
+  "published_on": "2026-10-13"
+ },
+ "f22f53654da54e28": {
+  "url": "https://doi.org/10.48550/arxiv.2611.16228",
+  "title": "[2611.16228] Indic-Task Gains and Regressions after Reinforcement Learning",
+  "domain": "doi.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-11",
+  "tier": "solid_find",
+  "why": "Presents specific empirical post-RL failure modes where GRPO optimizes reasoning at the direct expense of multilingual capability.",
+  "points": [
+   "Applying GRPO across 4 environments improved MATH by 36.07 points but caused severe language collapse, dropping XQuAD-Indic F1 by 19.32 points as English outputs surged from 8.7% to 91.7%.",
+   "Adding language and repetition reward terms restored passage-answering but degraded reasoning and coding performance.",
+   "Explicit language reward functions failed to enforce script compliance, showing passage answering requires targeted standalone evaluation."
+  ],
+  "published_on": "2026-11-12"
+ },
+ "0af7a002ecb5cafc": {
+  "url": "https://arxiv.org/abs/2611.05751",
+  "title": "[2611.05751] Scheduling Data to Compute: Hierarchical Data Pipelining for LLM Training on AMD GPUs",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-11",
+  "tier": "skip",
+  "why": "The snippet truncates before the abstract or any technical content, providing only the author metadata.",
+  "points": [],
+  "published_on": "2026-11-03",
+  "reject_reason": "shallow"
+ },
+ "2635de1b5c9994e2": {
+  "url": "https://arxiv.org/pdf/2611.04215v1",
+  "title": "Tokenizer Myths and Where To Find Them",
+  "domain": "arxiv.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-11",
+  "tier": "hidden_gem",
+  "why": "A rigorous, myth-busting paper demonstrating fundamental mathematical and empirical flaws in how language model tokenizers and vocabularies are evaluated.",
+  "points": [
+   "Demonstrates that Bits-Per-Byte (BPB) is not tokenizer-agnostic: untrained models with zero learned knowledge still show strong BPB preferences across vocabulary sizes.",
+   "Disproves the claimed 0.989 correlation between unigram-normalized loss and BPB, revealing it collapses to 0.057 once a confounding variable is controlled.",
+   "Introduces the 'tokenizer trilemma': no evaluation metric can simultaneously favor the true distribution, score identical predictions equally, and tie untrained models."
+  ],
+  "published_on": "2026-11-03"
  }
 }
