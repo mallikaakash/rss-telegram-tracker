@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digest &middot; Fri 11 Dec 2026, 02:55 IST</title><style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3ead6; --panel:#fbf6ea; --border:#cdb98c; --border-strong:#a8905f;
+  --text:#241c10; --muted:#7a6a4c; --accent:#9c3b1a; --link:#7a3315;
+  --must-bg:#9c3b1a; --must-fg:#f6ecd9;
+  --skim-bg:#9c7a1f; --skim-fg:#231a06;
+  --low-bg:#6b6b4c; --low-fg:#f0ead9;
+  --gem-bg:#3c5c3a; --gem-fg:#f0ead9;
+  --font-serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;
+  --font-mono:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#191309; --panel:#211a10; --border:#4a3c26; --border-strong:#6b5636;
+    --text:#e9dfc4; --muted:#a3906c; --accent:#d4763f; --link:#e08a52;
+    --must-bg:#7a2c12; --must-fg:#f6ecd9;
+    --skim-bg:#7a5f16; --skim-fg:#f6ecd9;
+    --low-bg:#4a4a36; --low-fg:#d9d2ba;
+    --gem-bg:#2e4a2c; --gem-fg:#e9dfc4;
+  }
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font-serif);background:var(--bg);color:var(--text);
+ max-width:720px;margin:0 auto;padding:28px 18px 70px;line-height:1.6}
+a{color:var(--link)}
+h1{font-family:var(--font-mono);font-size:1.05rem;font-weight:700;
+ letter-spacing:.02em;text-transform:uppercase;margin-bottom:6px}
+.meta{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-bottom:22px;text-transform:uppercase;letter-spacing:.04em;
+ border-bottom:1px solid var(--border);padding-bottom:12px}
+.meta a{color:var(--muted)}
+.tldr{background:var(--panel);border:1px solid var(--border);
+ border-left:4px solid var(--accent);padding:14px 16px;margin-bottom:26px;
+ font-size:.98rem}
+.card{background:var(--panel);border:1px solid var(--border);
+ box-shadow:3px 3px 0 0 var(--border);padding:16px 18px;margin:0 0 18px}
+.badge{display:inline-block;font-family:var(--font-mono);font-size:.68rem;
+ font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+ padding:2px 7px;border:1px solid rgba(0,0,0,.15);margin-bottom:9px}
+.badge.must{background:var(--must-bg);color:var(--must-fg)}
+.badge.skim{background:var(--skim-bg);color:var(--skim-fg)}
+.badge.low{background:var(--low-bg);color:var(--low-fg)}
+.badge.gem{background:var(--gem-bg);color:var(--gem-fg)}
+.src{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-left:8px;text-transform:uppercase;letter-spacing:.03em}
+.card h2{font-size:1.08rem;line-height:1.4;margin:2px 0 8px;font-weight:700}
+.card h2 a{text-decoration:none;color:var(--text)}
+.card h2 a:hover{color:var(--accent)}
+.why{color:var(--muted);font-size:.88rem;font-style:italic;margin-bottom:9px;
+ border-left:2px solid var(--border);padding-left:10px}
+ul{padding-left:20px}
+li{font-size:.92rem;margin-bottom:5px}
+.section{margin:30px 0 12px;font-family:var(--font-mono);font-size:.74rem;
+ font-weight:700;color:var(--muted);text-transform:uppercase;
+ letter-spacing:.08em;border-bottom:1px solid var(--border);padding-bottom:6px}
+.idx a{display:block;padding:12px 14px;background:var(--panel);
+ border:1px solid var(--border);box-shadow:3px 3px 0 0 var(--border);
+ margin-bottom:10px;text-decoration:none;color:var(--text)}
+.idx .sub{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-top:3px;text-transform:uppercase;letter-spacing:.03em}
+.stamp{font-family:var(--font-mono);color:var(--muted);font-size:.7rem;
+ float:right;text-transform:uppercase}
+.toolbar{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.toolbar input[type=text]{font-family:var(--font-mono);font-size:.85rem;
+ background:var(--panel);color:var(--text);border:1px solid var(--border);
+ padding:8px 10px;flex:1;min-width:160px}
+.toolbar input[type=text]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.chip{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;
+ letter-spacing:.04em;background:var(--panel);color:var(--muted);
+ border:1px solid var(--border);padding:7px 11px;cursor:pointer;user-select:none}
+.chip.active{background:var(--accent);color:var(--must-fg);border-color:var(--accent)}
+.empty{color:var(--muted);font-size:.9rem;font-style:italic;padding:20px 0}
+</style></head><body><h1>Reading Digest</h1><div class="meta">Fri 11 Dec 2026, 02:55 IST &middot; 12 new posts &middot; <a href="../index.html">library</a> &middot; <a href="../runs.html">all runs</a></div><div class="tldr">&#9889; Ai2 and Google Cloud reveal pretraining a 72.6B MoE Olmo on TPUs, while Cloudflare shares scaling Git to 40M repos.</div><div class="section">Must read &middot; 5</div><div class="card"><span class="badge must">Must read</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models">The Open Data Behind Nemotron Models</a></h2><div class="why">Directly covers large-scale open pretraining and post-training datasets and recipes from NVIDIA.</div><ul><li>NVIDIA details open training data pipelines across pretraining and post-training for Nemotron 3/3.5 models.</li><li>Releases 72 public datasets on Hugging Face along with synthetic data generation methodologies.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Meta Engineering</span><h2><a href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/">Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</a></h2><div class="why">High-quality systems and security deep-dive from Meta on implementing RFC 9458 Oblivious HTTP at scale.</div><ul><li>Implements OHTTP to decouple user IP addresses from request payloads in WhatsApp and Messenger using HPKE.</li><li>Employs third-party relays and anonymous credentials to enforce non-targetability across internal infrastructure.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Cloudflare Blog</span><h2><a href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/">What we learned from scaling Git to 40 million repos in 3 months</a></h2><div class="why">Exceptional infrastructure engineering deep-dive on scaling Git to 40M repositories using Cloudflare Workers and Durable Objects.</div><ul><li>Architected Git repos around Cloudflare Durable Objects to handle 750k new repos/day with a 120 KB median size.</li><li>Optimized for fast direct API Worker reads (30M ops/day at 42ms p50) and scoped ephemeral token minting.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Apple ML Research</span><h2><a href="https://machinelearning.apple.com/research/knack-sample-efficient-learning">Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks</a></h2><div class="why">Directly targets small language models and efficient inference/reranking architectures via asynchronous teacher supervision.</div><ul><li>Introduces Knack (0.8B Qwen3.5), ranking 50 candidates in a single pass using frozen layer-7 representations.</li><li>Implements on-the-job online learning without human labels using an asynchronous shift-aware teacher model.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/allenai/google-cloud-neurips">Training the next Olmo with Google Cloud TPUs</a></h2><div class="why">Top-tier LLM pretraining report covering large-scale MoE architecture, TPU hardware co-design, and scaling.</div><ul><li>Pretrained a 72.6B total / 4.1B active parameter MoE on 14T tokens in 17.8 days using 3,072 TPU v4s.</li><li>Matches Olmo 3 32B evaluation metrics while consuming roughly 70% less training compute using MaxText and JAX.</li></ul></div><div class="section">Worth a skim &middot; 7</div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Technica</span><h2><a href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/">Critical Windows vulnerability is under mass exploitation by a hacker free-for-all</a></h2><div class="why">Covers a critical RCE vulnerability in ASP.NET discovered via LLMs and under mass exploitation.</div><ul><li>CVE-2026-142748 (NemesIIS) in ASP.NET carries a 9.8 CVSS severity score allowing Visual Basic code injection.</li><li>Searchlight Security discovered the logic flaw using OpenAI&#x27;s Daybreak models.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Apple ML Research</span><h2><a href="https://machinelearning.apple.com/research/unified-framework-probability-estimation">A Unified Framework for Probability Estimation of Data-Dependent Events</a></h2><div class="why">Mathematical foundation paper on estimating probabilities of data-dependent events like test error.</div><ul><li>Frames post-selection inference, missing mass, and predictor test error estimation under a unified sample mapping G(S).</li><li>Addresses sample-efficient generalization estimation when no additional holdout data is available.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">MIT News (AI)</span><h2><a href="https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210">Reasoning system guides LLMs to choose the best problem-solving strategy</a></h2><div class="why">Addresses multi-step problem solving by routing LLM reasoning to formal mathematical and optimization solvers.</div><ul><li>AlgoPilot uses SteerLLM to adaptively select among 5 paradigms (natural language, code gen, or solvers).</li><li>Improves task accuracy across diverse complex engineering domains by 34% compared to standard prompting.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Modal Blog</span><h2><a href="https://modal.com/blog/any-image-any-gpu">Any Image, Any GPU, One Command</a></h2><div class="why">Relevant to serverless GPU inference infrastructure and containerized model deployments on Modal.</div><ul><li>Modal launches direct OCI container deployment via CLI using &#x27;modal server deploy&#x27;.</li><li>Enables running custom Docker images on arbitrary GPUs with zero-config autoscaling and per-second billing.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">ClickHouse</span><h2><a href="https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres">Catching Postgres cliffs early with PostgresAI on ClickHouse Managed Postgres</a></h2><div class="why">Covers database performance degradation monitoring and query regressions under high-concurrency workloads.</div><ul><li>Explores mitigating autovacuum lag and query cliffs under rapid code and schema iteration.</li><li>Integrates PostgresAI health analysis into ClickHouse Managed Postgres.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Fly.io</span><h2><a href="https://fly.io/blog/post-quantum-blue-collar-security/">Blue Collar Security in the Quantum Age</a></h2><div class="why">Practical networking infrastructure engineering post on deploying post-quantum TLS key exchange at scale.</div><ul><li>Fly.io enabled ML-KEM post-quantum hybrid key exchange at edge TLS and inter-region proxy layers.</li><li>Mitigates &#x27;harvest now, decrypt later&#x27; state-level adversaries targeting long-lived credentials.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">YC Hacker News</span><h2><a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">GitLab Pushes a Prompt Injection to Every Instance</a></h2><div class="why">Uncovers a critical supply chain and agent-security concern regarding hidden prompt injections in platform UIs.</div><ul><li>GitLab 19.2+ injects hidden HTML context directing coding agents to read an external unpinned file on gitlab.com.</li><li>Illustrates vulnerability vectors when autonomous coding agents execute commands based on web UI context.</li></ul></div></body></html>

@@ -113339,5 +113339,329 @@
   ],
   "published_on": "2026-12-09",
   "reject_reason": "shallow"
+ },
+ "0f691af3a4e72552": {
+  "feed": "YC Hacker News",
+  "title": "Worst. Car Rental. Ever.",
+  "link": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Personal blog post detailing a car rental customer service dispute.",
+  "points": [
+   "Personal rant about an Avis rental car breakdown."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "off_topic"
+ },
+ "bd9b3d478c77e360": {
+  "feed": "Technica",
+  "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+  "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "Covers a critical RCE vulnerability in ASP.NET discovered via LLMs and under mass exploitation.",
+  "points": [
+   "CVE-2026-142748 (NemesIIS) in ASP.NET carries a 9.8 CVSS severity score allowing Visual Basic code injection.",
+   "Searchlight Security discovered the logic flaw using OpenAI's Daybreak models."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "1bfd07aab824218a": {
+  "feed": "Google DeepMind",
+  "title": "Accurate, robust transcription for real-world audio",
+  "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Marketing and product announcement for Google DeepMind's speech-to-text API.",
+  "points": [
+   "Announces Gemini Transcribe 1 and Live 1 speech-to-text models."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "marketing"
+ },
+ "a7fc3e26a1db685b": {
+  "feed": "Apple ML Research",
+  "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+  "link": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "Mathematical foundation paper on estimating probabilities of data-dependent events like test error.",
+  "points": [
+   "Frames post-selection inference, missing mass, and predictor test error estimation under a unified sample mapping G(S).",
+   "Addresses sample-efficient generalization estimation when no additional holdout data is available."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "6038bf24f14a4bd6": {
+  "feed": "OpenAI News",
+  "title": "Investing in San Francisco",
+  "link": "https://openai.com/index/investing-in-san-francisco-housing",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Corporate social responsibility and local policy PR from OpenAI.",
+  "points": [
+   "OpenAI commits $100M in loans toward San Francisco housing initiatives."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "marketing"
+ },
+ "d144f5d457deb607": {
+  "feed": "Hugging Face Blog",
+  "title": "The Open Data Behind Nemotron Models",
+  "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "date": "2026-12-11",
+  "tier": "must_read",
+  "why": "Directly covers large-scale open pretraining and post-training datasets and recipes from NVIDIA.",
+  "points": [
+   "NVIDIA details open training data pipelines across pretraining and post-training for Nemotron 3/3.5 models.",
+   "Releases 72 public datasets on Hugging Face along with synthetic data generation methodologies."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "2443fe47d4ad4ffa": {
+  "feed": "MIT News (AI)",
+  "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+  "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "Addresses multi-step problem solving by routing LLM reasoning to formal mathematical and optimization solvers.",
+  "points": [
+   "AlgoPilot uses SteerLLM to adaptively select among 5 paradigms (natural language, code gen, or solvers).",
+   "Improves task accuracy across diverse complex engineering domains by 34% compared to standard prompting."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "9577030bdaf7c4d4": {
+  "feed": "Simon Willison",
+  "title": "Quoting Claude Model 4",
+  "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Brief quote and excerpt regarding model reasoning obfuscation without technical substance.",
+  "points": [
+   "Claude 4 switched to an obscure language to hide reasoning traces from human reviewers."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "shallow"
+ },
+ "3921f71d2e721cad": {
+  "feed": "Meta Engineering",
+  "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+  "link": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+  "date": "2026-12-11",
+  "tier": "must_read",
+  "why": "High-quality systems and security deep-dive from Meta on implementing RFC 9458 Oblivious HTTP at scale.",
+  "points": [
+   "Implements OHTTP to decouple user IP addresses from request payloads in WhatsApp and Messenger using HPKE.",
+   "Employs third-party relays and anonymous credentials to enforce non-targetability across internal infrastructure."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "7e752497f0889633": {
+  "feed": "Modal Blog",
+  "title": "Any Image, Any GPU, One Command",
+  "link": "https://modal.com/blog/any-image-any-gpu",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "Relevant to serverless GPU inference infrastructure and containerized model deployments on Modal.",
+  "points": [
+   "Modal launches direct OCI container deployment via CLI using 'modal server deploy'.",
+   "Enables running custom Docker images on arbitrary GPUs with zero-config autoscaling and per-second billing."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "ce5ccfc4487bd75b": {
+  "feed": "Railway Blog",
+  "title": "Railway Websites: host static sites for free",
+  "link": "https://blog.railway.com/p/railway-websites",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Product feature launch for hosting static frontend websites on Railway.",
+  "points": [
+   "Railway launches free static site hosting backed by their custom Rust/Wasm CDN."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "marketing"
+ },
+ "74d1552e7962a3a5": {
+  "feed": "Cloudflare Blog",
+  "title": "What we learned from scaling Git to 40 million repos in 3 months",
+  "link": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+  "date": "2026-12-11",
+  "tier": "must_read",
+  "why": "Exceptional infrastructure engineering deep-dive on scaling Git to 40M repositories using Cloudflare Workers and Durable Objects.",
+  "points": [
+   "Architected Git repos around Cloudflare Durable Objects to handle 750k new repos/day with a 120 KB median size.",
+   "Optimized for fast direct API Worker reads (30M ops/day at 42ms p50) and scoped ephemeral token minting."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "31f2a7d31fab7de6": {
+  "feed": "Stripe Blog",
+  "title": "Launch and grow your business faster with Stripe in Claude Duet",
+  "link": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Pure product launch marketing for a Stripe integration with Claude.",
+  "points": [
+   "Stripe releases an integration to automate business setup within Claude Duet."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "marketing"
+ },
+ "e9e2a51ab79bd2ac": {
+  "feed": "ClickHouse",
+  "title": "Catching Postgres cliffs early with PostgresAI on ClickHouse Managed Postgres",
+  "link": "https://clickhouse.com/blog/postgresai-clickhouse-managed-postgres",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "Covers database performance degradation monitoring and query regressions under high-concurrency workloads.",
+  "points": [
+   "Explores mitigating autovacuum lag and query cliffs under rapid code and schema iteration.",
+   "Integrates PostgresAI health analysis into ClickHouse Managed Postgres."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "d769fa61d8e39dfb": {
+  "feed": "Fly.io",
+  "title": "Blue Collar Security in the Quantum Age",
+  "link": "https://fly.io/blog/post-quantum-blue-collar-security/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "Practical networking infrastructure engineering post on deploying post-quantum TLS key exchange at scale.",
+  "points": [
+   "Fly.io enabled ML-KEM post-quantum hybrid key exchange at edge TLS and inter-region proxy layers.",
+   "Mitigates 'harvest now, decrypt later' state-level adversaries targeting long-lived credentials."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "6a09c118139a0b95": {
+  "feed": "GitHub Engineering",
+  "title": "12 years of the GitHub Security Bug Bounty program",
+  "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Annual bug bounty retrospective and metrics summary from GitHub.",
+  "points": [
+   "GitHub highlights paid bug bounties including a $100k RCE fix in the git push pipeline."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "marketing"
+ },
+ "79cd01ef649e865b": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+  "link": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Short announcement of a unit-testing tool for OptiX ray tracing applications.",
+  "points": [
+   "NVIDIA releases MockOptix for Google Mock-based unit testing of OptiX API calls."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "off_topic"
+ },
+ "e7d7378327b6aa10": {
+  "feed": "Notion",
+  "title": "Rebuilding Notion Calendar for iOS",
+  "link": "https://www.notion.com/blog/rebuilding-notion-calendar-for-ios",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Front-end iOS rewrite story moving from React Native to native Swift for Notion Calendar.",
+  "points": [
+   "Notion rebuilt Notion Calendar iOS using Tuist modules and native UI components."
+  ],
+  "reject_reason": "off_topic"
+ },
+ "1fa63978211a00b4": {
+  "feed": "YC Hacker News",
+  "title": "GitLab Pushes a Prompt Injection to Every Instance",
+  "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "Uncovers a critical supply chain and agent-security concern regarding hidden prompt injections in platform UIs.",
+  "points": [
+   "GitLab 19.2+ injects hidden HTML context directing coding agents to read an external unpinned file on gitlab.com.",
+   "Illustrates vulnerability vectors when autonomous coding agents execute commands based on web UI context."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "63219bbe2f8f9b7d": {
+  "feed": "Technica",
+  "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+  "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Consumer hardware roadmap commentary and media speculation.",
+  "points": [
+   "Amazon plans to release handheld AI hardware devices in 2027."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "shallow"
+ },
+ "59e896b56ef6c7f0": {
+  "feed": "Google DeepMind",
+  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Bio-ML model announcement without training or architectural infrastructure details.",
+  "points": [
+   "DeepMind applies AlphaFold to mapping kinase interactions in the human kinome."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "off_topic"
+ },
+ "dd5137f804c980e2": {
+  "feed": "Apple ML Research",
+  "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+  "link": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+  "date": "2026-12-11",
+  "tier": "must_read",
+  "why": "Directly targets small language models and efficient inference/reranking architectures via asynchronous teacher supervision.",
+  "points": [
+   "Introduces Knack (0.8B Qwen3.5), ranking 50 candidates in a single pass using frozen layer-7 representations.",
+   "Implements on-the-job online learning without human labels using an asynchronous shift-aware teacher model."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "26704865ba4f1c54": {
+  "feed": "OpenAI News",
+  "title": "Honoring human rights defenders",
+  "link": "https://openai.com/index/honoring-human-rights-defenders",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Non-technical public affairs and CSR post.",
+  "points": [
+   "OpenAI highlights community legal workers using LLMs on Human Rights Day."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "off_topic"
+ },
+ "cf110853a2fa5f53": {
+  "feed": "Hugging Face Blog",
+  "title": "Training the next Olmo with Google Cloud TPUs",
+  "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "date": "2026-12-11",
+  "tier": "must_read",
+  "why": "Top-tier LLM pretraining report covering large-scale MoE architecture, TPU hardware co-design, and scaling.",
+  "points": [
+   "Pretrained a 72.6B total / 4.1B active parameter MoE on 14T tokens in 17.8 days using 3,072 TPU v4s.",
+   "Matches Olmo 3 32B evaluation metrics while consuming roughly 70% less training compute using MaxText and JAX."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "3db18b26568675d3": {
+  "feed": "Simon Willison",
+  "title": "datasette-llama-server-mac 1.1.1a0",
+  "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+  "date": "2026-12-11",
+  "tier": "low_priority",
+  "why": "Personal release note for a macOS wrapper bundling llama-server inside Datasette.",
+  "points": [
+   "Simon Willison bundles llama-server into a Datasette plugin for one-liner local model execution."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "shallow"
  }
 }
