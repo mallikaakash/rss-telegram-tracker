@@ -113015,5 +113015,329 @@
    "Around midnight on Monday, The New York Times sued SpaceX, alleging that its chatbot, Grok, was designed to steal breaking news in real time and reconstruct articles to keep users glued to X at NYT’s expense. It’s all part of Elon Musk’s blatant bid to replace traditional news sources with his social media products, the NYT alleged. Since 2023, Musk has shown “open contempt for copyright law,” while making it clear that he expects that all AI is trained on copyrighted data, NYT alleged."
   ],
   "published_on": "2026-12-08"
+ },
+ "e48dacd50913994f": {
+  "feed": "YC Hacker News",
+  "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+  "link": "https://github.com/facebookresearch/universal-brain",
+  "date": "2026-12-10",
+  "tier": "worth_a_skim",
+  "why": "Interesting architecture tokenizing 5 disparate biomedical sensor modalities into a single encoder across 113k hours of data.",
+  "points": [
+   "Tokenizes EEG, MEG, iEEG, fMRI, and fNIRS into a unified multi-modal brain foundation model.",
+   "Evaluated on NeuralBench across 74 downstream brain-signal tasks."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "39e587dbcd5ce2da": {
+  "feed": "Technica",
+  "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+  "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+  "date": "2026-12-10",
+  "tier": "low_priority",
+  "why": "Space exploration news unrelated to ML, backend systems, or engineering infra.",
+  "points": [
+   "NASA's Mars Odyssey orbiter retired after 25 years due to hydrazine fuel depletion."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "off_topic"
+ },
+ "12d85690212d273c": {
+  "feed": "Apple ML Research",
+  "title": "AI Agents Need Persistent Awareness, Not Just External Memory",
+  "link": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+  "date": "2026-12-10",
+  "tier": "worth_a_skim",
+  "why": "Provides a formal conceptual critique of external RAG memory vs. continual learning representations in agentic architectures.",
+  "points": [
+   "Argues simple context retrieval creates fragmented state and fails on long horizons.",
+   "Formalizes past awareness as structured trajectory conditioning via continual learning."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "550e879ddd76b94f": {
+  "feed": "OpenAI News",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "date": "2026-12-10",
+  "tier": "low_priority",
+  "why": "General product safety policy and partnership announcement with little technical depth.",
+  "points": [
+   "OpenAI introduces in-chat intervention warnings and account pauses for violent intent detection."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "marketing"
+ },
+ "4fd2cc89ad01d2aa": {
+  "feed": "Hugging Face Blog",
+  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "date": "2026-12-10",
+  "tier": "worth_a_skim",
+  "why": "Detailed edge deployment case study running multiple small language models with online continuous learning on a unified-memory workstation.",
+  "points": [
+   "Orchestrates three SLMs (OCR, 2B anonymizer, decision head) concurrently on an NVIDIA GB10 with 128GB unified memory.",
+   "Implements an idle-time teacher-judge loop with shadow learners updating production weights."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "952bc51ddad6ecca": {
+  "feed": "MIT News (AI)",
+  "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+  "link": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
+  "date": "2026-12-10",
+  "tier": "low_priority",
+  "why": "Academic program anniversary recap without engineering technical depth.",
+  "points": [
+   "MIT's Social and Engineering Systems doctoral program celebrates its 10th anniversary."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "shallow"
+ },
+ "71ed6a6ef600c2e7": {
+  "feed": "Simon Willison",
+  "title": "PSF Fundraiser campaign for 2026",
+  "link": "https://simonwillison.net/2026/Dec/10/donate/",
+  "date": "2026-12-10",
+  "tier": "low_priority",
+  "why": "Community fundraiser announcement.",
+  "points": [
+   "Python Software Foundation launches its 2026 fundraising campaign with an interactive snake tool."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "shallow"
+ },
+ "1e132492d7828c23": {
+  "feed": "Meta Engineering",
+  "title": "Battery Life Engineering for AI Glasses",
+  "link": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+  "date": "2026-12-10",
+  "tier": "worth_a_skim",
+  "why": "Solid systems performance engineering insights on extending Perfetto for tracing multi-device distributed firmware/software.",
+  "points": [
+   "Meta extended Google Perfetto to build coherent distributed execution traces across separate devices.",
+   "Treats energy draw directly as a performance regression metric using hardware power monitors."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "e11183e026f14a77": {
+  "feed": "Jane Street Tech",
+  "title": "We're building a new ML compilers team at Jane Street, and we're hiring!",
+  "link": "https://blog.janestreet.com/ml-compilers-at-js/",
+  "date": "2026-12-10",
+  "tier": "must_read",
+  "why": "Jane Street details why existing LLM-centric compilers fall short on custom trading architectures, necessitating building their own.",
+  "points": [
+   "Open-source PyTorch/JAX compilers produce buggy kernel fusion on non-standard architectures.",
+   "Jane Street is building an in-house ML compiler for fine-grained GPU execution control."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "f638382be0a28085": {
+  "feed": "Cloudflare Blog",
+  "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+  "link": "https://blog.cloudflare.com/new-security-audit-skill/",
+  "date": "2026-12-10",
+  "tier": "worth_a_skim",
+  "why": "Good perspective from Cloudflare's Red Team on agentic vulnerability scanners shifting security from point bugs to code invariants.",
+  "points": [
+   "Harness-style auditing tool runs against standard frontier LLMs costing $15-$100 per codebase scan.",
+   "Focuses on automated invariant enforcement rather than transient security assumptions."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "a23f278ab02a967e": {
+  "feed": "ClickHouse",
+  "title": "What’s new in the ClickHouse Grafana plugin 4.25",
+  "link": "https://clickhouse.com/blog/clickhouse-grafana-plugin-4-25",
+  "date": "2026-12-10",
+  "tier": "low_priority",
+  "why": "Minor feature release notes for a database dashboard plugin.",
+  "points": [
+   "ClickHouse Grafana plugin 4.25 adds easier OpenTelemetry metric exploration and SQL query editing."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "shallow"
+ },
+ "a5dafa940ea817b3": {
+  "feed": "GitHub Engineering",
+  "title": "GitHub availability report: November 2026",
+  "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+  "date": "2026-12-10",
+  "tier": "must_read",
+  "why": "Exceptional postmortem and infrastructure migration writeup detailing zero-downtime database moves, Azure capacity limits, and priority load shedding.",
+  "points": [
+   "Migrated 6 core MySQL databases to Azure Central US, bringing 46 of 51 primaries to cloud with a 4m40s DR test.",
+   "Encountered a 52-minute Actions outage caused by hit rate limits during traffic shifting; deployed priority-based load shedding."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "af14df99d117398d": {
+  "feed": "Dropbox Tech",
+  "title": "How Nova helps Dropbox connect AI token spend to measurable engineering ROI",
+  "link": "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
+  "date": "2026-12-10",
+  "tier": "worth_a_skim",
+  "why": "Relevant to senior engineering leadership: metrics and architecture for tracking enterprise token ROI and agent task reproducibility.",
+  "points": [
+   "Dropbox built Nova to standardize code agent execution, sandboxing, and check reproducibility across repos.",
+   "Links token spend tracking directly to PR merge rate and rework latency."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "900c98641444829b": {
+  "feed": "Slack Engineering",
+  "title": "Speck: We moved the agent, not the work",
+  "link": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
+  "date": "2026-12-10",
+  "tier": "worth_a_skim",
+  "why": "Practical software architecture case study on scaling an internal coding agent handling over 5,000 PR merges per week.",
+  "points": [
+   "Iterated from Claude Agent SDK sidecars to durable workflows, with future moves to microVM execution environments.",
+   "Handles 5,000+ internal PR merges weekly using Slack Code channels as collaborative planning interfaces."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "1630af809d661f8d": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+  "link": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+  "date": "2026-12-10",
+  "tier": "must_read",
+  "why": "Directly tackles priority 2: diagnosing and debugging runtime collective communication errors in distributed multi-GPU training clusters.",
+  "points": [
+   "Analyzes NCCL runtime error propagation across the multi-node GPU communication stack.",
+   "Introduces diagnostics to pinpoint hardware fabric degradation versus collective timeout bugs."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "0e4aaa98ef3b66a0": {
+  "feed": "Notion",
+  "title": "Research on the shape of AI at work",
+  "link": "https://www.notion.com/blog/research-on-the-shape-of-ai-at-work",
+  "date": "2026-12-10",
+  "tier": "low_priority",
+  "why": "Workplace analytics and marketing study on collaborative tool adoption.",
+  "points": [
+   "Notion survey analyzing how different workplace roles adopt contextual AI tools."
+  ],
+  "reject_reason": "marketing"
+ },
+ "8c04a11043804978": {
+  "feed": "YC Hacker News",
+  "title": "The internet needs new locks. Don't let NSA pick them",
+  "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+  "date": "2026-12-10",
+  "tier": "worth_a_skim",
+  "why": "Crucial security infrastructure intelligence on AI-accelerated cryptanalysis prompting immediate shifts from 256-bit elliptic curves.",
+  "points": [
+   "AI breakthroughs appear to have weakened standard 256-bit elliptic-curve cryptography.",
+   "Chrome deprecating standard 256-bit ECC certs in March 2027 in favor of 384-bit and post-quantum algorithms."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "488fb0f518fdf900": {
+  "feed": "Technica",
+  "title": "Microsoft finally addresses years of complaints about Windows Search",
+  "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+  "date": "2026-12-10",
+  "tier": "low_priority",
+  "why": "Consumer OS UI update news.",
+  "points": [
+   "Microsoft decouples Bing web results from Windows Search to resolve local indexing latency."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "off_topic"
+ },
+ "cb517d005a384349": {
+  "feed": "OpenAI News",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "date": "2026-12-10",
+  "tier": "worth_a_skim",
+  "why": "Directly relevant to applied industrial engineering (Priority 3), showcasing surrogate modeling and constrained physical simulation optimization.",
+  "points": [
+   "OpenAI Astra used Siemens NX, HyperMesh, and OpenFOAM in autonomous closed-loop physical optimization.",
+   "Achieved a 12.8% drag reduction in 24 hours using automated meshing and simulation feedback."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "ea9365aaf40a5383": {
+  "feed": "Hugging Face Blog",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "date": "2026-12-10",
+  "tier": "low_priority",
+  "why": "Basic developer tooling product overview for event-driven bot workflows.",
+  "points": [
+   "IBM open-sourced CUGA, an agent framework adding cron, webhook triggers, and Discord integrations."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "shallow"
+ },
+ "2466cfc30e40e056": {
+  "feed": "MIT News (AI)",
+  "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+  "link": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+  "date": "2026-12-10",
+  "tier": "low_priority",
+  "why": "Consumer healthcare sensor research outside the reader's ML systems scope.",
+  "points": [
+   "MIT CSAIL researchers infer medication adherence from RF-based contactless sleep breathing sensors."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "off_topic"
+ },
+ "117679e4d11280e2": {
+  "feed": "Simon Willison",
+  "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+  "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+  "date": "2026-12-10",
+  "tier": "worth_a_skim",
+  "why": "Hands-on implementation of running local LLMs via embedded llama-server/llama.cpp processes for local database querying.",
+  "points": [
+   "Embeds llama-server directly into Datasette to run Qwen models locally without external APIs.",
+   "Demonstrates offline database analysis and agentic app generation with low memory footprints."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "86340b3dd83942ab": {
+  "feed": "Cloudflare Blog",
+  "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+  "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+  "date": "2026-12-10",
+  "tier": "low_priority",
+  "why": "Product feature update on web consent management integration.",
+  "points": [
+   "Cloudflare adds privacy consent management workflows to Zaraz Real User Monitoring."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "marketing"
+ },
+ "5c9c9c9551d0c7ab": {
+  "feed": "ClickHouse",
+  "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+  "link": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+  "date": "2026-12-10",
+  "tier": "must_read",
+  "why": "Top-tier database systems architecture: replacing expensive 3-node HA topologies with a lightweight WAL fsync container.",
+  "points": [
+   "Achieves zero-data-loss synchronous HA across AZs using only a primary, one standby, and a lightweight WalListener.",
+   "WalListener runs on 1/16th vCPU without a full Postgres engine to acknowledge WAL fsyncs, saving significant infra cost."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "87511388ce71f874": {
+  "feed": "GitHub Engineering",
+  "title": "Creative coding from algoraves to quantum computing",
+  "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+  "date": "2026-12-10",
+  "tier": "low_priority",
+  "why": "Cultural/lifestyle podcast transcript on creative coding and digital art.",
+  "points": [
+   "Interview with computational artist Char Stiles discussing live-coding visuals and algorithmic art."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "shallow"
  }
 }

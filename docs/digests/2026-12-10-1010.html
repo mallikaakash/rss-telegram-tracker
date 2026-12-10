@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digest &middot; Thu 10 Dec 2026, 10:10 IST</title><style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3ead6; --panel:#fbf6ea; --border:#cdb98c; --border-strong:#a8905f;
+  --text:#241c10; --muted:#7a6a4c; --accent:#9c3b1a; --link:#7a3315;
+  --must-bg:#9c3b1a; --must-fg:#f6ecd9;
+  --skim-bg:#9c7a1f; --skim-fg:#231a06;
+  --low-bg:#6b6b4c; --low-fg:#f0ead9;
+  --gem-bg:#3c5c3a; --gem-fg:#f0ead9;
+  --font-serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;
+  --font-mono:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#191309; --panel:#211a10; --border:#4a3c26; --border-strong:#6b5636;
+    --text:#e9dfc4; --muted:#a3906c; --accent:#d4763f; --link:#e08a52;
+    --must-bg:#7a2c12; --must-fg:#f6ecd9;
+    --skim-bg:#7a5f16; --skim-fg:#f6ecd9;
+    --low-bg:#4a4a36; --low-fg:#d9d2ba;
+    --gem-bg:#2e4a2c; --gem-fg:#e9dfc4;
+  }
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font-serif);background:var(--bg);color:var(--text);
+ max-width:720px;margin:0 auto;padding:28px 18px 70px;line-height:1.6}
+a{color:var(--link)}
+h1{font-family:var(--font-mono);font-size:1.05rem;font-weight:700;
+ letter-spacing:.02em;text-transform:uppercase;margin-bottom:6px}
+.meta{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-bottom:22px;text-transform:uppercase;letter-spacing:.04em;
+ border-bottom:1px solid var(--border);padding-bottom:12px}
+.meta a{color:var(--muted)}
+.tldr{background:var(--panel);border:1px solid var(--border);
+ border-left:4px solid var(--accent);padding:14px 16px;margin-bottom:26px;
+ font-size:.98rem}
+.card{background:var(--panel);border:1px solid var(--border);
+ box-shadow:3px 3px 0 0 var(--border);padding:16px 18px;margin:0 0 18px}
+.badge{display:inline-block;font-family:var(--font-mono);font-size:.68rem;
+ font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+ padding:2px 7px;border:1px solid rgba(0,0,0,.15);margin-bottom:9px}
+.badge.must{background:var(--must-bg);color:var(--must-fg)}
+.badge.skim{background:var(--skim-bg);color:var(--skim-fg)}
+.badge.low{background:var(--low-bg);color:var(--low-fg)}
+.badge.gem{background:var(--gem-bg);color:var(--gem-fg)}
+.src{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-left:8px;text-transform:uppercase;letter-spacing:.03em}
+.card h2{font-size:1.08rem;line-height:1.4;margin:2px 0 8px;font-weight:700}
+.card h2 a{text-decoration:none;color:var(--text)}
+.card h2 a:hover{color:var(--accent)}
+.why{color:var(--muted);font-size:.88rem;font-style:italic;margin-bottom:9px;
+ border-left:2px solid var(--border);padding-left:10px}
+ul{padding-left:20px}
+li{font-size:.92rem;margin-bottom:5px}
+.section{margin:30px 0 12px;font-family:var(--font-mono);font-size:.74rem;
+ font-weight:700;color:var(--muted);text-transform:uppercase;
+ letter-spacing:.08em;border-bottom:1px solid var(--border);padding-bottom:6px}
+.idx a{display:block;padding:12px 14px;background:var(--panel);
+ border:1px solid var(--border);box-shadow:3px 3px 0 0 var(--border);
+ margin-bottom:10px;text-decoration:none;color:var(--text)}
+.idx .sub{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-top:3px;text-transform:uppercase;letter-spacing:.03em}
+.stamp{font-family:var(--font-mono);color:var(--muted);font-size:.7rem;
+ float:right;text-transform:uppercase}
+.toolbar{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.toolbar input[type=text]{font-family:var(--font-mono);font-size:.85rem;
+ background:var(--panel);color:var(--text);border:1px solid var(--border);
+ padding:8px 10px;flex:1;min-width:160px}
+.toolbar input[type=text]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.chip{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;
+ letter-spacing:.04em;background:var(--panel);color:var(--muted);
+ border:1px solid var(--border);padding:7px 11px;cursor:pointer;user-select:none}
+.chip.active{background:var(--accent);color:var(--must-fg);border-color:var(--accent)}
+.empty{color:var(--muted);font-size:.9rem;font-style:italic;padding:20px 0}
+</style></head><body><h1>Reading Digest</h1><div class="meta">Thu 10 Dec 2026, 10:10 IST &middot; 14 new posts &middot; <a href="../index.html">library</a> &middot; <a href="../runs.html">all runs</a></div><div class="tldr">&#9889; NVIDIA&#x27;s guide on debugging NCCL runtime errors and Jane Street&#x27;s ML compiler deep-dive lead this batch of systems, infra, and database engineering updates.</div><div class="section">Must read &middot; 4</div><div class="card"><span class="badge must">Must read</span><span class="src">Jane Street Tech</span><h2><a href="https://blog.janestreet.com/ml-compilers-at-js/">We&#x27;re building a new ML compilers team at Jane Street, and we&#x27;re hiring!</a></h2><div class="why">Jane Street details why existing LLM-centric compilers fall short on custom trading architectures, necessitating building their own.</div><ul><li>Open-source PyTorch/JAX compilers produce buggy kernel fusion on non-standard architectures.</li><li>Jane Street is building an in-house ML compiler for fine-grained GPU execution control.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">GitHub Engineering</span><h2><a href="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/">GitHub availability report: November 2026</a></h2><div class="why">Exceptional postmortem and infrastructure migration writeup detailing zero-downtime database moves, Azure capacity limits, and priority load shedding.</div><ul><li>Migrated 6 core MySQL databases to Azure Central US, bringing 46 of 51 primaries to cloud with a 4m40s DR test.</li><li>Encountered a 52-minute Actions outage caused by hit rate limits during traffic shifting; deployed priority-based load shedding.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">NVIDIA Technical Blog</span><h2><a href="https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/">Solve NCCL Communication Issues Faster with Runtime Diagnostics</a></h2><div class="why">Directly tackles priority 2: diagnosing and debugging runtime collective communication errors in distributed multi-GPU training clusters.</div><ul><li>Analyzes NCCL runtime error propagation across the multi-node GPU communication stack.</li><li>Introduces diagnostics to pinpoint hardware fabric degradation versus collective timeout bugs.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">ClickHouse</span><h2><a href="https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x">Why Postgres synchronous replication doesn&#x27;t have to cost 3x</a></h2><div class="why">Top-tier database systems architecture: replacing expensive 3-node HA topologies with a lightweight WAL fsync container.</div><ul><li>Achieves zero-data-loss synchronous HA across AZs using only a primary, one standby, and a lightweight WalListener.</li><li>WalListener runs on 1/16th vCPU without a full Postgres engine to acknowledge WAL fsyncs, saving significant infra cost.</li></ul></div><div class="section">Worth a skim &middot; 10</div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">YC Hacker News</span><h2><a href="https://github.com/facebookresearch/universal-brain">Meta&#x27;s Universal Brain Model: one encoder for five brain devices, 113k hours</a></h2><div class="why">Interesting architecture tokenizing 5 disparate biomedical sensor modalities into a single encoder across 113k hours of data.</div><ul><li>Tokenizes EEG, MEG, iEEG, fMRI, and fNIRS into a unified multi-modal brain foundation model.</li><li>Evaluated on NeuralBench across 74 downstream brain-signal tasks.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Apple ML Research</span><h2><a href="https://machinelearning.apple.com/research/persistent-awareness-external-memory">AI Agents Need Persistent Awareness, Not Just External Memory</a></h2><div class="why">Provides a formal conceptual critique of external RAG memory vs. continual learning representations in agentic architectures.</div><ul><li>Argues simple context retrieval creates fragmented state and fails on long horizons.</li><li>Formalizes past awareness as structured trajectory conditioning via continual learning.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx">What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</a></h2><div class="why">Detailed edge deployment case study running multiple small language models with online continuous learning on a unified-memory workstation.</div><ul><li>Orchestrates three SLMs (OCR, 2B anonymizer, decision head) concurrently on an NVIDIA GB10 with 128GB unified memory.</li><li>Implements an idle-time teacher-judge loop with shadow learners updating production weights.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Meta Engineering</span><h2><a href="https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/">Battery Life Engineering for AI Glasses</a></h2><div class="why">Solid systems performance engineering insights on extending Perfetto for tracing multi-device distributed firmware/software.</div><ul><li>Meta extended Google Perfetto to build coherent distributed execution traces across separate devices.</li><li>Treats energy draw directly as a performance regression metric using hardware power monitors.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Cloudflare Blog</span><h2><a href="https://blog.cloudflare.com/new-security-audit-skill/">Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</a></h2><div class="why">Good perspective from Cloudflare&#x27;s Red Team on agentic vulnerability scanners shifting security from point bugs to code invariants.</div><ul><li>Harness-style auditing tool runs against standard frontier LLMs costing $15-$100 per codebase scan.</li><li>Focuses on automated invariant enforcement rather than transient security assumptions.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Dropbox Tech</span><h2><a href="https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi">How Nova helps Dropbox connect AI token spend to measurable engineering ROI</a></h2><div class="why">Relevant to senior engineering leadership: metrics and architecture for tracking enterprise token ROI and agent task reproducibility.</div><ul><li>Dropbox built Nova to standardize code agent execution, sandboxing, and check reproducibility across repos.</li><li>Links token spend tracking directly to PR merge rate and rework latency.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Slack Engineering</span><h2><a href="https://slack.engineering/speck-we-moved-the-agent-not-the-work/">Speck: We moved the agent, not the work</a></h2><div class="why">Practical software architecture case study on scaling an internal coding agent handling over 5,000 PR merges per week.</div><ul><li>Iterated from Claude Agent SDK sidecars to durable workflows, with future moves to microVM execution environments.</li><li>Handles 5,000+ internal PR merges weekly using Slack Code channels as collaborative planning interfaces.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">YC Hacker News</span><h2><a href="https://soghoian.net/blog/internet-needs-new-locks/">The internet needs new locks. Don&#x27;t let NSA pick them</a></h2><div class="why">Crucial security infrastructure intelligence on AI-accelerated cryptanalysis prompting immediate shifts from 256-bit elliptic curves.</div><ul><li>AI breakthroughs appear to have weakened standard 256-bit elliptic-curve cryptography.</li><li>Chrome deprecating standard 256-bit ECC certs in March 2027 in favor of 384-bit and post-quantum algorithms.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">OpenAI News</span><h2><a href="https://openai.com/index/mazda-openai-automotive-design-astra">How Mazda and OpenAI are rethinking automotive design with Astra</a></h2><div class="why">Directly relevant to applied industrial engineering (Priority 3), showcasing surrogate modeling and constrained physical simulation optimization.</div><ul><li>OpenAI Astra used Siemens NX, HyperMesh, and OpenFOAM in autonomous closed-loop physical optimization.</li><li>Achieved a 12.8% drag reduction in 24 hours using automated meshing and simulation feedback.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Simon Willison</span><h2><a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></h2><div class="why">Hands-on implementation of running local LLMs via embedded llama-server/llama.cpp processes for local database querying.</div><ul><li>Embeds llama-server directly into Datasette to run Qwen models locally without external APIs.</li><li>Demonstrates offline database analysis and agentic app generation with low memory footprints.</li></ul></div></body></html>
