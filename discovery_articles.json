@@ -9176,5 +9176,77 @@
    "Introduces the 'tokenizer trilemma': no evaluation metric can simultaneously favor the true distribution, score identical predictions equally, and tie untrained models."
   ],
   "published_on": "2026-11-03"
+ },
+ "e135e42f8b2f3ba5": {
+  "url": "https://arxiv.org/html/2610.39182v1",
+  "title": "Reasoning or Pattern Exploitation? Mechanistic Insights from RL-Trained Language Models",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-12",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-10-29"
+ },
+ "c556c4434ea1de97": {
+  "url": "https://brunborg.com/n-gram-hinted-lm",
+  "title": "N-gram hinted language modeling: NanoGPT Speedrun in 6.7s",
+  "domain": "brunborg.com",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-12",
+  "tier": "hidden_gem",
+  "why": "A deeply technical personal post documenting a massive speedup in the NanoGPT speedrun, featuring an exhaustive log of low-level systems and algorithmic optimizations.",
+  "points": [
+   "Smashes the previous NanoGPT Speedrun record from 39.9s down to 6.7s using retrieval-augmented n-gram hints.",
+   "Provides a granular changelog of dozens of micro-optimizations across kernel launches, Muon optimizer variants, and communication overlap.",
+   "Demonstrates how classical n-gram statistical structures can dramatically reduce the compute needed for neural sequence modeling."
+  ],
+  "published_on": "2026-10-28"
+ },
+ "33957383fa032004": {
+  "url": "https://doi.org/10.48550/arxiv.2611.00616",
+  "title": "[2611.00616] Enhancing Language Model Reasoning with Structured Multi-Level Modeling",
+  "domain": "doi.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-12",
+  "tier": "solid_find",
+  "why": "Presents a principled two-level stochastic framework for long-chain reasoning that uses Twisted Sequential Monte Carlo to resolve step-level credit assignment.",
+  "points": [
+   "Decomposes long chain-of-thought into a high-level LoRA planner generating subgoals and a base model executor generating details.",
+   "Introduces Step-DPO with Twisted Sequential Monte Carlo (TSMC) to provide granular stepwise feedback instead of delayed outcome rewards.",
+   "Matches or beats DeepSeek-R1 distillation baselines using only 10% SFT and 5% preference data."
+  ],
+  "published_on": "2026-10-31"
+ },
+ "db103a23d2f9bba1": {
+  "url": "https://arxiv.org/pdf/2611.18956",
+  "title": "Supercharging Olmo-core for Efficient and Scalable MoE Training",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-12",
+  "tier": "solid_find",
+  "why": "A rigorous AI2 systems paper diagnosing and solving the non-compute bottlenecks of training Mixture-of-Experts on dense infrastructure.",
+  "points": [
+   "Identifies that MoE scaling bottlenecks stem from total-parameter costs (bytes moved, memory retention, kernel launches) rather than active compute.",
+   "Reworks Olmo-core's distributed runtime to prevent throughput collapse as sparse expert counts grow.",
+   "Provides concrete architecture and systems engineering guidance for high-efficiency open MoE pretraining."
+  ],
+  "published_on": "2026-11-13"
+ },
+ "b91faf43d3d8c3d8": {
+  "url": "https://rocm.blogs.amd.com/software-tools-optimization/rccl-sdma-pytorch/README.html",
+  "title": "Introducing DMA-Based Communication for PyTorch LLM Training Workloads — ROCm Blogs",
+  "domain": "rocm.blogs.amd.com",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-12",
+  "tier": "solid_find",
+  "why": "An unusually frank vendor engineering post detailing hardware communication bottlenecks and the reclamation of 25% compute capacity on AMD MI355X GPUs.",
+  "points": [
+   "Reveals that traditional RCCL reserved 64 of 256 Compute Units (25%) on MI355X purely for data movement.",
+   "Offloads collective comms to System Direct Memory Access (SDMA) engines and NIC RDMA to free compute units for training kernels.",
+   "Delivers an average 1.16x speedup on PyTorch LLM workloads by fully overlapping computation and communication."
+  ],
+  "published_on": "2026-12-10"
  }
 }
