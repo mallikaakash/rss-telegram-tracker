@@ -113663,5 +113663,305 @@
   ],
   "published_on": "2026-12-09",
   "reject_reason": "shallow"
+ },
+ "9a4edaca56c90c9e": {
+  "feed": "YC Hacker News",
+  "title": "OpenFace – A permanent archive for open-source AI models",
+  "link": "https://openface.co/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "OpenFace — The Unstoppable Archive for Open-Source AI openface .co Explore Swarm Health — Archive Run a Node Clone Catalog Contribute Storage BEP-52 Merkle Verified · P2P + WebSeed · 0 Central Storage The permanent archive for open-source AI. Open models and datasets archived across BitTorrent v2 swarms, direct HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "022f6b0c68f61111": {
+  "feed": "Technica",
+  "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+  "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Credit: Lowlands Science/CC-BY 4.0 Credit: Lowlands Science/CC-BY 4.0 It's common wisdom that mosquitoes seem to swarm around certain people more than others. If you are among the unlucky group who are irresistible to the tiny bloodsuckers, take heart: scientists are on the case, trying to identify what factors are most attractive to mosquitoes. According to a new paper published in the journal PLOS Neglected Tropical Diseases, those factors include beer-drinking, cannabis-use, sharing a bed, and skipping sunscreen."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "9142f0950fbe1f13": {
+  "feed": "Google Research",
+  "title": "10 years: From a landmark paper to one million AI eye screenings",
+  "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "10 years: From a landmark paper to one million AI eye screenings Skip to main content Explore our many areas of focus Explore all research areas Applied AI & sciences Earth AI Health AI Science AI Sustainability & crisis resilience Foundational ML & algorithms Algorithms & theory Information retrieval Machine intelligence Machine perception Natural language processing People, systems & quantum AI Human-computer interaction and visualization Networking Quantum AI Responsible AI Anti abuse Software engineering Software systems Learn More Publications Projects Building a collaborative ecosystem Datasets Access high-quality datasets to accelerate your research."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "34019ad7991090f0": {
+  "feed": "Google DeepMind",
+  "title": "Easing power grid congestion",
+  "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch â Google DeepMind Skip to main content Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with audio Lyria Generate high fidelity music and audio Genie Generate and explore interactive worlds Gemini Robotics Perceive, reason, use tools and interact Open models Gemma Build responsible AI applications at scale Our latest AI breakthroughs and updates from the lab Explore research Breakthroughs SIMA An agent that plays, reasons, and learns with you Genie Generate and explore interactive worlds AlphaGo Mastering the game of Go Gemini Robotics Perceive, reason, use tools and interact Learn more Evals Publications Responsibility Frontier safety Unlocking a new era of discovery with AI Explore science Breakthroughs AlphaFold Predict protein structures with high accuracy AlphaGenome Using AI to understand the human genome WeatherNext Fast and accurate AI weather forecasting AlphaEarth Map our planet in unprecedented detail AlphaEvolve Design advanced algorithms for math and applications in computing Learn more Gemini for Science Experimental Tools Science on Antigravity Our mission is to build AI responsibly to benefit humanity About Google DeepMind Responsibility Ensuring AI safety through proactive security, even against evolving threats News Discover our latest AI breakthroughs, projects, and updates Careers Weâre looking for people who want to make a real, positive impact on the world Learn more Education Our National Partnerships for AI Accelerator programs The Podcast DeepMind Institute Models Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with audio Lyria Generate high fidelity music and audio Genie Generate and explore interactive worlds Gemini Robotics Perceive, reason, use tools and interact Open models Gemma Build responsible AI applications at scale Research Our latest AI breakthroughs and updates from the lab Explore research Breakthroughs SIMA An agent that plays, reasons, and learns with you Genie Generate and explore interactive worlds AlphaGo Mastering the game of Go Gemini Robotics Perceive, reason, use tools and interact Learn more Evals Publications Responsibility Frontier safety Science Unlocking a new era of discovery with AI Explore science Breakthroughs AlphaFold Predict protein structures with high accuracy AlphaGenome Using AI to understand the human genome WeatherNext Fast and accurate AI weather forecasting AlphaEarth Map our planet in unprecedented detail AlphaEvolve Design advanced algorithms for math and applications in computing Learn more Gemini for Science Experimental Tools Science on Antigravity About Our mission is to build AI responsibly to benefit humanity About Google DeepMind Learn more Education Our National Partnerships for AI Accelerator programs The Podcast DeepMind Institute Responsibility Ensuring AI safety through proactive security, even against evolving threats News Discover our latest AI breakthroughs, projects, and updates Careers Weâre looking for people who want to make a real, positive impact"
+  ],
+  "published_on": "2026-12-11"
+ },
+ "289dad87553c6a4b": {
+  "feed": "Microsoft Research",
+  "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+  "link": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "At NeurIPS 2026, research from across Microsoft explores some of AI’s most consequential questions, from how intelligent systems perceive and reason to how their performance can be evaluated reliably. Spanning foundational discoveries and practical advances, the work points toward AI that is more capable, efficient, and trustworthy, while illuminating the challenges that remain."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "0a6baa23e79a7de3": {
+  "feed": "Apple ML Research",
+  "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+  "link": "https://machinelearning.apple.com/research/astra-bench",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Next-generation AI must manage vast personal data, diverse tools, and multi-step reasoning, yet most benchmarks remain context-free and single-turn. We present ASTRA-bench (Assistant Skills in Tool-use, Reasoning & Action-planning), a benchmark that uniquely unifies time-evolving personal context with an interactive toolbox and complex user intents. Our event-driven pipeline generates 2,413 scenarios across four protagonists, grounded in longitudinal life events and annotated by referential, functional, and informational complexity."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "869e6acd58c424da": {
+  "feed": "OpenAI News",
+  "title": "Additional privacy information for Australian users",
+  "link": "https://openai.com/policies/au-privacy-information",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Additional information for Australian users | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI Select language … Effective date: December 10, 2026 Additional information for Australian users We have provided the following information to give our Australian users transparency about our management of their personal information in accordance with Australian privacy law."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "51f2b3cffcab07e4": {
+  "feed": "Hugging Face Blog",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "link": "https://huggingface.co/blog/training-swarms-part-2",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
+  ],
+  "published_on": "2026-12-11"
+ },
+ "b35b31c9f2de38b2": {
+  "feed": "Interconnects (Nathan Lambert)",
+  "title": "Advice for new people in ML",
+  "link": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "I was invited to give a talk at the New in ML workshop at NeurIPS 2026. This workshop is designed for people attending their first ML conference in how to establish themselves in the research community, and to grow into successful contributors. I wanted to use this chance to write up the playbook I’ve told many people on getting noticed, which revolves around building in public."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "6e30fdad958ff321": {
+  "feed": "Simon Willison",
+  "title": "Unpatched critical vulnerabilities in orjson",
+  "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "2b1ee15ee60df6c8": {
+  "feed": "Netflix TechBlog",
+  "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+  "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol By Rajat Shah , Fan Yang , Daneo Zhang Historically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, and for a long time, that kept things simple."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "f8d9a6840a8161d7": {
+  "feed": "Cloudflare Blog",
+  "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+  "link": "https://blog.cloudflare.com/pq-your-domain/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "You’ve probably heard the news about the Internet’s urgent need to migrate to post-quantum (PQ) cryptography. At Cloudflare, we’re working to accelerate the Internet’s PQ migration, so we wanted to share guidance, key actions, and new features we’re adding to protect sites proxied by Cloudflare right now. Before we get into it, here’s the most time-sensitive item: we’re reissuing the Cloudflare-managed certificates on the visitor-to-Cloudflare connection by January 15, 2027, well ahead of the browsers and Windows deadline."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "c208d19952e736e4": {
+  "feed": "Stripe Blog",
+  "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
+  "link": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data 8 sales reps available We're here to discuss your business needs. Chat now with sales Stripe logo Products Solutions Developers Resources Pricing Dashboard Sign in Sign in Contact sales Stripe logo Back Products Solutions Developers Resources Pricing Dashboard Sign in Sign in See all products Explore our full product catalog Payments Payments Online payments Terminal In-person payments Agentic commerce Buy, sell, or build with agents Managed Payments Merchant of record solution Checkout Optimized payment experiences Payment links No-code payments Link Accelerated checkout Payment methods Access to 125+ Financial Connections Linked financial account data Authorization Boost Acceptance optimizations Revenue Billing Recurring revenue Metronome Usage-based billing Subscriptions Subscription management Invoicing One-time or recurring Tax Sales tax & VAT automation Revenue Recognition Accounting automation Stripe Sigma Custom reports Data Pipeline Data sync Money management Treasury Business finances Global Payouts Payouts to third parties Capital Business financing Crypto Wallet, stablecoin issuing, and card infrastructure Crypto Onramp Embeddable crypto purchases Embedded Finance Connect Payments for platforms Capital for platforms Customer financing Treasury for platforms Embedded financial services Issuing Physical and virtual cards More Product roadmap See what’s ahead Radar Fraud prevention Atlas Startup incorporation Climate Carbon removal Identity Online identity verification OpenRouter AI model access, routing, and governance Stripe Sessions 2027 Join us in San Francisco to see what’s next for the AI economy."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "5d8aa2ef7712c42f": {
+  "feed": "Sakana AI",
+  "title": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結",
+  "link": "/hitachi-sakanaai/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "（English Announcement Below.） Sakana AIは、株式会社日立製作所と、サイバーセキュリティおよびソブリンAIに関する戦略的アライアンスを締結しました。フィジカルAIを社会インフラや産業の現場に安全に実装していくための取り組みです。 サイバー防御では、セキュリティ特化のLLM基盤「Sakana Fugu Cyber」と日立のOTシステムに関する知見を組み合わせ、脆弱性の発見から影響分析、修復までの高度化をめざします。修復の適用にあたっては、事業や設備への影響を踏まえ、専門家が最終的に判断します。サイバー防御で得た知見を、AIモデルやAIエージェントのガードレールに継続的に反映する仕組みの構築にも取り組み、AIを活用したサイバー防御とAIそのもののセキュリティを相互に高めていきます。これらの技術は、日立が持つ鉄道、エネルギー、製造などの社会インフラ領域の環境で検証していきます。 ソブリンAI基盤では、Sakana AIが事前学習から自社で手がけ、2027年春に小規模モデルの公開を予定している「Sakana Sawara」など、国内で開発・適応・維持されるモデルを活用していきます。 Sakana AI株式会社 共同創業者兼CEO デイビッド・ハのコメント: 「サイバーセキュリティは、AIが自律的に考え、複雑な問題を解決する能力を生かすことのできる重要な研究領域の一つです。一方で、AIが社会の重要なシステムに組み込まれていくほど、AIそのものの安全性を高めることも重要になります。Sakana AIの先進的なAI研究と、日立が持つIT・OT、社会インフラに関する深い知見を組み合わせることで、AIでシステムを守り、そこで得た知見によってAIをさらに安全にするという新たな循環を生み出せると考えています。今回の協業を通じて、研究成果を実社会の価値につなげていくことを楽しみにしています。」 アライアンスの詳細は、 日立製作所のニュースリリース をご覧ください。 Sakana AIは、AIを安全に社会に実装する研究と開発に、私たちと一緒に取り組んでくださる方を募集しています。当社の 募集要項 をご覧ください。 English Announcement Hitachi and Sakana AI: A Strategic Alliance in Cybersecurity and Sovereign AI （日本語版はこちら） Sakana AI has entered into a strategic alliance with Hitachi, Ltd."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "dccb8d08bb6d8b51": {
+  "feed": "ClickHouse",
+  "title": "clickhousectl 1.0: rethinking how agents get cloud access",
+  "link": "https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> clickhousectl 1.0: rethinking how agents get cloud access | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "59fc5bbf3609b564": {
+  "feed": "GitHub Engineering",
+  "title": "Update on the May 2026 GitHub security incident",
+  "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "GitHub is publishing this update of a previously reported May 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from similar threats. We are publishing this update now because we have completed the extensive review of the data copied during the incident and notified affected customers."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "66d17f2deb886421": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+  "link": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of... Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of testing needed to obtain precise risk estimates for a vehicle’s intended operating conditions can become a bottleneck for validation."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "76543d8a4466c4b3": {
+  "feed": "YC Hacker News",
+  "title": "Gumtree Data Security Incident",
+  "link": "https://www.gumtree.com/info/safety/protecting-users/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Protecting Users - Gumtree Help Centre Cars & Vehicles Contact Us Lifestyle Guides Gumtree Home Cars & Vehicles For Sale Services Property Pets Jobs Community Post an Ad Advertise Your Business Gumtree Home Cars & Vehicles For Sale Services Property Pets Jobs Community Post an Ad Advertise Your Business Skip to main Cars & Vehicles Contact Us Lifestyle Guides menu Protecting Users Gumtree Security Incident: December 2026 Gumtree identified a security incident and communicated to users on December 11th, 2026."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "f8e4264d65521ee1": {
+  "feed": "Technica",
+  "title": "We may have spotted the first exomoons",
+  "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Most of the planets in our Solar System have moons, and models of planet formation suggest that they should be common. But, having discovered thousands of exoplanets, we still don't have clear evidence of a single exomoon. That may have changed this week, as researchers released a paper suggesting there may be large exomoons orbiting a planet in a star-forming region of the Orion Nebula."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "f21ee4ef23ad2b69": {
+  "feed": "OpenAI News",
+  "title": "Reconstructing molecular structures with AI",
+  "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Reconstructing molecular structures with AI | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 10, 2026 Research Publication Reconstructing molecular structures with AI Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "347d71f1c41d10e8": {
+  "feed": "Hugging Face Blog",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "link": "https://huggingface.co/blog/hf-s3ream",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets Published December 11, 2026 Update on GitHub Upvote 14 +8 Mathieu Morlon glutamatt Follow huggingface :last-child]:mb-0\"> When to use hf-s3ream Two ways to start the same copy The hf-s3ream CLI The hf-s3ream Space One petabyte from S3 What to expect for your bucket How it works How many copiers run at the same time Your keys and tokens Limits, and when to use something else What it costs Use case: Common Crawl What I learned when I built it Try it Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket ."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "64dd570942d21e98": {
+  "feed": "Simon Willison",
+  "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+  "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "ff3774772592dce5": {
+  "feed": "Cloudflare Blog",
+  "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+  "link": "https://blog.cloudflare.com/open-sourcing-infire/",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Last year, we introduced Infire , Cloudflare’s high-performance inference engine. Like many ambitious projects at Cloudflare, Infire started with a simple problem: AI demand was growing, and so was our need for GPU capacity. GPUs were expensive then, and they still are. Our team was tasked with coming up with ideas to improve efficiency. Some projects that we’ve already blogged about came out of this: Omni tackled scheduling and colocating models, Unweight tackled weight memory use, and Infire let us experiment with the engine itself."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "5a9e55341f4706e9": {
+  "feed": "ClickHouse",
+  "title": "How Profound powers agentic brand marketing with ClickHouse Cloud",
+  "link": "https://clickhouse.com/blog/profound-agentic-brand-marketing-clickhouse-cloud",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> How Profound powers agentic brand marketing with ClickHouse Cloud | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "f41254cd83eb90ab": {
+  "feed": "YC Hacker News",
+  "title": "Is your son an open source AI hacker?",
+  "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+  "date": "2026-12-11",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Is Your Son an Open Source AI Hacker? Donate '> ' width=18 height=2 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-4)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> ' width=18 height=18 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-5)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> ' height=11 width=11 border=0 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-6)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> Stories ' height=11 width=11 border=0 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-6)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> Diaries ' height=11 width=11 border=0 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-6)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> Polls ' height=11 width=11 border=0 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-6)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> Users ' width=10 height=5 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-8)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> Web Adequacy.org ' width=10 height=10 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-8)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> ' style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-8)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> Home About Topics Rejects Hallucinations ' width=10 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-8)!important;background-size:100% 100%!important;background-"
+  ],
+  "published_on": "2026-12-11"
  }
 }
