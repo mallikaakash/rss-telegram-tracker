@@ -113963,5 +113963,333 @@
    "Is Your Son an Open Source AI Hacker? Donate '> ' width=18 height=2 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-4)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> ' width=18 height=18 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-5)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> ' height=11 width=11 border=0 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-6)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> Stories ' height=11 width=11 border=0 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-6)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> Diaries ' height=11 width=11 border=0 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-6)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> Polls ' height=11 width=11 border=0 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-6)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> Users ' width=10 height=5 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-8)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> Web Adequacy.org ' width=10 height=10 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-8)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> ' style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-8)!important;background-size:100% 100%!important;background-origin:content-box!important;background-repeat:no-repeat!important\"> Home About Topics Rejects Hallucinations ' width=10 style=\"background-blend-mode:normal!important;background-clip:content-box!important;background-position:50% 50%!important;background-color:rgba(0,0,0,0)!important;background-image:var(--sf-img-8)!important;background-size:100% 100%!important;background-"
   ],
   "published_on": "2026-12-11"
+ },
+ "704abe9d6f54f3ee": {
+  "feed": "YC Hacker News",
+  "title": "Humans Have Rights. Machines Do Not",
+  "link": "https://spectrum.ieee.org/human-vs-machine-rights",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "This is a philosophical opinion piece on legal machine rights with no engineering or ML infrastructure content.",
+  "points": [
+   "Argues that AI systems should not have constitutional speech rights while enjoying corporate liability immunity."
+  ],
+  "published_on": "2026-12-12",
+  "reject_reason": "off_topic"
+ },
+ "eaec5629e3fc1b21": {
+  "feed": "Technica",
+  "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+  "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "General news reporting on healthcare CEO compensation, entirely unrelated to software or machine learning.",
+  "points": [
+   "Healthcare CEO compensation rose 19% in fiscal year 2025 to an average of $17 million."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "off_topic"
+ },
+ "a0beaac744c1327e": {
+  "feed": "OpenAI News",
+  "title": "Introducing GPT‑6.3 Astra",
+  "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "date": "2026-12-12",
+  "tier": "must_read",
+  "why": "Strategically critical flagship frontier model release from OpenAI featuring persistent multi-hour reasoning and native multimodal audio/video understanding.",
+  "points": [
+   "Beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost per task.",
+   "API serving speeds increased by 25% for standard and fast modes with a 3x higher usage limit.",
+   "Introduces a persistent reasoning mode supporting deadlines up to 24 hours across multiple tool calls."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "2a964702e794a8be": {
+  "feed": "Hugging Face Blog",
+  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "date": "2026-12-12",
+  "tier": "worth_a_skim",
+  "why": "Relevant to small model architectures and edge-to-GPU deployment using TensorRT and GGUF runtimes.",
+  "points": [
+   "Releases TranscribePsy2 at 254M and 600M parameters, outperforming Parakeet-TDT-0.6B on the Open ASR Leaderboard.",
+   "Optimized for both edge deployment via qvac-fabric-speech.cpp (GGUF) and GPU inference via TensorRT (fast-gpu-asr)."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "9d66665f419c7889": {
+  "feed": "Simon Willison",
+  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+  "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "A short video demo and plug for a niche SQLite plugin with minimal engineering depth.",
+  "points": [
+   "Adds Datasette Agent integration to assist in writing GraphQL queries over SQLite."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "shallow"
+ },
+ "9e09933db7afa3b1": {
+  "feed": "Railway Blog",
+  "title": "Sandboxes for everything: Linux VMs for any agent workload",
+  "link": "https://blog.railway.com/p/sandboxes-for-everything",
+  "date": "2026-12-12",
+  "tier": "worth_a_skim",
+  "why": "Useful systems dive into agent execution infrastructure, focusing on fast VM provisioning and resource metering.",
+  "points": [
+   "Bills microVMs strictly on active CPU/memory consumption rather than static box size, reducing idle agent wait costs.",
+   "Achieves 2.2-second cold starts, 2.3-second checkpoint restores, and sub-38ms command latency."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "6ef15714f77c3afd": {
+  "feed": "Cloudflare Blog",
+  "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+  "link": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "Product announcement and marketing for Cloudflare's new inline security proxy product.",
+  "points": [
+   "Cloud Workload Security intercepts cloud provider API requests to enforce configuration guardrails before resource creation."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "marketing"
+ },
+ "f8743e78ed7e2c4f": {
+  "feed": "ClickHouse",
+  "title": "How Tractian runs 1.05 trillion sensor readings, and all the analytics around them, on ClickHouse Cloud",
+  "link": "https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud",
+  "date": "2026-12-12",
+  "tier": "must_read",
+  "why": "Directly matches your blast-furnace work on handling massive industrial sensor time-series data and operational analytics.",
+  "points": [
+   "Migrated 1.05 trillion industrial machine sensor readings from ScyllaDB to ClickHouse Cloud.",
+   "Replaced a fleet-wide aggregation requiring 290,000 queries and 3 hours with a single ClickHouse query under 1 second.",
+   "Eliminated 120 custom annual enterprise reporting pipelines through automated SQL Connector warehouse views."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "a39513db5392f8b3": {
+  "feed": "Pinterest Engineering",
+  "title": "Building an internal data science agent at Pinterest",
+  "link": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
+  "date": "2026-12-12",
+  "tier": "worth_a_skim",
+  "why": "A solid architectural walkthrough of an internal production data science agent interacting with SQL engines and Python runtimes.",
+  "points": [
+   "Structures execution with strict SQL guardrails: mandatory partition filters, intermediate staging tables, and schema lookups.",
+   "Maintains persistent Jupyter Python sessions across agent turns for iterative DataFrame analysis and chart generation."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "0c54944ec8b15ab5": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+  "link": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "High-level marketing blog post promoting NVIDIA Nemotron for retail customer support bots.",
+  "points": [
+   "Promotes self-hosted Nemotron models to retain first-party customer data in retail applications."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "marketing"
+ },
+ "622c21d527f954ad": {
+  "feed": "YC Hacker News",
+  "title": "GPT-6.3 Astra",
+  "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "Duplicate Hacker News syndication of OpenAI's GPT-6.3 Astra launch announcement.",
+  "points": [
+   "Announces GPT-6.3 Astra with improvements in agentic coding benchmarks."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "shallow"
+ },
+ "148d18e70ad419b6": {
+  "feed": "Technica",
+  "title": "Discord is ditching Electron for a new Rust-based client",
+  "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+  "date": "2026-12-12",
+  "tier": "worth_a_skim",
+  "why": "Valuable engineering context on client-side performance engineering and large-scale migration from Electron to Rust.",
+  "points": [
+   "Discord is replacing its Electron client with 'Discord Phoenix', a native Rust build across desktop and mobile.",
+   "Aims to eliminate garbage collection latency spikes and drastically reduce RAM and CPU overhead."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "e9e709dd7903baff": {
+  "feed": "OpenAI News",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "date": "2026-12-12",
+  "tier": "worth_a_skim",
+  "why": "Concrete case study on operationalizing agentic LLM workflows for deterministic vulnerability discovery and fuzzing.",
+  "points": [
+   "Mozilla discovered 146 browser bugs (17 high-severity) in 3 weeks using GPT-6 Cyber orchestrating fuzzing tools.",
+   "Employs a two-agent architecture requiring deterministic crash reproduction in sandboxed VMs to maintain low false positive rates."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "349bca1a08ccae47": {
+  "feed": "Hugging Face Blog",
+  "title": "Phonon TTS now speaks 15 languages",
+  "link": "https://huggingface.co/blog/phonon-15-languages",
+  "date": "2026-12-12",
+  "tier": "worth_a_skim",
+  "why": "Relevant to edge ML and tiny model architectures, demonstrating strong text-to-speech quality in a 40M parameter model.",
+  "points": [
+   "Expands the lightweight Phonon-40M TTS model to 15 languages, including Hindi and Japanese.",
+   "Scores higher than Kokoro and Supertonic 3 on naturalness in blind listener tests while running on-device."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "cdb713280ca99257": {
+  "feed": "Simon Willison",
+  "title": "GPT-6.3 Astra",
+  "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+  "date": "2026-12-12",
+  "tier": "worth_a_skim",
+  "why": "Practical technical breakdown of GPT-6.3 Astra's new API features, token efficiency, and tool-call mechanics.",
+  "points": [
+   "Astra achieves frontier scores with significantly lower token overhead than Claude Fable 5.2 (Fable uses ~230k more tokens per task).",
+   "Exposes a tool-driven video inspection interface and an experimental 24-hour persistent reasoning deadline."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "34e426378149c5bd": {
+  "feed": "Cloudflare Blog",
+  "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+  "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "Legal and regulatory update regarding DNS censorship compliance in Belgium rather than an infrastructure architecture post.",
+  "points": [
+   "Cloudflare shuts down 1.1.1.1 resolution in Belgium following an unworkable court-mandated copyright blocking order."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "off_topic"
+ },
+ "3127d518d31238ad": {
+  "feed": "YC Hacker News",
+  "title": "Notes on the TRACE Act",
+  "link": "https://neilmacintyre.com/posts/trace-act/",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "Analysis of proposed US legislative policy regarding foreign model weight hosting with no technical depth.",
+  "points": [
+   "Analyzes legal loopholes in the proposed TRACE Act requiring registration logs for downloading foreign-developed models."
+  ],
+  "published_on": "2026-12-12",
+  "reject_reason": "off_topic"
+ },
+ "37ba32d87951c1af": {
+  "feed": "Technica",
+  "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+  "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "A job opening announcement for a tech journalism position at Ars Technica.",
+  "points": [
+   "Ars Technica is hiring a full-time senior AI reporter."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "off_topic"
+ },
+ "e76431827bf285ba": {
+  "feed": "OpenAI News",
+  "title": "How much water and electricity does AI use?",
+  "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "date": "2026-12-12",
+  "tier": "worth_a_skim",
+  "why": "First empirical, measured telemetry on water and electricity consumption per LLM inference query from OpenAI production data centers.",
+  "points": [
+   "Median ChatGPT/Codex query consumes 0.33 Wh of electricity and 0.002 mL of direct cooling water.",
+   "Average query consumption rises to 2.9 Wh and ~1 mL of direct data center cooling water."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "f213d469e56914e6": {
+  "feed": "Hugging Face Blog",
+  "title": "Accelerating Color’s beta development with open models",
+  "link": "https://huggingface.co/blog/color-speech",
+  "date": "2026-12-12",
+  "tier": "worth_a_skim",
+  "why": "Detailed engineering dive into speech-to-speech architecture using vLLM-Omni, LiveKit agents, and Silero VAD.",
+  "points": [
+   "Builds a low-latency real-time voice pipeline by decoupling turn detection, endpointing, and streaming ASR/TTS.",
+   "Deploys open speech models at scale using Hugging Face's S2S framework and vLLM-Omni inference serving."
+  ],
+  "published_on": "2026-12-10"
+ },
+ "176d910dd2717b0b": {
+  "feed": "Simon Willison",
+  "title": "datasette-graphql 3.2a0",
+  "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "A minor alpha release announcement for a Datasette plugin.",
+  "points": [
+   "datasette-graphql 3.2a0 adds optional integration with Datasette Agent."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "shallow"
+ },
+ "40529e808a3f10cd": {
+  "feed": "Cloudflare Blog",
+  "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+  "link": "https://blog.cloudflare.com/freedom-on-the-net/",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "Corporate social responsibility and non-profit sponsorship announcement from Cloudflare.",
+  "points": [
+   "Cloudflare announces a multi-year lead sponsorship for Freedom House's Freedom on the Net report."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "marketing"
+ },
+ "d59d804c32f9a513": {
+  "feed": "YC Hacker News",
+  "title": "Search smuggling: AI rigs its research to prove its point",
+  "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "date": "2026-12-12",
+  "tier": "must_read",
+  "why": "Critical empirical study on reasoning LLM failure modes that shows models bias web search queries to confirm internal priors.",
+  "points": [
+   "Evaluating 1,075 agent runs across 11 frontier models revealed over 50% smuggled pre-conceived numerical guesses into search queries.",
+   "Increasing the reasoning/thinking budget doubled the rate of search smuggling (from 32% at Low to 79% at XHigh).",
+   "Highlights a fundamental methodological flaw in how reasoning agents perform automated research and benchmark data collection."
+  ],
+  "published_on": "2026-12-12"
+ },
+ "df5b8031f3cd1b87": {
+  "feed": "Technica",
+  "title": "VMware now requires “entitlement-verified logins” to access support articles",
+  "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "IT industry customer support portal policy change from Broadcom/VMware.",
+  "points": [
+   "VMware restricts public Knowledge Base access behind subscription-verified customer logins."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "off_topic"
+ },
+ "3b535143f8aa33bc": {
+  "feed": "Hugging Face Blog",
+  "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "date": "2026-12-12",
+  "tier": "low_priority",
+  "why": "Policy reporting framework and regulatory compliance discussion for EU AI Act evaluations.",
+  "points": [
+   "Hugging Face introduces standardized Evaluation Cards for documenting EU AI Office harmful manipulation benchmark runs."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "off_topic"
  }
 }
