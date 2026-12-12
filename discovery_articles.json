@@ -9248,5 +9248,17 @@
    "Delivers an average 1.16x speedup on PyTorch LLM workloads by fully overlapping computation and communication."
   ],
   "published_on": "2026-12-10"
+ },
+ "9404155ea2596d6d": {
+  "url": "https://modal.com/blog/reprogramming-rubin",
+  "title": "Reprogramming kernels for Rubin",
+  "domain": "modal.com",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-13",
+  "tier": "skip",
+  "why": "This is a futuristic speculative post (dated 2026 with fictional models like GPT-6 Sol and Kimi K3.1 Pro) that cuts off before providing any substantive technical kernel implementation details.",
+  "points": [],
+  "published_on": "2026-12-08",
+  "reject_reason": "shallow"
  }
 }
