@@ -114516,5 +114516,137 @@
   ],
   "published_on": "2026-12-07",
   "reject_reason": "shallow"
+ },
+ "c2d1c84be2676a21": {
+  "feed": "YC Hacker News",
+  "title": "First Steps on a New Server",
+  "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Basic homelab setup checklist covering introductory Linux sysadmin commands, far below senior backend or infra engineering needs.",
+  "points": [
+   "Covers standard VPS initialization steps: creating sudo users, dotfiles via Git, SSH key configuration, and locales."
+  ],
+  "published_on": "2026-12-13",
+  "reject_reason": "shallow"
+ },
+ "7a1aaebd3320a218": {
+  "feed": "Technica",
+  "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+  "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Epidemiological predictive modeling using climate signals, not relevant to industrial optimization or core ML engineering.",
+  "points": [
+   "NASA researchers used El Niño regional climate modeling to forecast mosquito breeding conditions five months early to prevent RVF outbreaks."
+  ],
+  "published_on": "2026-12-13",
+  "reject_reason": "off_topic"
+ },
+ "9ff235c7f76ee222": {
+  "feed": "YC Hacker News",
+  "title": "Apple's password reset is offline with error 503",
+  "link": "https://iforgot.apple.com/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Brief service status note about Apple password reset downtime with no architectural or engineering details.",
+  "points": [
+   "Reports Apple password reset endpoint returning HTTP 503 errors."
+  ],
+  "published_on": "2026-12-13",
+  "reject_reason": "shallow"
+ },
+ "e75c6a497fea5c8a": {
+  "feed": "Technica",
+  "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+  "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "US broadcast media regulatory and legal news unrelated to backend systems or machine learning.",
+  "points": [
+   "Appeals court allowed FCC repeal of the 39% national TV ownership reach cap to proceed pending litigation."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "off_topic"
+ },
+ "604068ff8b988343": {
+  "feed": "YC Hacker News",
+  "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+  "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Materials science research press release on cooling fabrics, outside backend and ML engineering.",
+  "points": [
+   "KAUST engineered a textile capable of cooling skin by up to 12 degrees Celsius in extreme heat."
+  ],
+  "published_on": "2026-12-13",
+  "reject_reason": "off_topic"
+ },
+ "a2b62b2c9c209c52": {
+  "feed": "Technica",
+  "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+  "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Consumer IoT terms of service dispute concerning user video licensing for AI training, lacking technical depth.",
+  "points": [
+   "Smart garage opener vendor myQ backed off aggressive ToS clauses that claimed irrevocable rights to train AI models on user video footage."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "off_topic"
+ },
+ "650eeb60f92d1a8f": {
+  "feed": "YC Hacker News",
+  "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+  "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+  "date": "2026-12-13",
+  "tier": "worth_a_skim",
+  "why": "Demonstrates an end-to-end voice-driven agent harness orchestrating Codex and local TTS to generate code and assets.",
+  "points": [
+   "Connects an Echo Dot via Cloudflare Tunnel to a Mac Studio running OpenClaw in Fast mode with Codex orchestration.",
+   "Maintains project decisions in local Markdown files while offloading worker tasks through Playwright and browser automation.",
+   "Highlights how low-cost voice-driven agent architectures can automate complex end-to-end development workflows."
+  ],
+  "published_on": "2026-12-13"
+ },
+ "77247b0cf1c278f0": {
+  "feed": "Technica",
+  "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+  "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Consumer automotive review discussing in-vehicle infotainment user experience.",
+  "points": [
+   "Argues Rivian's proprietary infotainment successfully replaces Apple CarPlay in the Rivian R2 SUV."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "off_topic"
+ },
+ "d9f55bf9074bbbc8": {
+  "feed": "YC Hacker News",
+  "title": "Ask HN: What are you optimistic about?",
+  "link": "https://news.ycombinator.com/item?id=50872798",
+  "date": "2026-12-13",
+  "tier": "worth_a_skim",
+  "why": "Field reports on high-throughput local LLM inference performance across consumer hardware using quantization and speculative decoding.",
+  "points": [
+   "Users report running quantized Qwen4 models at 140–188 tokens/sec on consumer GPUs and Apple Silicon with multi-token prediction.",
+   "Aggressive quantizations (IQ3_XSS, Q4_XL) sustain 200k–500k context windows with negligible real-world degradation.",
+   "Community focus is shifting toward self-updating weights and lightweight local execution over remote frontier models."
+  ],
+  "published_on": "2026-12-13"
+ },
+ "90cc7ef8c5985663": {
+  "feed": "Technica",
+  "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+  "link": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Aerospace industry newsletter detailing rocket test schedules and suborbital flight operations.",
+  "points": [
+   "SpaceX readies Starship flight 16 for Starlink V3 deployments, while Lockheed Martin tests a midcourse kill vehicle on Rocket Lab's Electron."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "off_topic"
  }
 }
