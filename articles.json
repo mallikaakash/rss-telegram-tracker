@@ -114291,5 +114291,230 @@
   ],
   "published_on": "2026-12-10",
   "reject_reason": "off_topic"
+ },
+ "2ad653dffea3c8f4": {
+  "feed": "YC Hacker News",
+  "title": "I found re-used images in Alzheimer's papers",
+  "link": "https://science.caseyhandmer.com/alzheimers/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Focuses on scientific fraud detection in biomedical literature rather than ML systems, LLM architectures, or engineering infrastructure.",
+  "points": [
+   "Uses automated tooling to find recycled images in Alzheimer's papers with minimal compute cost."
+  ],
+  "published_on": "2026-12-12",
+  "reject_reason": "off_topic"
+ },
+ "29b74d651fbb3eed": {
+  "feed": "Technica",
+  "title": "For sale: Custom space program, ready to launch",
+  "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "General aerospace reporting on commercial radar imaging satellites without technical ML or infra content.",
+  "points": [
+   "Umbra uses radar satellites capable of cloud-penetrating imagery for defense and commercial monitoring."
+  ],
+  "published_on": "2026-12-12",
+  "reject_reason": "off_topic"
+ },
+ "26005cd2c688a9cc": {
+  "feed": "Hugging Face Blog",
+  "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "link": "https://huggingface.co/blog/recall-eval",
+  "date": "2026-12-13",
+  "tier": "worth_a_skim",
+  "why": "Introduces a benchmark specifically measuring long-term memory retrieval across multi-turn tool calling in coding agents.",
+  "points": [
+   "Addresses limitations of LongMemEval by benchmarking memory across real coding transcripts dominated by tool executions rather than pure chat.",
+   "Comprises 676 questions across six multilingual datasets (English, Chinese, Portuguese) covering decisions, investigations, and test verdicts.",
+   "Provides an open-source zero-dependency scoring harness and standardized Parquet trace schemas."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "736ec04c41408deb": {
+  "feed": "Sebastian Raschka (Ahead of AI)",
+  "title": "How US and Chinese LLMs Build on Each Other",
+  "link": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+  "date": "2026-12-13",
+  "tier": "must_read",
+  "why": "Directly targets LLM architecture evolution, detailing cross-pollination of RoPE, looped transformers, short convolutions, and hybrid attention across top open-weight models.",
+  "points": [
+   "Traces structural innovations between US and Chinese labs, showing how open-weight advancements drove proprietary model progress.",
+   "Examines architectural lineage including Rotary Position Embeddings (RoFormer to LLaMA), sliding-window attention (Longformer to MiMo), and short convolutions (Gated DeltaNet to Kimi Linear).",
+   "Breaks down mathematical mechanisms like relative positional encoding persistence under variable prefix lengths."
+  ],
+  "published_on": "2026-12-12"
+ },
+ "ebe3f0e51b869142": {
+  "feed": "Simon Willison",
+  "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+  "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Announces a niche third-party authentication plugin for Datasette with no relevance to distributed systems or ML.",
+  "points": [
+   "Datasette plugin allows AT Protocol / Bluesky authentication without third-party OAuth provider configuration."
+  ],
+  "published_on": "2026-12-12",
+  "reject_reason": "off_topic"
+ },
+ "05e71a1c0e213c28": {
+  "feed": "YC Hacker News",
+  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+  "link": "https://math.mit.edu/~drew/erh/",
+  "date": "2026-12-13",
+  "tier": "worth_a_skim",
+  "why": "Represents a massive milestone in LLM reasoning and automated theorem proving passing mechanical verification in Lean 4.",
+  "points": [
+   "Formal proof modules span 1,081 modules and 199,784 lines of Lean code checked against standard Mathlib on a 192-core AWS instance.",
+   "All checks passed through leanchecker and lean4lean sandboxes without network access, depending strictly on standard axioms.",
+   "Signals rapid convergence between frontier reasoning models and machine-verifiable formal mathematics."
+  ],
+  "published_on": "2026-12-12"
+ },
+ "c2bc261366ecec15": {
+  "feed": "Technica",
+  "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+  "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Crowdsourced historical document transcription project with no technical or ML value.",
+  "points": [
+   "Smithsonian crowdsourcing effort to transcribe 95,000 pages of Arthur C. Clarke correspondence."
+  ],
+  "published_on": "2026-12-12",
+  "reject_reason": "off_topic"
+ },
+ "3f095e39711bff80": {
+  "feed": "Simon Willison",
+  "title": "datasette-auth-atproto 0.1",
+  "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Brief package release note for an AT Protocol authentication plugin for Datasette.",
+  "points": [
+   "Release notes for datasette-auth-atproto 0.1 enabling zeroconf web authentication."
+  ],
+  "published_on": "2026-12-12",
+  "reject_reason": "off_topic"
+ },
+ "672f85fba0411bbb": {
+  "feed": "YC Hacker News",
+  "title": "The abc conjecture [pdf]",
+  "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+  "date": "2026-12-13",
+  "tier": "worth_a_skim",
+  "why": "Preprint artifact from OpenAI's formal math research companioning the Lean verification of number theory conjectures.",
+  "points": [
+   "Preprint detailing formalization work on the abc conjecture generated by OpenAI's automated reasoning pipeline.",
+   "Shows direct outputs of large-scale reasoning models applied to longstanding unsolved mathematical challenges."
+  ],
+  "published_on": "2026-12-12"
+ },
+ "ca0ca932a416d7e8": {
+  "feed": "Technica",
+  "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+  "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Popular space exploration news piece with zero software architecture or ML engineering overlap.",
+  "points": [
+   "NASA recovered Voyager 1 carrier telemetry communications by cycling onboard components."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "off_topic"
+ },
+ "20a923da5f83d0c4": {
+  "feed": "Simon Willison",
+  "title": "sqlite-utils 4.3",
+  "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Minor release note for a personal SQLite utility CLI with no distributed data or infra relevance.",
+  "points": [
+   "sqlite-utils 4.3 adds CLI flags to record schema alterations directly into migration scripts."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "shallow"
+ },
+ "40e34f264d166ccd": {
+  "feed": "YC Hacker News",
+  "title": "Installing PWA just became way easier",
+  "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Browser-level web API feature update for Progressive Web Apps.",
+  "points": [
+   "Chromium and Edge introduce the Web Install API allowing web apps to trigger native installation prompts directly."
+  ],
+  "published_on": "2026-12-13",
+  "reject_reason": "off_topic"
+ },
+ "bbfee3c03a9ec148": {
+  "feed": "Technica",
+  "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+  "link": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "US public health policy and government data reporting news.",
+  "points": [
+   "CDC resolved reporting discrepancies in national measles mortality counts using standardized case definitions."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "off_topic"
+ },
+ "799ed3b92b4c701b": {
+  "feed": "Simon Willison",
+  "title": "datasette-llama-server 0.1a0",
+  "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "A thin wrapper plugin around llama.cpp's server rather than an informative deep-dive into LLM inference serving.",
+  "points": [
+   "Datasette plugin interfaces with llama-server subprocesses to load and monitor local GGUF models."
+  ],
+  "published_on": "2026-12-09",
+  "reject_reason": "shallow"
+ },
+ "258eb225db681dca": {
+  "feed": "YC Hacker News",
+  "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+  "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+  "date": "2026-12-13",
+  "tier": "worth_a_skim",
+  "why": "High-quality engineering project running unmodified OCaml bytecode directly on FPGA hardware using Hardcaml.",
+  "points": [
+   "Constructs a 32-bit CPU executing OCaml bytecode natively on a Xilinx Artix-7 FPGA using Jane Street's Hardcaml framework.",
+   "Contrasts the multi-gigabyte commercial Vivado toolchain against open-source openXC7/Yosys toolchains.",
+   "Maps OCaml abstract machine stacks, tagged integers, and block RAMs directly into hardware circuits."
+  ],
+  "published_on": "2026-12-12"
+ },
+ "382ed8864a499971": {
+  "feed": "Technica",
+  "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+  "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "General consumer technology news reporting on suburban commercial drone delivery acoustics.",
+  "points": [
+   "FAA drone noise complaints surged alongside crowdsourced sensor tracking initiatives."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "off_topic"
+ },
+ "f22b53af1b0f1250": {
+  "feed": "Simon Willison",
+  "title": "Datasette release notes to Markdown",
+  "link": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+  "date": "2026-12-13",
+  "tier": "low_priority",
+  "why": "Personal script utility converting documentation formats using Pyodide.",
+  "points": [
+   "Uses Pyodide to run Sphinx in-browser to transform reStructuredText release notes into Markdown."
+  ],
+  "published_on": "2026-12-07",
+  "reject_reason": "shallow"
  }
 }
