@@ -9260,5 +9260,20 @@
   "points": [],
   "published_on": "2026-12-08",
   "reject_reason": "shallow"
+ },
+ "25f0cb23753f59c5": {
+  "url": "https://ieeexplore.ieee.org/document/11797865/",
+  "title": "Repository-Grounded Reliability Engineering for LoRA-Based Reinforcement Learning of Large Language Models",
+  "domain": "ieeexplore.ieee.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-14",
+  "tier": "solid_find",
+  "why": "A rigorous engineering case study focusing on the reproducibility, numerical safeguards, and implementation details of combining LoRA with GRPO-style RL rather than high-level theory.",
+  "points": [
+   "Presents ARMOR, a framework coupling Low-Rank Adaptation (LoRA) with a reference-normalized, GRPO-style policy optimization objective.",
+   "Introduces a three-level reward-design ladder tying task observability to exact verification, shaped deterministic scoring, or multi-dimensional deterministic proxies.",
+   "Emphasizes code-faithful reproducibility and numerical safeguards over introducing novel abstract algorithms."
+  ],
+  "published_on": "2026-11-16"
  }
 }
