@@ -9275,5 +9275,69 @@
    "Emphasizes code-faithful reproducibility and numerical safeguards over introducing novel abstract algorithms."
   ],
   "published_on": "2026-11-16"
+ },
+ "b156149738dde097": {
+  "url": "https://www.scholarfeed.org/paper/2610.24343",
+  "title": "What Matters for NVFP4 Training? A Comparative Study of Low-Precision Pretraining Recipes | Scholar Feed",
+  "domain": "scholarfeed.org",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-15",
+  "tier": "skip",
+  "why": "This is an automated paper aggregator page displaying an AI-generated summary of an arXiv paper rather than primary technical material.",
+  "points": [],
+  "published_on": "2026-10-17",
+  "reject_reason": "shallow"
+ },
+ "8e8edc1c901ee12e": {
+  "url": "https://dev.to/mycute_97b39c4e34027570f9/streamft-152-double-buffered-prefetch-and-a-real-7b-streaming-profile-50nn",
+  "title": "Streamft 1.5.2: double-buffered prefetch and a real 7B streaming profile - DEV Community",
+  "domain": "dev.to",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-15",
+  "tier": "hidden_gem",
+  "why": "A detailed personal engineering report profiling streaming 7B LoRA fine-tuning on a 6 GB laptop GPU, complete with exact latency, memory trade-offs, and CUDA prefetch concurrency details.",
+  "points": [
+   "Successfully runs Qwen2.5-7B NF4 fine-tuning on a 6 GB laptop RTX 3050 by loading blocks on demand from an mmap store with a CPU activation cache.",
+   "Using a dedicated CUDA worker thread for double-buffered prefetch reduces step latency from 2.787s to 2.242s (1.17x speedup) for 0.36 GB additional VRAM.",
+   "An adaptive block cache grows resident blocks dynamically after measuring marginal cost, hitting a steady state of 1.04-1.13s per step (up to 2.5x speedup) at 4.849 GB peak VRAM.",
+   "Confirms prefetching alters only memory staging without degrading numerical correctness by matching exact loss trajectories."
+  ],
+  "published_on": "2026-12-13"
+ },
+ "aa85d6b76609417a": {
+  "url": "https://pkg.go.dev/github.com/kvcache-ai/Mooncake",
+  "title": "Mooncake module - github.com/kvcache-ai/Mooncake - Go Packages",
+  "domain": "pkg.go.dev",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-15",
+  "tier": "skip",
+  "why": "A package registry mirror page showing only project badges and the top-level intro of an already prominent open-source serving engine.",
+  "points": [],
+  "published_on": "2026-11-03",
+  "reject_reason": "shallow"
+ },
+ "f27151e36fb556fc": {
+  "url": "https://dalao.ai/p/sglang",
+  "title": "SGLang — SGLang is a high-performance serving… · dalao.ai",
+  "domain": "dalao.ai",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-15",
+  "tier": "skip",
+  "why": "A high-level directory summary of a well-known mainstream serving framework (SGLang) repeating public release notes.",
+  "points": [],
+  "published_on": "2026-11-09",
+  "reject_reason": "shallow"
+ },
+ "28dcb7ec6be6cc22": {
+  "url": "https://deepwiki.com/open-agent-infra/RSInfer",
+  "title": "open-agent-infra/RSInfer | DeepWiki",
+  "domain": "deepwiki.com",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-15",
+  "tier": "skip",
+  "why": "An automated wiki stub displaying only a table of contents and navigation sidebar with no actual technical content.",
+  "points": [],
+  "published_on": "2026-12-10",
+  "reject_reason": "shallow"
  }
 }
