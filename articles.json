@@ -114648,5 +114648,136 @@
   ],
   "published_on": "2026-12-11",
   "reject_reason": "off_topic"
+ },
+ "1a4e79a5012fd162": {
+  "feed": "YC Hacker News",
+  "title": "Young viewers are losing interest in AI-made content",
+  "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+  "date": "2026-12-14",
+  "tier": "low_priority",
+  "why": "Consumer sentiment survey regarding AI media consumption does not touch technical ML or backend infrastructure.",
+  "points": [
+   "A survey of Gen Z and Alpha viewers shows increasing net disinterest in AI-generated scripts, music, and digital replica actors."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "off_topic"
+ },
+ "a4134213e6858416": {
+  "feed": "Technica",
+  "title": "The passport data of world leaders was exposed by flaws in border systems",
+  "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+  "date": "2026-12-14",
+  "tier": "low_priority",
+  "why": "General cybersecurity news detailing missing authentication vulnerabilities in government visa systems without deep systems architecture insights.",
+  "points": [
+   "Flaws in six countries' border management systems exposed sensitive travel data and visa modification capabilities over the public internet."
+  ],
+  "published_on": "2026-12-11",
+  "reject_reason": "off_topic"
+ },
+ "88000f896aa00603": {
+  "feed": "Eugene Yan",
+  "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+  "link": "https://eugeneyan.com/speaking/neurips-2026",
+  "date": "2026-12-14",
+  "tier": "must_read",
+  "why": "Crucial deep-dive on LLM evaluation design, addressing systemic grader noise, infra timeouts, and the shift toward long-horizon agentic benchmarks.",
+  "points": [
+   "Single aggregate benchmark scores obscure critical failure modes like grader errors, infra timeouts, and cost-performance trade-offs on effort curves.",
+   "Model evaluation is shifting from multiple-choice tests to multi-turn agentic tasks where task time horizons now exceed 30 to 130 hours and double every 3.5 months.",
+   "Proposes breaking evals down across construct, internal, and external validity rather than relying on leaderboard win-rates."
+  ],
+  "published_on": "2026-12-12"
+ },
+ "01e948f56401a282": {
+  "feed": "Simon Willison",
+  "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+  "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+  "date": "2026-12-14",
+  "tier": "low_priority",
+  "why": "Extremely brief snippet about a minor CLI feature for recording browser sessions via YAML.",
+  "points": [
+   "Introduces a YAML syntax for `shot-scraper video` designed for automated browser interaction recording by agents."
+  ],
+  "published_on": "2026-12-13",
+  "reject_reason": "shallow"
+ },
+ "292fc8532a3172e1": {
+  "feed": "YC Hacker News",
+  "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+  "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+  "date": "2026-12-14",
+  "tier": "low_priority",
+  "why": "Empty link placeholder without technical details or analysis.",
+  "points": [
+   "Mentions a Dropbear SSH timing leak vulnerability permitting ECDSA private key extraction."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "shallow"
+ },
+ "ebe1fc65cf24a81b": {
+  "feed": "Technica",
+  "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+  "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+  "date": "2026-12-14",
+  "tier": "low_priority",
+  "why": "Non-technical public health and intelligence policy news.",
+  "points": [
+   "NIH leadership announced a reinvestigation into Havana syndrome research following claims of intelligence community manipulation."
+  ],
+  "published_on": "2026-12-10",
+  "reject_reason": "off_topic"
+ },
+ "ae819e39d3f5f3a2": {
+  "feed": "Simon Willison",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "date": "2026-12-14",
+  "tier": "worth_a_skim",
+  "why": "Interesting breakdown of how a frontier reasoning model constructs animations via multi-panel static generation and compiled C++ simulation engines.",
+  "points": [
+   "Instead of end-to-end video diffusion, GPT-6.3 Astra generated multi-panel image triptychs and wrote 1,600+ lines of custom C++ code to simulate and render physics.",
+   "Highlights agentic reasoning patterns where models compile custom rendering pipelines (fluid simulation, transformations) rather than relying on static tool outputs."
+  ],
+  "published_on": "2026-12-13"
+ },
+ "b4412a361374b1d6": {
+  "feed": "YC Hacker News",
+  "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+  "link": "https://vurt.org/articles/leaving-canonical/",
+  "date": "2026-12-14",
+  "tier": "low_priority",
+  "why": "Personal career departure essay focused on documentation team building rather than engineering or ML architecture.",
+  "points": [
+   "Former Canonical head of documentation reflects on scaling the technical writing team from 4 to 40 people before departing."
+  ],
+  "published_on": "2026-12-13",
+  "reject_reason": "off_topic"
+ },
+ "d3f217c09bf6726a": {
+  "feed": "YC Hacker News",
+  "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+  "link": "https://gravitylinux.org/blog/m4-release/",
+  "date": "2026-12-14",
+  "tier": "worth_a_skim",
+  "why": "Solid systems engineering update on Apple Silicon GPU driver reverse-engineering, Vulkan 1.4 support, and ABI translation layers.",
+  "points": [
+   "Gravity Linux achieved functional Vulkan 1.4 and D3D12 support on M4 Apple Silicon, running AAA games like Elden Ring at 40-45 FPS.",
+   "Outlines ongoing driver challenges across display coprocessors (DCP), Thunderbolt PCIe tunneling, and x86 translation layers on ARM."
+  ],
+  "published_on": "2026-12-13"
+ },
+ "9de0a1c9dd992406": {
+  "feed": "YC Hacker News",
+  "title": "MIT professors envision a new university to address engineer shortage",
+  "link": "https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57",
+  "date": "2026-12-14",
+  "tier": "low_priority",
+  "why": "Empty placeholder thread discussing higher education proposals without technical substance.",
+  "points": [
+   "Link aggregation discussion regarding MIT professors proposing a new university model."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "shallow"
  }
 }
