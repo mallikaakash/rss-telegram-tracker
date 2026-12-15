@@ -114779,5 +114779,336 @@
   ],
   "published_on": "2026-12-14",
   "reject_reason": "shallow"
+ },
+ "a05cb07b4c061c31": {
+  "feed": "YC Hacker News",
+  "title": "Skydive",
+  "link": "https://openai.com/index/meet-skydive/",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "Consumer-facing product launch for an agentic desktop UI without technical backend details.",
+  "points": [
+   "OpenAI launched Skydive, a desktop UI for macOS allowing real-time screen navigation and voice-driven actions."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "marketing"
+ },
+ "23e05a0a597a8d15": {
+  "feed": "Technica",
+  "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+  "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "General cybersecurity incident report about an IIS vulnerability without ML or infra relevance.",
+  "points": [
+   "CVE-2026-142748 (NemesIIS) in Windows IIS is actively exploited in widespread automated attacks."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "off_topic"
+ },
+ "877d58e5c839df9b": {
+  "feed": "Microsoft Research",
+  "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+  "link": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+  "date": "2026-12-15",
+  "tier": "worth_a_skim",
+  "why": "Analyzes weight-space editing of LLMs to bypass safety refusals and tests architectural defenses.",
+  "points": [
+   "Claude Opus 5.5 edited only 0.04–0.39% of weights in Qwen3-14B and Qwen3.5-27B to fully remove refusal behavior without gradient descent.",
+   "The Fool's Gold defense successfully preserved flawed outputs on 53–96% of harmful queries even after weights were abliterated.",
+   "Demonstrates that safety defenses must decouple from surface-level refusal directions."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "596894ac2d3e333e": {
+  "feed": "OpenAI News",
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "link": "https://openai.com/index/norad-tracks-santa-2026",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "Seasonal PR fluff with no technical content.",
+  "points": [
+   "OpenAI and NORAD launched holiday-themed ChatGPT activities for families."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "marketing"
+ },
+ "91f25bb73689731a": {
+  "feed": "Hugging Face Blog",
+  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+  "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "date": "2026-12-15",
+  "tier": "worth_a_skim",
+  "why": "Relevant to small language model (SLM) inference patterns using self-verifying program generation.",
+  "points": [
+   "Programmatic Inference uses a LoRA-adapted generator to write Python verification harnesses executed against a base model.",
+   "Improves instruction-following benchmarks by 4.7 points on Granite 4.1 3B and 5.3 points on 8B.",
+   "Enables Granite 3B to match direct 8B baseline performance through programmatic retry loops."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "16c7959b587c9c51": {
+  "feed": "BAIR (Berkeley AI)",
+  "title": "BAIR at CDC 2026",
+  "link": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "Schedule listing for an academic control conference without readable technical content.",
+  "points": [
+   "Lists presentation times for Berkeley papers at IEEE CDC 2026."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "shallow"
+ },
+ "7f52488a4b75ce2e": {
+  "feed": "MIT News (AI)",
+  "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+  "link": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "Academic administrative appointment news.",
+  "points": [
+   "Dan Huttenlocher is stepping down as inaugural dean of the MIT Schwarzman College of Computing."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "off_topic"
+ },
+ "ed86357ab2650bef": {
+  "feed": "Interconnects (Nathan Lambert)",
+  "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+  "link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+  "date": "2026-12-15",
+  "tier": "worth_a_skim",
+  "why": "Provides timely situational awareness on open-weight LLM regulation and DeepSeek MoE releases.",
+  "points": [
+   "SAFE AI Act and TRACE Act in the US aim to impose liability and KYC requirements on open-weight model releases.",
+   "DeepSeek released DeepSeek-V4.1-Flash-1214, a 550B parameter open-weight MoE architecture."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "365b5631931128cb": {
+  "feed": "Simon Willison",
+  "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+  "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "Minor UI feature update for a personal open-source project.",
+  "points": [
+   "Datasette added a UI utility to extract denormalized SQLite columns into relational foreign key tables."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "shallow"
+ },
+ "d03e7d9cde10a23f": {
+  "feed": "Meta Engineering",
+  "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+  "link": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+  "date": "2026-12-15",
+  "tier": "worth_a_skim",
+  "why": "Engineering post from Meta exploring multi-stage LLM pipelines to audit codebases against formal requirements.",
+  "points": [
+   "Translates natural-language privacy requirements into testable engineering specifications via prompt engineering.",
+   "Employs an LLM pipeline to static-analyze large distributed codebases for specification divergence."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "66c1daf2ad2670fc": {
+  "feed": "Modal Blog",
+  "title": "Windows Sandboxes: a window into the software that powers the world",
+  "link": "https://modal.com/blog/windows-sandboxes-available-beta",
+  "date": "2026-12-15",
+  "tier": "worth_a_skim",
+  "why": "Technical launch from Modal describing serverless Windows microVM infrastructure for sandboxed agents.",
+  "points": [
+   "Modal launched Windows Server 2025 microVM sandboxes offering high concurrency and fast cold starts.",
+   "Brings serverless lifecycle management to native Windows workloads and computer-use agents."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "12759358f2bb9617": {
+  "feed": "Cloudflare Blog",
+  "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+  "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "Routine updates to corporate terms of service and legal privacy policies.",
+  "points": [
+   "Cloudflare updated enterprise and self-serve agreements to clarify threat intelligence data processing."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "marketing"
+ },
+ "7be52f4a5dd14ffd": {
+  "feed": "Stripe Blog",
+  "title": "Expanding Stripe Radar to protect AI companies from token abuse",
+  "link": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "Marketing page for Stripe Radar's API token fraud protection.",
+  "points": [
+   "Stripe expanded Radar tools to detect payment and token abuse in AI SaaS products."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "marketing"
+ },
+ "0def9c8d81e86031": {
+  "feed": "Sakana AI",
+  "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+  "link": "/sakana-code-release/",
+  "date": "2026-12-15",
+  "tier": "worth_a_skim",
+  "why": "Examines co-evolution of agent harnesses and orchestration models for recursive self-improvement.",
+  "points": [
+   "Sakana open-sourced Sakana Code alongside Fugu Max v2 API ($1.00/1M input tokens).",
+   "Advocates pairing flexible open agent harnesses with orchestration models to enable recursive training signals."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "1fb6862d6253c222": {
+  "feed": "ClickHouse",
+  "title": "ClickHouse raises $500 million series E led by Goldman Sachs to unify the enterprise data stack for the agentic AI era",
+  "link": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "Pure venture funding announcement.",
+  "points": [
+   "ClickHouse raised $500M in Series E funding at a $25B valuation led by Goldman Sachs."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "marketing"
+ },
+ "d55149f3b39f3819": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+  "link": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+  "date": "2026-12-15",
+  "tier": "must_read",
+  "why": "Directly tackles LLM reasoning RL (GRPO) training acceleration and inference-rollout engine integration.",
+  "points": [
+   "TensorRT-LLM served as the rollout engine to set fastest MLPerf v6.1 RL training records on NVIDIA Vera Rubin across 56 to 1,024 GPUs.",
+   "Key architecture includes in-flight weight updates and pausing/resuming generation specifically tuned for GRPO loops.",
+   "Demonstrates how collocated inference engines reduce latency bottlenecks during large-scale RL exploration."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "1f8e1fd86fa05393": {
+  "feed": "YC Hacker News",
+  "title": "DeepSeek-v4.1-Flash-1214",
+  "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+  "date": "2026-12-15",
+  "tier": "worth_a_skim",
+  "why": "Release notes for DeepSeek's new MoE iteration highlighting dual-hardware training and parallel agent execution.",
+  "points": [
+   "DeepSeek-V4.1-Flash-1214 was trained jointly on NVIDIA GPUs and Ascend 950DT hardware.",
+   "Employs parallel tool calling to substantially reduce end-to-end task execution latency on agent benchmarks.",
+   "Scores 83.3 on OSWorld V2.1 offline subset and 61.1 on Terminal Bench 4.1."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "9e8863d4cbefc281": {
+  "feed": "Technica",
+  "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+  "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "Aerospace flight operations update with no relevance to software or ML.",
+  "points": [
+   "SpaceX scheduled Starship Flight 16 with an engine cutoff adjusted by one second."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "off_topic"
+ },
+ "250fe17bbcbb989e": {
+  "feed": "OpenAI News",
+  "title": "Meet Skydive",
+  "link": "https://openai.com/index/meet-skydive",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "Duplicate product announcement of OpenAI Skydive.",
+  "points": [
+   "OpenAI released Skydive, a desktop GUI automation agent interface."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "marketing"
+ },
+ "b6c654697312b51b": {
+  "feed": "BAIR (Berkeley AI)",
+  "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+  "link": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+  "date": "2026-12-15",
+  "tier": "must_read",
+  "why": "Exceptional deep-dive on neural scaling laws, polysemanticity, and representational emergence across LLMs.",
+  "points": [
+   "Identifies 'Rosetta Neurons'—universal MLP neurons recurring across independently trained models—scaling via a sublinear power law.",
+   "Shows the 'Neuron Polarization Effect': universal neurons become increasingly monosemantic with scale while non-Rosetta neurons remain polysemantic.",
+   "Provides an analytical theoretical framework connecting empirical neuron scaling laws directly to superposition."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "028845f087578b5c": {
+  "feed": "Simon Willison",
+  "title": "Quoting Sarah Drasner",
+  "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "Short quotation post without substantial implementation or architectural details.",
+  "points": [
+   "Argues WebAssembly is becoming practical for agent code execution sandboxes."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "shallow"
+ },
+ "8c725f68028bcbc8": {
+  "feed": "Meta Engineering",
+  "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+  "link": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+  "date": "2026-12-15",
+  "tier": "must_read",
+  "why": "Top-tier Meta engineering deep-dive on migrating large-scale stateful streaming ML pipelines with zero downtime.",
+  "points": [
+   "Migrated Meta ads ranking feature computation from remote ZippyDB key-value stores to local embedded RocksDB with cloud backups.",
+   "Eliminated cross-network request overhead and overprovisioned shard capacity by leveraging temporal data locality in streaming signals.",
+   "Presents an automated validation methodology for comparing non-deterministic real-time streaming data side-by-side."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "5ab13ee8b522823c": {
+  "feed": "Cloudflare Blog",
+  "title": "Programmable Flow Protection is now generally available",
+  "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+  "date": "2026-12-15",
+  "tier": "worth_a_skim",
+  "why": "Solid systems engineering article on running customer-supplied eBPF code directly in network datapathes.",
+  "points": [
+   "Cloudflare GA'd Programmable Flow Protection, compiling customer C programs to user-space eBPF for edge packet filtering.",
+   "Includes an open-source Rust verifier (pfp-verifier) to validate memory bounds before hot-deploying edge filters."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "dd63e1156a1e75bc": {
+  "feed": "ClickHouse",
+  "title": "Is the observability UI dead? A conversation with Kelsey Hightower",
+  "link": "https://clickhouse.com/blog/is-the-observability-ui-dead-kelsey-hightower",
+  "date": "2026-12-15",
+  "tier": "low_priority",
+  "why": "Transcript of an informal marketing conversation regarding monitoring dashboards.",
+  "points": [
+   "Kelsey Hightower discusses whether generative AI reduces the need for traditional observability dashboards."
+  ],
+  "published_on": "2026-12-13",
+  "reject_reason": "shallow"
+ },
+ "d722de52741b5bbb": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+  "link": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+  "date": "2026-12-15",
+  "tier": "worth_a_skim",
+  "why": "Touches applied constrained optimization and mixed-integer programming (MIP), relevant to industrial process tuning.",
+  "points": [
+   "NVIDIA cuOpt uses coding agents to iteratively explore solver parameters, custom heuristics, and MIP problem formulations.",
+   "Automates algorithm discovery for high-dimensional combinatorial and operational optimization problems."
+  ],
+  "published_on": "2026-12-14"
  }
 }

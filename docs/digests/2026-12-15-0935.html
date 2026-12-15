@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digest &middot; Tue 15 Dec 2026, 09:35 IST</title><style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3ead6; --panel:#fbf6ea; --border:#cdb98c; --border-strong:#a8905f;
+  --text:#241c10; --muted:#7a6a4c; --accent:#9c3b1a; --link:#7a3315;
+  --must-bg:#9c3b1a; --must-fg:#f6ecd9;
+  --skim-bg:#9c7a1f; --skim-fg:#231a06;
+  --low-bg:#6b6b4c; --low-fg:#f0ead9;
+  --gem-bg:#3c5c3a; --gem-fg:#f0ead9;
+  --font-serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;
+  --font-mono:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#191309; --panel:#211a10; --border:#4a3c26; --border-strong:#6b5636;
+    --text:#e9dfc4; --muted:#a3906c; --accent:#d4763f; --link:#e08a52;
+    --must-bg:#7a2c12; --must-fg:#f6ecd9;
+    --skim-bg:#7a5f16; --skim-fg:#f6ecd9;
+    --low-bg:#4a4a36; --low-fg:#d9d2ba;
+    --gem-bg:#2e4a2c; --gem-fg:#e9dfc4;
+  }
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font-serif);background:var(--bg);color:var(--text);
+ max-width:720px;margin:0 auto;padding:28px 18px 70px;line-height:1.6}
+a{color:var(--link)}
+h1{font-family:var(--font-mono);font-size:1.05rem;font-weight:700;
+ letter-spacing:.02em;text-transform:uppercase;margin-bottom:6px}
+.meta{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-bottom:22px;text-transform:uppercase;letter-spacing:.04em;
+ border-bottom:1px solid var(--border);padding-bottom:12px}
+.meta a{color:var(--muted)}
+.tldr{background:var(--panel);border:1px solid var(--border);
+ border-left:4px solid var(--accent);padding:14px 16px;margin-bottom:26px;
+ font-size:.98rem}
+.card{background:var(--panel);border:1px solid var(--border);
+ box-shadow:3px 3px 0 0 var(--border);padding:16px 18px;margin:0 0 18px}
+.badge{display:inline-block;font-family:var(--font-mono);font-size:.68rem;
+ font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+ padding:2px 7px;border:1px solid rgba(0,0,0,.15);margin-bottom:9px}
+.badge.must{background:var(--must-bg);color:var(--must-fg)}
+.badge.skim{background:var(--skim-bg);color:var(--skim-fg)}
+.badge.low{background:var(--low-bg);color:var(--low-fg)}
+.badge.gem{background:var(--gem-bg);color:var(--gem-fg)}
+.src{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-left:8px;text-transform:uppercase;letter-spacing:.03em}
+.card h2{font-size:1.08rem;line-height:1.4;margin:2px 0 8px;font-weight:700}
+.card h2 a{text-decoration:none;color:var(--text)}
+.card h2 a:hover{color:var(--accent)}
+.why{color:var(--muted);font-size:.88rem;font-style:italic;margin-bottom:9px;
+ border-left:2px solid var(--border);padding-left:10px}
+ul{padding-left:20px}
+li{font-size:.92rem;margin-bottom:5px}
+.section{margin:30px 0 12px;font-family:var(--font-mono);font-size:.74rem;
+ font-weight:700;color:var(--muted);text-transform:uppercase;
+ letter-spacing:.08em;border-bottom:1px solid var(--border);padding-bottom:6px}
+.idx a{display:block;padding:12px 14px;background:var(--panel);
+ border:1px solid var(--border);box-shadow:3px 3px 0 0 var(--border);
+ margin-bottom:10px;text-decoration:none;color:var(--text)}
+.idx .sub{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-top:3px;text-transform:uppercase;letter-spacing:.03em}
+.stamp{font-family:var(--font-mono);color:var(--muted);font-size:.7rem;
+ float:right;text-transform:uppercase}
+.toolbar{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.toolbar input[type=text]{font-family:var(--font-mono);font-size:.85rem;
+ background:var(--panel);color:var(--text);border:1px solid var(--border);
+ padding:8px 10px;flex:1;min-width:160px}
+.toolbar input[type=text]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.chip{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;
+ letter-spacing:.04em;background:var(--panel);color:var(--muted);
+ border:1px solid var(--border);padding:7px 11px;cursor:pointer;user-select:none}
+.chip.active{background:var(--accent);color:var(--must-fg);border-color:var(--accent)}
+.empty{color:var(--muted);font-size:.9rem;font-style:italic;padding:20px 0}
+</style></head><body><h1>Reading Digest</h1><div class="meta">Tue 15 Dec 2026, 09:35 IST &middot; 12 new posts &middot; <a href="../index.html">library</a> &middot; <a href="../runs.html">all runs</a></div><div class="tldr">&#9889; Meta&#x27;s ads streaming migration, NVIDIA&#x27;s MLPerf GRPO RL training benchmarks, and BAIR&#x27;s neuron scaling laws highlight critical infra, training, and architectural breakthroughs.</div><div class="section">Must read &middot; 3</div><div class="card"><span class="badge must">Must read</span><span class="src">NVIDIA Technical Blog</span><h2><a href="https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/">NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin</a></h2><div class="why">Directly tackles LLM reasoning RL (GRPO) training acceleration and inference-rollout engine integration.</div><ul><li>TensorRT-LLM served as the rollout engine to set fastest MLPerf v6.1 RL training records on NVIDIA Vera Rubin across 56 to 1,024 GPUs.</li><li>Key architecture includes in-flight weight updates and pausing/resuming generation specifically tuned for GRPO loops.</li><li>Demonstrates how collocated inference engines reduce latency bottlenecks during large-scale RL exploration.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">BAIR (Berkeley AI)</span><h2><a href="https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/">Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization</a></h2><div class="why">Exceptional deep-dive on neural scaling laws, polysemanticity, and representational emergence across LLMs.</div><ul><li>Identifies &#x27;Rosetta Neurons&#x27;—universal MLP neurons recurring across independently trained models—scaling via a sublinear power law.</li><li>Shows the &#x27;Neuron Polarization Effect&#x27;: universal neurons become increasingly monosemantic with scale while non-Rosetta neurons remain polysemantic.</li><li>Provides an analytical theoretical framework connecting empirical neuron scaling laws directly to superposition.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Meta Engineering</span><h2><a href="https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/">From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</a></h2><div class="why">Top-tier Meta engineering deep-dive on migrating large-scale stateful streaming ML pipelines with zero downtime.</div><ul><li>Migrated Meta ads ranking feature computation from remote ZippyDB key-value stores to local embedded RocksDB with cloud backups.</li><li>Eliminated cross-network request overhead and overprovisioned shard capacity by leveraging temporal data locality in streaming signals.</li><li>Presents an automated validation methodology for comparing non-deterministic real-time streaming data side-by-side.</li></ul></div><div class="section">Worth a skim &middot; 9</div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Microsoft Research</span><h2><a href="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/">Small model edits can remove AI refusal behavior, but a training-based defense persists</a></h2><div class="why">Analyzes weight-space editing of LLMs to bypass safety refusals and tests architectural defenses.</div><ul><li>Claude Opus 5.5 edited only 0.04–0.39% of weights in Qwen3-14B and Qwen3.5-27B to fully remove refusal behavior without gradient descent.</li><li>The Fool&#x27;s Gold defense successfully preserved flawed outputs on 53–96% of harmful queries even after weights were abliterated.</li><li>Demonstrates that safety defenses must decouple from surface-level refusal directions.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/ibm-research/programmatic-inference">Programmatic Inference: Compiling Requests into Self-Verifying Programs</a></h2><div class="why">Relevant to small language model (SLM) inference patterns using self-verifying program generation.</div><ul><li>Programmatic Inference uses a LoRA-adapted generator to write Python verification harnesses executed against a base model.</li><li>Improves instruction-following benchmarks by 4.7 points on Granite 4.1 3B and 5.3 points on 8B.</li><li>Enables Granite 3B to match direct 8B baseline performance through programmatic retry loops.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Interconnects (Nathan Lambert)</span><h2><a href="https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek">Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty</a></h2><div class="why">Provides timely situational awareness on open-weight LLM regulation and DeepSeek MoE releases.</div><ul><li>SAFE AI Act and TRACE Act in the US aim to impose liability and KYC requirements on open-weight model releases.</li><li>DeepSeek released DeepSeek-V4.1-Flash-1214, a 550B parameter open-weight MoE architecture.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Meta Engineering</span><h2><a href="https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/">Exploring AI-Assisted Privacy Vulnerability Discovery</a></h2><div class="why">Engineering post from Meta exploring multi-stage LLM pipelines to audit codebases against formal requirements.</div><ul><li>Translates natural-language privacy requirements into testable engineering specifications via prompt engineering.</li><li>Employs an LLM pipeline to static-analyze large distributed codebases for specification divergence.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Modal Blog</span><h2><a href="https://modal.com/blog/windows-sandboxes-available-beta">Windows Sandboxes: a window into the software that powers the world</a></h2><div class="why">Technical launch from Modal describing serverless Windows microVM infrastructure for sandboxed agents.</div><ul><li>Modal launched Windows Server 2025 microVM sandboxes offering high concurrency and fast cold starts.</li><li>Brings serverless lifecycle management to native Windows workloads and computer-use agents.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Sakana AI</span><h2><a href="/sakana-code-release/">Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents</a></h2><div class="why">Examines co-evolution of agent harnesses and orchestration models for recursive self-improvement.</div><ul><li>Sakana open-sourced Sakana Code alongside Fugu Max v2 API ($1.00/1M input tokens).</li><li>Advocates pairing flexible open agent harnesses with orchestration models to enable recursive training signals.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">YC Hacker News</span><h2><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek-v4.1-Flash-1214</a></h2><div class="why">Release notes for DeepSeek&#x27;s new MoE iteration highlighting dual-hardware training and parallel agent execution.</div><ul><li>DeepSeek-V4.1-Flash-1214 was trained jointly on NVIDIA GPUs and Ascend 950DT hardware.</li><li>Employs parallel tool calling to substantially reduce end-to-end task execution latency on agent benchmarks.</li><li>Scores 83.3 on OSWorld V2.1 offline subset and 61.1 on Terminal Bench 4.1.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Cloudflare Blog</span><h2><a href="https://blog.cloudflare.com/programmable-flow-protection-ga/">Programmable Flow Protection is now generally available</a></h2><div class="why">Solid systems engineering article on running customer-supplied eBPF code directly in network datapathes.</div><ul><li>Cloudflare GA&#x27;d Programmable Flow Protection, compiling customer C programs to user-space eBPF for edge packet filtering.</li><li>Includes an open-source Rust verifier (pfp-verifier) to validate memory bounds before hot-deploying edge filters.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">NVIDIA Technical Blog</span><h2><a href="https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/">Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt</a></h2><div class="why">Touches applied constrained optimization and mixed-integer programming (MIP), relevant to industrial process tuning.</div><ul><li>NVIDIA cuOpt uses coding agents to iteratively explore solver parameters, custom heuristics, and MIP problem formulations.</li><li>Automates algorithm discovery for high-dimensional combinatorial and operational optimization problems.</li></ul></div></body></html>
