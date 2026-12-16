@@ -115746,5 +115746,305 @@
    "Twenty-four US states sued the Trump administration yesterday to block a rule that they say would effectively legalize sports gambling on prediction markets nationwide. In a rule published in the Federal Register on December 9, the Commodity Futures Trading Commission (CFTC) \"claims the power to permit sports-gambling and gambling event contracts to be traded on CFTC-regulated exchanges, even if such contracts are contrary to state gambling laws,\" the states' lawsuit said."
   ],
   "published_on": "2026-12-15"
+ },
+ "9d4497b24d3ec8dd": {
+  "feed": "YC Hacker News",
+  "title": "The end of Anna's Archive",
+  "link": "https://annas-archive.gl/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The end of Anna's Archive. Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive. Our data has for the most part been backed up by volunteers and a small number of companies."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "97685013c54ce2b8": {
+  "feed": "Technica",
+  "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+  "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Reviews site RTINGS recently uncovered references to its benchmarks within some TVs’ firmware, raising questions about whether manufacturers are tweaking code to make their devices perform better on the site's tests without actually improving real-world performance. In a video this week , RTINGS noted that its members had previously complained about TV judder, especially with content filmed at 25 frames per second (fps)."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "1ba6720a6c94729f": {
+  "feed": "Google Research",
+  "title": "Building planetary resilience against disease outbreaks",
+  "link": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Building planetary resilience against disease outbreaks Skip to main content Explore our many areas of focus Explore all research areas Applied AI & sciences AI for Education Earth AI Health AI Science AI Sustainability & crisis resilience Foundational ML & algorithms Algorithms & theory Information retrieval Machine intelligence Machine perception Natural language processing People, systems & quantum AI Human-computer interaction and visualization Networking Quantum AI Responsible AI Anti abuse Software engineering Software systems Learn More Publications Projects Building a collaborative ecosystem Datasets Access high-quality datasets to accelerate your research."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "1b0d3f6ab7d7354b": {
+  "feed": "Google DeepMind",
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Gemini Live 1 and Gemini Live Duplex 1 Skip to main content Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 Innovation & AI Products & platforms Company news Feed Newsletter Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Back Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Back Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Innovation & AI Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Products & platforms Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Company news Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 Share x.com Facebook LinkedIn Mail Copy link [] Preferences Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) Malaysia (English) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) Dark mode Links Images RSS feed x.com Facebook LinkedIn Mail Copy link Newsletter Breadcrumb Home Innovation & AI Models & research Gemini Models Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 Dec 16, 2026 | x.com Facebook LinkedIn Mail Copy link Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "056ffab39db4005a": {
+  "feed": "Apple ML Research",
+  "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+  "link": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition methods therefore train a specialized RGBA-VAE or an additional alpha decoder, which adds a separate training stage before adapting the diffusion backbone."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "4c652b4198480763": {
+  "feed": "OpenAI News",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How Brex is testing Daybreak to speed up security reviews | OpenAI Skip to main content Why OpenAI Products Solutions Resources Customers Pricing Try OpenAI Contact sales Why OpenAI Products Solutions Resources Customers Pricing Contact sales Try OpenAI OpenAI December 16, 2026 How Brex is testing Daybreak to speed up security reviews Brex Head of Trust Eileen Filmus saw experienced engineers handle fewer false alarms and spend more time on complex investigations."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "19e31c1d63ba9b9d": {
+  "feed": "Hugging Face Blog",
+  "title": "Hugging Face Memo Series",
+  "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Hugging Face Memo Series Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 12 +6 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggingface Avijit Ghosh evijit Follow huggingface Brigitte Tousignant BrigitteTousi Follow huggingface :last-child]:mb-0\"> Benefits and Risks Across Open and Closed Models for Security Openness for Managing Risks Policies for Balancing Security Needs Given high interest among policy and decisionmakers, researchers, and community members around popular policy topics, we are launching a memo series that provides concise explanations, open source insights, and policy recommendations."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "e018e8b181e5b2bd": {
+  "feed": "Together AI",
+  "title": "Multi-teacher on-policy distillation (MOPD)",
+  "link": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Multi-teacher on-policy distillation (MOPD) Webflow Analyze/Optimize tracking bridge --> Introducing Polymorphic Inference → Inference Serverless Inference High-performance inference as APIs Batch Inference Inference for batch workloads Provisioned Throughput Token-based capacity with SLAs Dedicated Model Inference Inference on custom hardware Dedicated Container Inference Inference for custom models Together Link Run open models in your harness New Polymorphic Inference Inference that gets better over time Explore Top Open-Source Models Chat Image Code Vision Video Show all Compute Accelerated Compute GPU Clusters Reliable GPU clusters at scale Developer Environments Sandbox Build development environments for AI Storage Managed Storage Store model weights & data securely GB300 GB200 B300 B200 H200 H100 Model Shaping Post-Training Define your own RL and SFT loop Fine-Tuning Launch managed SFT and DPO jobs kimi K2.7 Code Gemma 4 31B-it FP8 GLM 5.1 FP4 gpt-oss-120b Qwen3.5 397B A17b Llama 4 Maverick Model library Fine-tune top open-source models Research Research Systems research for production AI Research blog All our research publications Featured publications FlashAttention ATLAS Kernel Collection ThunderKittens DSGym Show all Developers Documentation Technical docs for Together AI Blog Our latest news & blog posts Demos Our open-source demo apps Cookbooks Practical implementation guides Open-source AI Build better with open models Together Link Run open models in your harness Events Explore our events calendar Model Library Playground Together Chat Which LLM to use Open-source ROI calculator Customers Pricing Serverless Inference High-performance inference as APIs Batch Inference Inference for batch workloads Provisioned Throughput Token-based capacity with SLAs Dedicated Model Inference Inference on custom hardware Dedicated Container Inference Inference for custom models Together Link Run open models in your harness New Polymorphic Inference Inference that gets better over time Explore Top Open-Source Models Chat Image Code Vision Video Show all Accelerated Compute GPU Clusters Reliable GPU clusters at scale Developer Environments Sandbox Build development environments for AI Storage Managed Storage Store model weights & data securely GB300 GB200 B300 B200 H200 H100 Post-Training Define your own RL and SFT loop Fine-Tuning Launch managed SFT and DPO jobs kimi K2.7 Code Gemma 4 31B-it FP8 GLM 5.1 FP4 gpt-oss-120b Qwen3.5 397B A17b Llama 4 Maverick Model library Fine-tune top open-source models Research Systems research for production AI Research blog All our research publications Featured publications FlashAttention ATLAS Kernel Collection ThunderKittens DSGym Show all Documentation Technical docs for Together AI Blog Our latest news & blog posts Demos Our open-source demo apps Cookbooks Practical implementation guides Open-source AI Build better with open models Together Link Run open models in your harness Events Explore our events calendar Model Library Playground Together Chat Which LLM to use Open-source ROI calculator Contact sales Contact sales Sign in All blog posts Model Shaping Published 12/16/2026 Multi-teacher on-policy distillation (MOPD) A complete MOPD recipe on Qwen3.8-27B: three GRPO experts distilled into one student on a single Together AI post-training resource."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "eb653478c1a485fb": {
+  "feed": "Simon Willison",
+  "title": "California Brown Pelican",
+  "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds ."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "c3757bd8f19b6e6c": {
+  "feed": "Modal Blog",
+  "title": "How Inductive runs fast, isolated FEP simulations at scale on Modal",
+  "link": "https://modal.com/blog/inductive-fep-simulations-modal",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How Inductive runs fast, isolated FEP simulations at scale on Modal Skip to content GLM 5.4 is now on Model APIs: GPT-6 Sol class intelligence at up to 200 tok/s. GLM 5.4 is now on Model APIs: GPT-6 Sol class intelligence at up to 200 tok/s. Learn more Download mark as .svg Download lockup as .svg Go to brand kit Product Resources Customers Pricing Docs Log in Sign up Product Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security Featured models Kimi K3.1 Pro GLM 5.4 DeepSeek v4.1 Flash 1017 GLM 5.3 See all models Tools GPU Glossary A fast guide to GPU concepts LLM Engine Advisor Pick the right model Resources Blog Changelog Startup Credits Partners Slack Community Company About Careers Events Featured Scaling to 1 million concurrent sandboxes in seconds Engineering Product Product Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security Featured models Kimi K3.1 Pro GLM 5.4 DeepSeek v4.1 Flash 1017 GLM 5.3 See all models Resources Tools GPU Glossary A fast guide to GPU concepts LLM Engine Advisor Pick the right model Resources Blog Changelog Startup Credits Partners Slack Community Company About Careers Events Featured Scaling to 1 million concurrent sandboxes in seconds Engineering Customers Pricing Docs Log in Sign up Blog posts Customer Stories December 16, 2026 How Inductive runs fast, isolated FEP simulations at scale on Modal Inductive is a chemical intelligence organization accelerating biopharma drug discovery by combining advanced AI models, expert chemists, and integrated virtual and physical lab capabilities."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "e9fe9b788a49ba4a": {
+  "feed": "Railway Blog",
+  "title": "Any framework, any scale: How to launch a website on Railway",
+  "link": "https://blog.railway.com/p/any-framework-launch-website-on-railway",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Author: Will Raphaelson Any framework, any scale: How to launch a website on Railway Getting a site to work on your laptop is one part of launching it. But once it’s ready to share, you need somewhere to host it and a safe and smooth way to deploy updates. For a portfolio, a docs site, or a small product catalog, hosting can be as simple as serving the HTML, images, and other files your framework generates during a build."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "cce4fb3af0c81c9f": {
+  "feed": "Cloudflare Blog",
+  "title": "A year in milliseconds: 2026 Radar Year in Review",
+  "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "A lot can happen in a year, particularly when measured in milliseconds. At Internet scale, change is constant and fast, which is why every December, Cloudflare Radar takes a moment to step back and ask what changed. The answer is never quite simple. In 2026, the Internet was shaped by a World Cup, wars, a wave of elections, a total solar eclipse, and a fast-growing population of bots and AI agents."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "64d05812493d0b58": {
+  "feed": "ClickHouse",
+  "title": "Announcing Observability Apps in beta: build around the way your team works",
+  "link": "https://clickhouse.com/blog/announcing-observability-apps-in-beta",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> Announcing Observability Apps in beta: build around the way your team works | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "0c4ee86cc5ed7699": {
+  "feed": "Fly.io",
+  "title": "Raising Agents With Nous Research",
+  "link": "https://fly.io/blog/raising-agents-with-nous-research/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Sprites 2.0 is the latest update to our computers-for-agents platform. That platform now gives every agent a Sprite, a fast, forkable computer of its own, alongside Fly Machines for services that need to run around the clock and Managed Postgres for the data agents share. We figured the best way to show how this whole thing hooks together would be to look at a customer who’s already using it to build an agentic product for their customers."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "ddde87c14dacd345": {
+  "feed": "GitHub Engineering",
+  "title": "How to use evals to make GitHub Copilot more effective",
+  "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and different models? An eval checks that. It runs your task and compares the results to what you expect. In this walkthrough, you'll pick a task from your own work, or use our example, and decide what a good result looks like."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "a2a40f219d773848": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+  "link": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window... Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window can keep a dashboard from showing the latest data."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "5f3d4342751262f0": {
+  "feed": "YC Hacker News",
+  "title": "Own Your Phone Initiative",
+  "link": "https://www.ownyourphone.org/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "They take your phone. We fight back. | Own Your Phone Mastodon Skip to main content OWN YOUR PHONE OWN YOUR PHONE Homepage → Blog → Glossary → ECI → Language English English Español Català Português Čeština Deutsch Matrix • Codeberg • Contact They take your phone. We fight back. Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone Join us!"
+  ],
+  "published_on": "2026-12-16"
+ },
+ "29f276b729dc1faa": {
+  "feed": "Technica",
+  "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+  "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "A shadowy operation trying to recruit foreign nationals to fight for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social media apps such as Facebook and Instagram. This revelation comes as Russia attempts to replenish its military ranks while experiencing record battlefield casualties during Russian President Vladimir Putin’s invasion of Ukraine ."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "486cd75f8f63632e": {
+  "feed": "Google DeepMind",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Introducing Gemini Titanium for frontier cyber defense Skip to main content Advancing frontier cyber defense with Gemini Titanium Innovation & AI Products & platforms Company news Feed Newsletter Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Back Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Back Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Innovation & AI Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Products & platforms Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Company news Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed Advancing frontier cyber defense with Gemini Titanium Share x.com Facebook LinkedIn Mail Copy link [] Preferences Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) Malaysia (English) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) Dark mode Links Images RSS feed x.com Facebook LinkedIn Mail Copy link Newsletter Breadcrumb Home Innovation & AI Models & research Gemini Models Advancing frontier cyber defense with Gemini Titanium Dec 16, 2026 | x.com Facebook LinkedIn Mail Copy link Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "763f7b94f11864e5": {
+  "feed": "OpenAI News",
+  "title": "Preserving human understanding in the age of superintelligence",
+  "link": "https://openai.com/index/preserving-human-understanding",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Preserving human understanding in the age of superintelligence | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 14, 2026 Company Safety and Alignment Preserving human understanding in the age of superintelligence By Kai Chen (Head of Alignment) and OpenAI Share Human understanding as a goal Human understanding as a goal Our current approach 1."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "f258e33b5eb5e3ad": {
+  "feed": "Hugging Face Blog",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "link": "https://huggingface.co/blog/tokenizers-v1-release",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "tokenizers v1.0.0: Faster. Correct. Everywhere. Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1.0.0: Faster."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "16a126c61ac6af0d": {
+  "feed": "Simon Willison",
+  "title": "Ask HN: How do I stop getting dumber",
+  "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "e4eac84f88832051": {
+  "feed": "Cloudflare Blog",
+  "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+  "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Static API tokens are a liability: if one leaks, it stays valid until you notice and revoke it. OpenID Connect (OIDC) workload identity narrows that window by replacing static keys with short-lived tokens. But OIDC still leaves two secrets in your application's hands — the OIDC token your platform signs, and the short-lived credential the external service returns."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "76a8042bc337a57b": {
+  "feed": "ClickHouse",
+  "title": "Automatic parallel replicas are GA: Faster heavy queries without per-query tuning",
+  "link": "https://clickhouse.com/blog/automatic-parallel-replicas-is-ga-faster-heavy-queries-without-per-query-tuning",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> Automatic parallel replicas are GA: Faster heavy queries without per-query tuning | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "80fed8cace8462b5": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+  "link": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to... Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to know who published it, whether the files match what the publisher signed, and whether developers are installing the exact version that was approved."
+  ],
+  "published_on": "2026-12-16"
  }
 }
