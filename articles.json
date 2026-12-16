@@ -115446,5 +115446,305 @@
    "Argues annual pentests and periodic scanning are obsolete against high-velocity, automated threat models."
   ],
   "published_on": "2026-12-15"
+ },
+ "7f51f50a057ed584": {
+  "feed": "YC Hacker News",
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+  "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Are Radiologists Out of a Job? I Tested 8 AI Models to Find Out — RadAIBench RadAIBench Leaderboard Findings Calibration Methodology Articles Updated 2026-12-16 ← All articles Are Radiologists Out of a Job? I Tested 8 AI Models to Find Out Updated 15 Dec 2026 Dr Mark Bekhit, FRANZCR It’s been ten years since Geoffrey Hinton famously told the world we should stop training radiologists, and almost every week someone still messages me or asks in conversation whether AI is about to put us out of a job."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "cae0bbd1e356afa8": {
+  "feed": "Technica",
+  "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+  "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "A federal judge is considering precisely what it means to share legal documents with an AI system, under what conditions such sharing might violate judicial orders, and whether a pro se litigant should pay Airbnb for violating those orders. The case involves 44-year-old Alan Tillman, a small business owner from Overland Park, Kansas. Tillman, who does not have an attorney and is representing himself, has been using ChatGPT to fuel all of his legal arguments in a yearslong trademark dispute with Airbnb."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "ff2380d1c0771a9f": {
+  "feed": "Google DeepMind",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Gemini Decision 2: A frontier decision model Skip to main content Gemini Decision 2: A frontier decision model Innovation & AI Products & platforms Company news Feed Newsletter Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Back Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Back Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Innovation & AI Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Products & platforms Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Company news Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed Gemini Decision 2: A frontier decision model Share x.com Facebook LinkedIn Mail Copy link [] Preferences Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) Malaysia (English) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) Dark mode Links Images RSS feed x.com Facebook LinkedIn Mail Copy link Newsletter Breadcrumb Home Innovation & AI Models & research Gemini Models Gemini Decision 2: A frontier decision model Dec 15, 2026 | x.com Facebook LinkedIn Mail Copy link Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "bab42aca1526c7eb": {
+  "feed": "OpenAI News",
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How Deutsche Telekom turns conversation into connection | OpenAI Skip to main content Why OpenAI Products Solutions Resources Customers Pricing Try OpenAI Contact sales Why OpenAI Products Solutions Resources Customers Pricing Contact sales Try OpenAI OpenAI December 16, 2026 How Deutsche Telekom turns conversation into connection Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "7b1a45eb0a6a905c": {
+  "feed": "Hugging Face Blog",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Building Robust and Domain-Adapted Tabular Foundation Models Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Building Robust and Domain-Adapted Tabular Foundation Models Enterprise Article Published December 15, 2026 Upvote 22 +16 Matthew Peroni mhperoni Follow ibm-research Vadim Sheinin vadimsheinin Follow ibm-research Daby Sow dms45 Follow ibm-research Nicholas Fuller nfuller Follow ibm-research :last-child]:mb-0\"> Overview The rise of tabular foundation models How do tabular foundation models learn?"
+  ],
+  "published_on": "2026-12-15"
+ },
+ "ab07df395bcbf72d": {
+  "feed": "Simon Willison",
+  "title": "datasette 1.0a49",
+  "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "9e8abac794e99508": {
+  "feed": "Modal Blog",
+  "title": "How agent harnesses reduce political censorship in open-weight models",
+  "link": "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How agent harnesses reduce political censorship in open-weight models Skip to content GLM 5.4 is now on Model APIs: GPT-6 Sol class intelligence at up to 200 tok/s. GLM 5.4 is now on Model APIs: GPT-6 Sol class intelligence at up to 200 tok/s. Learn more Download mark as .svg Download lockup as .svg Go to brand kit Product Resources Customers Pricing Docs Log in Sign up Product Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security Featured models Kimi K3.1 Pro GLM 5.4 DeepSeek v4.1 Flash 1017 GLM 5.3 See all models Tools GPU Glossary A fast guide to GPU concepts LLM Engine Advisor Pick the right model Resources Blog Changelog Startup Credits Partners Slack Community Company About Careers Events Featured Scaling to 1 million concurrent sandboxes in seconds Engineering Product Product Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security Featured models Kimi K3.1 Pro GLM 5.4 DeepSeek v4.1 Flash 1017 GLM 5.3 See all models Resources Tools GPU Glossary A fast guide to GPU concepts LLM Engine Advisor Pick the right model Resources Blog Changelog Startup Credits Partners Slack Community Company About Careers Events Featured Scaling to 1 million concurrent sandboxes in seconds Engineering Customers Pricing Docs Log in Sign up Introduction Why existing approaches fail A harness is (usually) all you need Approaches to decensorship in post-training Our results Evaluate what youâre actually going to serve Blog posts Research December 16, 2026 How agent harnesses reduce political censorship in open-weight models Ben O'Keefe Member of Technical Staff @ben__okeefe Anthony He Member of Technical Staff Intern @_anthonyhe Jason Mancuso Member of Technical Staff @jvmncs On this page Introduction Why existing approaches fail A harness is (usually) all you need Approaches to decensorship in post-training Our results Evaluate what youâre actually going to serve Thereâs been a noted shift in the market over the past year as global companies increasingly are turning to open frontier modelsânot only as a way to control costs and improve performance, but also in an effort to own more of their own serving stack."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "31cfaa42832edfdb": {
+  "feed": "Railway Blog",
+  "title": "Senpi Scaled to 11,000 AI Trading Agents on Railway in Two Weeks",
+  "link": "https://blog.railway.com/p/senpi-railway",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Author: Des For a company that promised a personal AI agent to each of the 35,000 traders on its waitlist, sign-up had to end with a running agent. Senpi builds AI agents for pro traders on Hyperliquid. A trader describes a strategy in plain language, in Senpi's app or from their own AI (Claude, ChatGPT, Grok), and their agent writes it as code and runs it around the clock across 300+ markets."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "ec80b9f315095b90": {
+  "feed": "ClickHouse",
+  "title": "Horizontal autoscaling in ClickHouse Cloud: follow demand in fewer steps",
+  "link": "https://clickhouse.com/blog/horizontal-autoscaling-in-clickhouse-cloud",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> Horizontal autoscaling in ClickHouse Cloud: follow demand in fewer steps | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "b687dac26806d70a": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+  "link": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually... Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually relevant? Should this request go to a larger model or get escalated to a person?"
+  ],
+  "published_on": "2026-12-15"
+ },
+ "33621452a8132424": {
+  "feed": "YC Hacker News",
+  "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+  "link": "https://cloud-lab-lovis.vercel.app",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Cloud Lab · Volumetric skies Preparing the sky… Cloud Lab needs JavaScript and WebGL 2. Cloud Lab Film Orbit Sun Fly Clouds Lighting Seed Motion Inspect Adjust Experiences Timeline 0.0 s Record a 12 s clip Done Adjust Reset Stop recording Back to Cloud Lab Flight controls Orbit Drag to rotate. Scroll or pinch to move. Sun Drag the light onto the sky. Right-drag works in any mode."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "901a18ca3a600a7f": {
+  "feed": "Technica",
+  "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+  "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Wikipedia’s publisher is grappling with significantly higher hardware costs because of competing demand from data centers. It’s just the latest challenge for the Wikimedia Foundation as the organization has come under pressure on multiple fronts during Silicon Valley’s AI infrastructure buildout and the spread of AI-powered chatbots. The nonprofit organization reported its annual hardware purchases soaring from between $4 million and $5 million in recent years to $13 million this fiscal year."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "6276ecf02783ca15": {
+  "feed": "OpenAI News",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "link": "https://openai.com/index/enterprise-ai-in-2027",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "AI use is accelerating. So is the gap between companies. | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 15, 2026 Company AI use is accelerating."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "1c1029e3ac6adc66": {
+  "feed": "Hugging Face Blog",
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "link": "https://huggingface.co/blog/diffusersjs",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Introducing Diffusers.js: local image, video and music generation in your browser Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Introducing Diffusers.js: local image, video and music generation in your browser Published December 15, 2026 Update on GitHub Upvote 27 +21 Joshua Xenova Follow :last-child]:mb-0\"> TL;DR From Transformers.js to Diffusers.js Getting started What you can build Qwen-Image 2.1 FLUX.3 Klein Ideogram 4.6 DreamLite Kandinsky ImageSR 2.0 Wan 2.1 ACE-Step 1.5 Performance Features Limitations and future work Today we're releasing Diffusers.js , a JavaScript library that runs state-of-the-art diffusion models locally, in your browser at native speeds."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "9c20c375d21def37": {
+  "feed": "Simon Willison",
+  "title": "datasette-agent-sandbox 0.1a0",
+  "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Release: datasette-agent-sandbox 0.1a0 Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon 15th December 2026 Release datasette-agent-sandbox 0.1a0 — Sandbox tools and a provider interface for Datasette Agent An underlying abstraction that currently powers just datasette-agent-sandbox-sprites ."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "dc8f6c4dce0366de": {
+  "feed": "Railway Blog",
+  "title": "Paperclip Built Its Own PaaS on Railway and Lets Agents Run It",
+  "link": "https://blog.railway.com/p/paperclip-railway",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Author: Des For a company whose product is a team of AI agents for every person, one shared multi-tenant deployment was never the plan. Paperclip is the app people use to manage AI agents for work, with org charts, budgets, goals and governance in one place. It is open source, and the hosted version gives each user a private instance of the whole application."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "6adcc472f4f9d1ae": {
+  "feed": "ClickHouse",
+  "title": "Self-service AWS PrivateLink for ClickHouse Managed Postgres",
+  "link": "https://clickhouse.com/blog/self-service-aws-privatelink-for-clickhouse-managed-postgres",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> Self-service AWS PrivateLink for ClickHouse Managed Postgres | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "f5e94a339d7a5130": {
+  "feed": "YC Hacker News",
+  "title": "Researcher releases iOS zero-day after no response from Apple",
+  "link": "https://github.com/lostfnm/hotd0g",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "GitHub - lostfnm/hotd0g · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "a7813bcbc1153898": {
+  "feed": "Technica",
+  "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+  "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Google's spree of AI model releases continues today with Lyria 4 , a music-generation model that can create up to five minutes of audio that some people would consider music. While the response to AI music has been, to put it kindly, unfavorable, Google is seemingly on a quest to make it respectable with Lyria 4. The DeepMind team compares Lyria 4 to the recent Nano Banana 3 image model ."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "b998739adf02806a": {
+  "feed": "OpenAI News",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How Meesho lets AI clear low-risk pull requests | OpenAI Skip to main content Why OpenAI Products Solutions Resources Customers Pricing Try OpenAI Contact sales Why OpenAI Products Solutions Resources Customers Pricing Contact sales Try OpenAI OpenAI December 15, 2026 How Meesho lets AI clear low-risk pull requests Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "a914997cff1f97cb": {
+  "feed": "Hugging Face Blog",
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "link": "https://huggingface.co/blog/phonon-small",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB Published December 15, 2026 Update on GitHub Upvote 10 +4 Olesia Krizhevich olesiagradium Follow gradium david blum davencyw Follow gradium Laurent Mazare lmz Follow gradium Eric Bezzam bezzam Follow Eustache Le Bihan eustlb Follow Andres Marafioti andito Follow :last-child]:mb-0\"> How the small models compare Audio samples Performance on selected devices How the small models work How to get started Download the model Generate speech Using a coding agent?"
+  ],
+  "published_on": "2026-12-15"
+ },
+ "439485f14ad65dee": {
+  "feed": "Simon Willison",
+  "title": "datasette-secrets 0.3a1",
+  "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Release: datasette-secrets 0.3a1 Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon 15th December 2026 Release datasette-secrets 0.3a1 — Manage secrets such as API keys for use with other Datasette plugins This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "bee15fcf5443580a": {
+  "feed": "ClickHouse",
+  "title": "Is it over for generic observability UIs?",
+  "link": "https://clickhouse.com/blog/is-it-over-for-generic-observability-uis",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> Is it over for generic observability UIs? | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-13"
+ },
+ "8d286c5d2a39445b": {
+  "feed": "YC Hacker News",
+  "title": "AI attack tools are making margin calls on tech debt",
+  "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "AI Attack Tools are Making Margin Calls on Tech Debt – Krebs on Security --> Advertisement Advertisement --> Skip to content Home About the Author Advertising/Speaking AI Attack Tools are Making Margin Calls on Tech Debt December 15, 2026 6 Comments The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "4eafc3202637e1e1": {
+  "feed": "Technica",
+  "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+  "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Twenty-four US states sued the Trump administration yesterday to block a rule that they say would effectively legalize sports gambling on prediction markets nationwide. In a rule published in the Federal Register on December 9, the Commodity Futures Trading Commission (CFTC) \"claims the power to permit sports-gambling and gambling event contracts to be traded on CFTC-regulated exchanges, even if such contracts are contrary to state gambling laws,\" the states' lawsuit said."
+  ],
+  "published_on": "2026-12-15"
  }
 }
