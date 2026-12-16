@@ -115110,5 +115110,341 @@
    "Automates algorithm discovery for high-dimensional combinatorial and operational optimization problems."
   ],
   "published_on": "2026-12-14"
+ },
+ "8aae19edda240730": {
+  "feed": "YC Hacker News",
+  "title": "An Open Letter and Public Petition to the United States Congress",
+  "link": "https://openintelligence.foundation/protect-open-models/",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "Political petition unrelated to machine learning, backend systems, or engineering infrastructure.",
+  "points": [
+   "Non-technical open letter to the US Congress."
+  ],
+  "published_on": "2026-12-16",
+  "reject_reason": "off_topic"
+ },
+ "33bebbd34f655521": {
+  "feed": "Technica",
+  "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+  "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "Medical regulatory news unrelated to the reader's engineering and ML priorities.",
+  "points": [
+   "FDA approved a multi-cancer early detection blood test despite low sensitivity in trials."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "off_topic"
+ },
+ "c47799078b661643": {
+  "feed": "Google Research",
+  "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+  "link": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "High-level annual research PR overview without technical implementation details.",
+  "points": [
+   "Broad high-level recap of Google Research focus areas across AI and sciences."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "marketing"
+ },
+ "c89a305ded372f40": {
+  "feed": "Google DeepMind",
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "Consumer-facing product announcement for an AI music generation model.",
+  "points": [
+   "DeepMind introduced Lyria 4 for music co-production with studio-grade sound."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "marketing"
+ },
+ "3234257a61f6ade9": {
+  "feed": "OpenAI News",
+  "title": "The judgement bubble",
+  "link": "https://openai.com/index/the-judgement-bubble",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "Abstract philosophical essay on the economics of AI advice lacking technical depth or architecture.",
+  "points": [
+   "Argues that communication costs impose fundamental economic limits on outsourcing decisions to superintelligence."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "shallow"
+ },
+ "0eed3d618a97cbf6": {
+  "feed": "Hugging Face Blog",
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "date": "2026-12-16",
+  "tier": "must_read",
+  "why": "Directly impacts the reader's industrial ML work by combining tabular foundation models with LLM in-context learning.",
+  "points": [
+   "Pairs a tabular foundation model (TFM) encoder with an LLM to perform in-context prediction on structured tables.",
+   "Incorporates natural language column and task descriptions to drastically reduce the required number of example rows.",
+   "Pre-trained purely on synthetic data and open-sourced under the OpenMDW-1.1 license."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "4bc087cc520676f1": {
+  "feed": "BAIR (Berkeley AI)",
+  "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+  "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "Covers novel RL post-training mechanics for continuous flow models, offering conceptual parallels to reasoning RL.",
+  "points": [
+   "Proposes Finite Difference Flow Optimization (FDFO), an online RL algorithm for continuous diffusion flows without MDP approximations.",
+   "Reduces gradient variance by sampling paired trajectories and pulling flow velocity toward higher-reward samples.",
+   "Replaces classifier-free guidance (CFG) artifacts with reward-steered sample quality."
+  ],
+  "published_on": "2026-12-13"
+ },
+ "480a0368e37e074d": {
+  "feed": "Interconnects (Nathan Lambert)",
+  "title": "Can you trust Hugging Face downloads as a metric of success?",
+  "link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "Explains underlying tooling shifts in vLLM and Transformers that affect Hugging Face download telemetry.",
+  "points": [
+   "vLLM, Transformers, and Diffusers added `resolve_revision` caching checks, drastically reducing redundant CI/serving download counts.",
+   "Hugging Face implemented rate-limiting traffic caps on heavy users and orgs.",
+   "Local model usage via GGUF format is surging relative to raw PyTorch checkpoint downloads."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "003613e8777db9b7": {
+  "feed": "Simon Willison",
+  "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+  "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "Demonstrates practical integration of isolated micro-VM sandboxes for executing untrusted agent code.",
+  "points": [
+   "Integrates Fly Sprites 2.0 with Datasette Agent to execute arbitrary data processing and cleanup scripts safely.",
+   "Provides a concrete pattern for sandboxing agent tool-execution environments."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "aa7e6a7f8fb9ae8a": {
+  "feed": "Netflix TechBlog",
+  "title": "Isolating, observing and controlling AI agents",
+  "link": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+  "date": "2026-12-16",
+  "tier": "must_read",
+  "why": "Essential architectural war story from Netflix on securing and observing AI agents in developer environments.",
+  "points": [
+   "Implemented OS-native sandboxing using Linux bubblewrap and macOS seatbelt to protect developer machines without slowing workflows.",
+   "Deployed external L4/L7 MITM proxies and a coordination server to enforce network and DNS egress policies fleetwide.",
+   "Adopted a layered, risk-tiered isolation approach instead of mandating full VM overhead for every internal agent."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "ac43b73465b900e0": {
+  "feed": "Modal Blog",
+  "title": "Introducing the Modal for Life Sciences Grant Program",
+  "link": "https://modal.com/blog/modal-for-life-sciences-grant-program",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "Corporate grant announcement and compute credit program with no engineering takeaways.",
+  "points": [
+   "Modal launched up to $20K compute grant credits for life sciences research."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "marketing"
+ },
+ "aaad87296f427c10": {
+  "feed": "Railway Blog",
+  "title": "Rebuilding a 27-Year-Old Community Platform on Railway with HR.com",
+  "link": "https://blog.railway.com/p/hrcom-railway",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "Customer marketing case study highlighting a vendor migration to Railway.",
+  "points": [
+   "HR.com migrated legacy monolithic infrastructure to Railway after experiencing poor visibility on AWS."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "marketing"
+ },
+ "529117505679d953": {
+  "feed": "Stripe Blog",
+  "title": "Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027",
+  "link": "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "Payment platform corporate marketing and nonprofit feature roundup.",
+  "points": [
+   "Stripe promotional post reviewing Giving Tuesday metrics and nonprofit tooling."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "marketing"
+ },
+ "8663c1c3f3269005": {
+  "feed": "ClickHouse",
+  "title": "A deep-dive into exactly-once ingestion in Kafka ClickPipes",
+  "link": "https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes",
+  "date": "2026-12-16",
+  "tier": "must_read",
+  "why": "Deep engineering exploration of distributed streaming ingestion, checkpointing, and exactly-once semantics.",
+  "points": [
+   "Details how ClickPipes achieves exactly-once ingestion from Kafka into ClickHouse across 350TB/day workloads.",
+   "Solves split-brain scenarios and replay duplication during consumer group rebalances and node failures.",
+   "Provides battle-tested distributed systems patterns for high-throughput stream processing."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "63833e98078c494e": {
+  "feed": "Fly.io",
+  "title": "Sprites 2.0",
+  "link": "https://fly.io/blog/sprites-2/",
+  "date": "2026-12-16",
+  "tier": "must_read",
+  "why": "First-class infrastructure deep-dive on designing distributed stateful compute and custom network storage for agents.",
+  "points": [
+   "Redesigned Sprites from static Firecracker VMs to a dynamic orchestrator that spins up compute anywhere and attaches storage on demand.",
+   "Engineered a custom network-backed storage engine optimized for instant point-in-time checkpointing and VM forking.",
+   "Guarantees strict single-writer disk exclusivity across the distributed orchestrator to prevent corruption."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "c64031ed3c93afc0": {
+  "feed": "GitHub Engineering",
+  "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+  "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "Analyzes model cascading and dynamic routing patterns to optimize energy and token costs in agent workflows.",
+  "points": [
+   "Uses a model cascade where efficient draft models generate code and stronger models verify or retry.",
+   "Copilot Fusion Max achieved 71.2% success on Terminal-Bench 4.1 while reducing energy by 41% and cost by 58% over Opus 5.5 Max.",
+   "Open-weight Kimi K3.1 Pro via Claude Code scored 59.7% at nearly half the energy consumption."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "cdbf55232e43aabe": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+  "link": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "Game graphics SDK release and HLSL shader updates irrelevant to backend ML infrastructure.",
+  "points": [
+   "DirectX Shader Model 6.10 adds linear algebra support for neural rendering in game graphics."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "off_topic"
+ },
+ "a20a939e35b4068d": {
+  "feed": "YC Hacker News",
+  "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+  "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "Consumer television hardware benchmarking news with no relevance to ML or backend engineering.",
+  "points": [
+   "Rtings discovered TV firmware that specifically detects benchmark runs to inflate performance scores."
+  ],
+  "published_on": "2026-12-16",
+  "reject_reason": "off_topic"
+ },
+ "cbe4493917b1a3c9": {
+  "feed": "Technica",
+  "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+  "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "Agricultural pest policy news completely off-target.",
+  "points": [
+   "Texas lawmakers requested federal emergency intervention for livestock parasite outbreaks."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "off_topic"
+ },
+ "c082269cff0e940c": {
+  "feed": "Google DeepMind",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "High-level PR promotional piece highlighting scientific use cases for Gemini.",
+  "points": [
+   "DeepMind showcases Gemini applications in formal proofs, simulation, and enzyme design."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "marketing"
+ },
+ "4474ad40f1555cd4": {
+  "feed": "OpenAI News",
+  "title": "Dynamic Weird Machine Programming",
+  "link": "https://openai.com/index/dynamic-weird-machine-programming",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "Examines frontier reasoning models autonomously generating dynamic binary exploits based on live heap state.",
+  "points": [
+   "Demonstrates 'dynamic weird machine programming', where an LLM inspects target heap memory layouts to synthesize custom payloads.",
+   "GPT-6 Cyber achieved 100% exploit reliability against an NGINX HTTP/2 flaw where static human exploits consistently failed.",
+   "Shifts security defense priorities by proving complex heap corruptions can be automated via AI."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "ba2aeecae33d96a7": {
+  "feed": "Hugging Face Blog",
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "Practical small-model edge deployment post showing sim-to-real transfer on constrained hardware.",
+  "points": [
+   "Compressed 3.62B parameter π0.5 model down to a 1.51B Ash-Droid model fitting an 8 GB Jetson Orin Nano Super.",
+   "Achieves 230 ms inference latency and 21W power draw using TensorRT at roughly 5 joules per decision.",
+   "Trained solely via MuJoCo simulation and scripted experts with zero physical teleoperation data."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "b69a3a9d6ad24e4c": {
+  "feed": "Simon Willison",
+  "title": "datasette-agent-sandbox-sprites 0.1a0",
+  "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+  "date": "2026-12-16",
+  "tier": "low_priority",
+  "why": "Brief release log stub containing no architectural or implementation detail.",
+  "points": [
+   "Release announcement of datasette-agent-sandbox-sprites version 0.1a0."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "shallow"
+ },
+ "b9f0479fd9962be8": {
+  "feed": "Netflix TechBlog",
+  "title": "How Netflix Sees Inside GenAI Requests",
+  "link": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+  "date": "2026-12-16",
+  "tier": "must_read",
+  "why": "Exceptional backend/infra deep-dive on capturing massive, streaming multimodal GenAI payloads without impacting service availability.",
+  "points": [
+   "Leveraged Netflix's Envoy-based `proxyd` service mesh gateway to provide unified wire capture across LLM providers and MCP tools.",
+   "Moved body buffering and payload serialization out of the synchronous request proxy into a dedicated asynchronous data logging cluster.",
+   "Designed decoupled buffering strategies specifically for heterogeneous payload classes ranging from small text chats to 200MB+ video payloads."
+  ],
+  "published_on": "2026-12-15"
+ },
+ "b0e4721c26746747": {
+  "feed": "Railway Blog",
+  "title": "How Railway 24/7 red-teams our own platform with Lockpick",
+  "link": "https://blog.railway.com/p/total-redteam-security",
+  "date": "2026-12-16",
+  "tier": "worth_a_skim",
+  "why": "Insightful engineering perspective on defending cloud infra against automated, unrestricted AI exploit agents.",
+  "points": [
+   "Railway deployed Lockpick for continuous 24/7 automated red-teaming after facing attacks powered by abliterated AI agents.",
+   "Highlights how automated agent harnesses achieved blind container escapes on multi-tenant infrastructure.",
+   "Argues annual pentests and periodic scanning are obsolete against high-velocity, automated threat models."
+  ],
+  "published_on": "2026-12-15"
  }
 }

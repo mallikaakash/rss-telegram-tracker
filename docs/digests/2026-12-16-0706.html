@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digest &middot; Wed 16 Dec 2026, 07:06 IST</title><style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3ead6; --panel:#fbf6ea; --border:#cdb98c; --border-strong:#a8905f;
+  --text:#241c10; --muted:#7a6a4c; --accent:#9c3b1a; --link:#7a3315;
+  --must-bg:#9c3b1a; --must-fg:#f6ecd9;
+  --skim-bg:#9c7a1f; --skim-fg:#231a06;
+  --low-bg:#6b6b4c; --low-fg:#f0ead9;
+  --gem-bg:#3c5c3a; --gem-fg:#f0ead9;
+  --font-serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;
+  --font-mono:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#191309; --panel:#211a10; --border:#4a3c26; --border-strong:#6b5636;
+    --text:#e9dfc4; --muted:#a3906c; --accent:#d4763f; --link:#e08a52;
+    --must-bg:#7a2c12; --must-fg:#f6ecd9;
+    --skim-bg:#7a5f16; --skim-fg:#f6ecd9;
+    --low-bg:#4a4a36; --low-fg:#d9d2ba;
+    --gem-bg:#2e4a2c; --gem-fg:#e9dfc4;
+  }
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font-serif);background:var(--bg);color:var(--text);
+ max-width:720px;margin:0 auto;padding:28px 18px 70px;line-height:1.6}
+a{color:var(--link)}
+h1{font-family:var(--font-mono);font-size:1.05rem;font-weight:700;
+ letter-spacing:.02em;text-transform:uppercase;margin-bottom:6px}
+.meta{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-bottom:22px;text-transform:uppercase;letter-spacing:.04em;
+ border-bottom:1px solid var(--border);padding-bottom:12px}
+.meta a{color:var(--muted)}
+.tldr{background:var(--panel);border:1px solid var(--border);
+ border-left:4px solid var(--accent);padding:14px 16px;margin-bottom:26px;
+ font-size:.98rem}
+.card{background:var(--panel);border:1px solid var(--border);
+ box-shadow:3px 3px 0 0 var(--border);padding:16px 18px;margin:0 0 18px}
+.badge{display:inline-block;font-family:var(--font-mono);font-size:.68rem;
+ font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+ padding:2px 7px;border:1px solid rgba(0,0,0,.15);margin-bottom:9px}
+.badge.must{background:var(--must-bg);color:var(--must-fg)}
+.badge.skim{background:var(--skim-bg);color:var(--skim-fg)}
+.badge.low{background:var(--low-bg);color:var(--low-fg)}
+.badge.gem{background:var(--gem-bg);color:var(--gem-fg)}
+.src{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-left:8px;text-transform:uppercase;letter-spacing:.03em}
+.card h2{font-size:1.08rem;line-height:1.4;margin:2px 0 8px;font-weight:700}
+.card h2 a{text-decoration:none;color:var(--text)}
+.card h2 a:hover{color:var(--accent)}
+.why{color:var(--muted);font-size:.88rem;font-style:italic;margin-bottom:9px;
+ border-left:2px solid var(--border);padding-left:10px}
+ul{padding-left:20px}
+li{font-size:.92rem;margin-bottom:5px}
+.section{margin:30px 0 12px;font-family:var(--font-mono);font-size:.74rem;
+ font-weight:700;color:var(--muted);text-transform:uppercase;
+ letter-spacing:.08em;border-bottom:1px solid var(--border);padding-bottom:6px}
+.idx a{display:block;padding:12px 14px;background:var(--panel);
+ border:1px solid var(--border);box-shadow:3px 3px 0 0 var(--border);
+ margin-bottom:10px;text-decoration:none;color:var(--text)}
+.idx .sub{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-top:3px;text-transform:uppercase;letter-spacing:.03em}
+.stamp{font-family:var(--font-mono);color:var(--muted);font-size:.7rem;
+ float:right;text-transform:uppercase}
+.toolbar{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.toolbar input[type=text]{font-family:var(--font-mono);font-size:.85rem;
+ background:var(--panel);color:var(--text);border:1px solid var(--border);
+ padding:8px 10px;flex:1;min-width:160px}
+.toolbar input[type=text]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.chip{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;
+ letter-spacing:.04em;background:var(--panel);color:var(--muted);
+ border:1px solid var(--border);padding:7px 11px;cursor:pointer;user-select:none}
+.chip.active{background:var(--accent);color:var(--must-fg);border-color:var(--accent)}
+.empty{color:var(--muted);font-size:.9rem;font-style:italic;padding:20px 0}
+</style></head><body><h1>Reading Digest</h1><div class="meta">Wed 16 Dec 2026, 07:06 IST &middot; 12 new posts &middot; <a href="../index.html">library</a> &middot; <a href="../runs.html">all runs</a></div><div class="tldr">&#9889; Netflix details GenAI gateway observability and agent sandboxing, while NVIDIA introduces tabular foundation LLMs and ClickHouse explains exactly-once Kafka ingestion.</div><div class="section">Must read &middot; 5</div><div class="card"><span class="badge must">Must read</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</a></h2><div class="why">Directly impacts the reader&#x27;s industrial ML work by combining tabular foundation models with LLM in-context learning.</div><ul><li>Pairs a tabular foundation model (TFM) encoder with an LLM to perform in-context prediction on structured tables.</li><li>Incorporates natural language column and task descriptions to drastically reduce the required number of example rows.</li><li>Pre-trained purely on synthetic data and open-sourced under the OpenMDW-1.1 license.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Netflix TechBlog</span><h2><a href="https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4">Isolating, observing and controlling AI agents</a></h2><div class="why">Essential architectural war story from Netflix on securing and observing AI agents in developer environments.</div><ul><li>Implemented OS-native sandboxing using Linux bubblewrap and macOS seatbelt to protect developer machines without slowing workflows.</li><li>Deployed external L4/L7 MITM proxies and a coordination server to enforce network and DNS egress policies fleetwide.</li><li>Adopted a layered, risk-tiered isolation approach instead of mandating full VM overhead for every internal agent.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">ClickHouse</span><h2><a href="https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes">A deep-dive into exactly-once ingestion in Kafka ClickPipes</a></h2><div class="why">Deep engineering exploration of distributed streaming ingestion, checkpointing, and exactly-once semantics.</div><ul><li>Details how ClickPipes achieves exactly-once ingestion from Kafka into ClickHouse across 350TB/day workloads.</li><li>Solves split-brain scenarios and replay duplication during consumer group rebalances and node failures.</li><li>Provides battle-tested distributed systems patterns for high-throughput stream processing.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Fly.io</span><h2><a href="https://fly.io/blog/sprites-2/">Sprites 2.0</a></h2><div class="why">First-class infrastructure deep-dive on designing distributed stateful compute and custom network storage for agents.</div><ul><li>Redesigned Sprites from static Firecracker VMs to a dynamic orchestrator that spins up compute anywhere and attaches storage on demand.</li><li>Engineered a custom network-backed storage engine optimized for instant point-in-time checkpointing and VM forking.</li><li>Guarantees strict single-writer disk exclusivity across the distributed orchestrator to prevent corruption.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Netflix TechBlog</span><h2><a href="https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4">How Netflix Sees Inside GenAI Requests</a></h2><div class="why">Exceptional backend/infra deep-dive on capturing massive, streaming multimodal GenAI payloads without impacting service availability.</div><ul><li>Leveraged Netflix&#x27;s Envoy-based `proxyd` service mesh gateway to provide unified wire capture across LLM providers and MCP tools.</li><li>Moved body buffering and payload serialization out of the synchronous request proxy into a dedicated asynchronous data logging cluster.</li><li>Designed decoupled buffering strategies specifically for heterogeneous payload classes ranging from small text chats to 200MB+ video payloads.</li></ul></div><div class="section">Worth a skim &middot; 7</div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">BAIR (Berkeley AI)</span><h2><a href="https://bair.berkeley.edu/blog/2026/12/13/fdfo/">Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators</a></h2><div class="why">Covers novel RL post-training mechanics for continuous flow models, offering conceptual parallels to reasoning RL.</div><ul><li>Proposes Finite Difference Flow Optimization (FDFO), an online RL algorithm for continuous diffusion flows without MDP approximations.</li><li>Reduces gradient variance by sampling paired trajectories and pulling flow velocity toward higher-reward samples.</li><li>Replaces classifier-free guidance (CFG) artifacts with reward-steered sample quality.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Interconnects (Nathan Lambert)</span><h2><a href="https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads">Can you trust Hugging Face downloads as a metric of success?</a></h2><div class="why">Explains underlying tooling shifts in vLLM and Transformers that affect Hugging Face download telemetry.</div><ul><li>vLLM, Transformers, and Diffusers added `resolve_revision` caching checks, drastically reducing redundant CI/serving download counts.</li><li>Hugging Face implemented rate-limiting traffic caps on heavy users and orgs.</li><li>Local model usage via GGUF format is surging relative to raw PyTorch checkpoint downloads.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Simon Willison</span><h2><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></h2><div class="why">Demonstrates practical integration of isolated micro-VM sandboxes for executing untrusted agent code.</div><ul><li>Integrates Fly Sprites 2.0 with Datasette Agent to execute arbitrary data processing and cleanup scripts safely.</li><li>Provides a concrete pattern for sandboxing agent tool-execution environments.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">GitHub Engineering</span><h2><a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/">How GitHub Copilot Fusion can save energy on coding agent tasks</a></h2><div class="why">Analyzes model cascading and dynamic routing patterns to optimize energy and token costs in agent workflows.</div><ul><li>Uses a model cascade where efficient draft models generate code and stronger models verify or retry.</li><li>Copilot Fusion Max achieved 71.2% success on Terminal-Bench 4.1 while reducing energy by 41% and cost by 58% over Opus 5.5 Max.</li><li>Open-weight Kimi K3.1 Pro via Claude Code scored 59.7% at nearly half the energy consumption.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">OpenAI News</span><h2><a href="https://openai.com/index/dynamic-weird-machine-programming">Dynamic Weird Machine Programming</a></h2><div class="why">Examines frontier reasoning models autonomously generating dynamic binary exploits based on live heap state.</div><ul><li>Demonstrates &#x27;dynamic weird machine programming&#x27;, where an LLM inspects target heap memory layouts to synthesize custom payloads.</li><li>GPT-6 Cyber achieved 100% exploit reliability against an NGINX HTTP/2 flaw where static human exploits consistently failed.</li><li>Shifts security defense priorities by proving complex heap corruptions can be automated via AI.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm">Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</a></h2><div class="why">Practical small-model edge deployment post showing sim-to-real transfer on constrained hardware.</div><ul><li>Compressed 3.62B parameter π0.5 model down to a 1.51B Ash-Droid model fitting an 8 GB Jetson Orin Nano Super.</li><li>Achieves 230 ms inference latency and 21W power draw using TensorRT at roughly 5 joules per decision.</li><li>Trained solely via MuJoCo simulation and scripted experts with zero physical teleoperation data.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Railway Blog</span><h2><a href="https://blog.railway.com/p/total-redteam-security">How Railway 24/7 red-teams our own platform with Lockpick</a></h2><div class="why">Insightful engineering perspective on defending cloud infra against automated, unrestricted AI exploit agents.</div><ul><li>Railway deployed Lockpick for continuous 24/7 automated red-teaming after facing attacks powered by abliterated AI agents.</li><li>Highlights how automated agent harnesses achieved blind container escapes on multi-tenant infrastructure.</li><li>Argues annual pentests and periodic scanning are obsolete against high-velocity, automated threat models.</li></ul></div></body></html>
