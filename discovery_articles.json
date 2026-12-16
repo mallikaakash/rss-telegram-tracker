@@ -9339,5 +9339,151 @@
   "points": [],
   "published_on": "2026-12-10",
   "reject_reason": "shallow"
+ },
+ "fd27ca0510aa2c7a": {
+  "url": "https://arxiv.org/html/2610.30765",
+  "title": "Scaling Laws for Generative Reward Models",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-16",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-10-22"
+ },
+ "7f42678ebc69f88b": {
+  "url": "https://arxiv.org/html/2610.38228v1",
+  "title": "The Endgame of FSDP Communication: Layout-Aware Collectives on Copy Engines, RDMA, and NVSwitch",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-16",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-10-28"
+ },
+ "a00113e0fd8f902d": {
+  "url": "https://petroskarypis.github.io/blog/2026/lerope/",
+  "title": "LeRoPE: letting RoPE learn its own frequencies | Petros Karypis",
+  "domain": "petroskarypis.github.io",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-16",
+  "tier": "hidden_gem",
+  "why": "First-principles engineering post by the authors detailing how learning RoPE frequencies saves pretraining compute with negligible parameter overhead.",
+  "points": [
+   "Learning one scale per RoPE frequency (32 parameters total) yields 3.4% pretraining compute savings at 2.5B scale across 176 tested models.",
+   "Models naturally retain fast RoPE frequencies while shutting off frequencies slower than the training context, with a single channel carrying most positional signal.",
+   "Requires separate gradient clipping for frequency parameters because frequency gradient magnitude scales with context length."
+  ],
+  "published_on": "2026-10-29"
+ },
+ "0581221178326f7c": {
+  "url": "https://arxiv.deeppaper.ai/papers/2610.32141v1",
+  "title": "Beyond Data Schedule: Fast LLM Pretraining on Data Mixtures by Loss-Reweighting | Arxiv - DeepPaper",
+  "domain": "arxiv.deeppaper.ai",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-16",
+  "tier": "solid_find",
+  "why": "Rigorous pretraining study demonstrating that dynamic loss-reweighting across domains outperforms traditional data-mixture scheduling under fixed data exposure.",
+  "points": [
+   "Introduces LARE, which dynamically scales domain loss weights using a normalized inverse-square-root rule derived from gradient noise theory.",
+   "Achieves an average +7.84 pp gain across 5 benchmarks on a 1.5B model (240B tokens), including +17.06 pp on GSM8K and +9.00 pp on MATH, without altering sampling ratios.",
+   "Demonstrates that domain loss magnitude provides an independent control axis that data-mixture scheduling alone cannot achieve."
+  ],
+  "published_on": "2026-10-23"
+ },
+ "032491b940442a0e": {
+  "url": "https://arxiv.org/abs/2611.26172",
+  "title": "[2611.26172] Budget Internalization: Fixed-Budget RLVR Trades Test-Time Scaling for In-Budget Accuracy",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-16",
+  "tier": "hidden_gem",
+  "why": "Counterintuitive empirical research showing that training reasoning models under fixed rollout caps actively destroys test-time scaling at inference.",
+  "points": [
+   "Fixed-budget RLVR induces 'budget internalization', where models cap token generation at test time and underperform base models when given larger compute budgets.",
+   "Ablations reveal the phenomenon stems from length-censored training data rather than RL-specific objectives (reproduced via SFT on truncated traces).",
+   "Standard fixes like stronger KL regularization or forcing answers on truncated rollouts either fail to recover test-time scaling or erase in-budget accuracy gains."
+  ],
+  "published_on": "2026-11-19"
+ },
+ "6251ed4f6fdcf55b": {
+  "url": "https://www.inference-engineering.xyz/blog/cuda-memory-hierarchy-and-graphs",
+  "title": "CUDA memory hierarchy and graphs for LLM inference",
+  "domain": "inference-engineering.xyz",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-16",
+  "tier": "solid_find",
+  "why": "Clear, quantitative hardware breakdown explaining why small-batch LLM decode is bounded by CPU kernel launch overhead rather than GPU compute.",
+  "points": [
+   "At small batch decode, transformer layers execute in 5-15 microseconds per kernel on H100, while Python and driver launch overhead takes 8-20 microseconds, idling the GPU.",
+   "H100 SXM requires ~295 FLOPs per byte from HBM3 (990 TFLOPS / 3.35 TB/s) to avoid memory stalls, far exceeding standard linear projections during single-token generation."
+  ],
+  "published_on": "2026-11-16"
+ },
+ "650e48a55cda0ea8": {
+  "url": "https://inferenceacademy.com/learn/inf-bottlenecks/attention-kernels-mla-and-decode",
+  "title": "Attention kernels: MLA, split-KV and FlashAttention 3 and 4",
+  "domain": "inferenceacademy.com",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-16",
+  "tier": "solid_find",
+  "why": "High-signal breakdown of decode attention arithmetic intensity across architectures with concrete FLOPs-per-byte calculations.",
+  "points": [
+   "Calculates decode arithmetic intensity directly: MHA achieves 1 FLOP/byte, GQA achieves 8, MQA reaches 64, and MLA with weight absorption reaches 242 FLOPs/byte.",
+   "MLA's 242 FLOPs/byte brings decode attention near the H100's memory ridge point (295 FLOPs/byte), shifting decode from purely memory-bound to compute-bound.",
+   "Explains the architectural mechanism of weight absorption allowing DeepSeek-style attention over compressed latents."
+  ],
+  "published_on": "2026-11-01"
+ },
+ "8c17fa9fbf7ee54e": {
+  "url": "https://arxiv.org/html/2611.18075",
+  "title": "Zero-SM NCCL: A Systematic Guide to Designing and Deploying SM-Free GPU Communication",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-16",
+  "tier": "skip",
+  "why": "The page content is an unreadable raw acronym glossary scraped from an arXiv paper.",
+  "points": [],
+  "published_on": "2026-11-13",
+  "reject_reason": "shallow"
+ },
+ "30452a15ac0852ca": {
+  "url": "https://pkg.go.dev/github.com/opod-io/opod-core",
+  "title": "opod-core module - github.com/opod-io/opod-core - Go Packages",
+  "domain": "pkg.go.dev",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-16",
+  "tier": "skip",
+  "why": "Marketing and high-level promotional README for an orchestration tool pushing an enterprise control plane product.",
+  "points": [],
+  "published_on": "2026-11-16",
+  "reject_reason": "marketing"
+ },
+ "947d6f92b604fde9": {
+  "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+  "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs | by Netflix Technology Blog | Dec, 2026 | Netflix TechBlog",
+  "domain": "netflixtechblog.com",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-16",
+  "tier": "skip",
+  "why": "Truncated blog post containing only site navigation and boilerplate metadata without technical content.",
+  "points": [],
+  "published_on": "2026-12-11",
+  "reject_reason": "shallow"
+ },
+ "8f6f2224ab32042f": {
+  "url": "https://github.devotd.net/en/posts/waybarrios-vllm-mlx/",
+  "title": "waybarrios/vllm-mlx — MLX Inference Server for Apple Silicon · Devotd Github",
+  "domain": "github.devotd.net",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-16",
+  "tier": "skip",
+  "why": "Automated repository scraper post summarizing a GitHub README with no original analysis.",
+  "points": [],
+  "published_on": "2026-11-07",
+  "reject_reason": "shallow"
  }
 }
