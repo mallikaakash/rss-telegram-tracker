@@ -116046,5 +116046,308 @@
    "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to... Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to know who published it, whether the files match what the publisher signed, and whether developers are installing the exact version that was approved."
   ],
   "published_on": "2026-12-16"
+ },
+ "3d0c313841b4bf20": {
+  "feed": "YC Hacker News",
+  "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+  "link": "https://news.ycombinator.com/item?id=50927980",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "Covers Canadian privacy legislation and VPN politics rather than ML training or backend engineering.",
+  "points": [
+   "Canada passed Bill C-22 allowing warrantless surveillance demands, prompting VPN provider Windscribe to exit the country."
+  ],
+  "published_on": "2026-12-16",
+  "reject_reason": "off_topic"
+ },
+ "0b0d32334bf42093": {
+  "feed": "Technica",
+  "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+  "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "General news regarding Google's regulatory and legal settlement over children's privacy.",
+  "points": [
+   "Google agreed to a $1 billion FTC settlement regarding Gemini deployments to users under 13."
+  ],
+  "published_on": "2026-12-16",
+  "reject_reason": "off_topic"
+ },
+ "6b47347d51fbf3ad": {
+  "feed": "OpenAI News",
+  "title": "Is insurance the answer?",
+  "link": "https://openai.com/index/is-insurance-the-answer",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "A non-technical policy essay discussing potential third-party liability insurance frameworks for frontier AI.",
+  "points": [
+   "Explores third-party liability insurance as an alternative regulatory pacing mechanism for frontier AI developers."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "off_topic"
+ },
+ "89b84e528391e1e3": {
+  "feed": "Simon Willison",
+  "title": "datasette-enrichments 0.7a0",
+  "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "A minor alpha release announcement for a Datasette UI plugin.",
+  "points": [
+   "datasette-enrichments 0.7a0 updates modal dialogs and integrates with Datasette Agent."
+  ],
+  "published_on": "2026-12-16",
+  "reject_reason": "shallow"
+ },
+ "f08037bf2fbfff21": {
+  "feed": "Meta Engineering",
+  "title": "A Framework for Anonymizing Unstructured Data",
+  "link": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+  "date": "2026-12-17",
+  "tier": "must_read",
+  "why": "Directly addresses the critical LLM pretraining challenge of stripping PII from unstructured text at scale from Meta's engineering team.",
+  "points": [
+   "Meta developed a framework to anonymize unstructured text (e.g., Facebook Groups) while preserving linguistic syntax and conversational utility.",
+   "Designed to eliminate re-identification risk from both external intruders and internal reconstruction without degrading generative model performance.",
+   "Addresses unique challenges of unstructured data where schematized PII removal methods fail."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "95c0d7f7489fa243": {
+  "feed": "Cloudflare Blog",
+  "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+  "link": "https://blog.cloudflare.com/crawler-waste-freshness/",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "Provides valuable empirical data from Cloudflare on internet-scale crawler traffic, distinguishing training crawlers from search crawlers.",
+  "points": [
+   "One in three requests from named web crawlers is redundant, driven by loops, unchanged pages, and re-fetching dead URLs.",
+   "Search crawlers produce roughly double the redundancy (33%) of LLM training crawlers (17%) due to continuous polling.",
+   "79% of redundant requests for web pages hit origin servers because dynamic pages typically bypass edge caching."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "1f70395ccddbef65": {
+  "feed": "ClickHouse",
+  "title": "How SpotOn moved restaurant reporting from Postgres to ClickHouse Cloud for sub-second load times",
+  "link": "https://clickhouse.com/blog/spoton-restaurant-reporting-postgres-to-clickhouse-cloud",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "A vendor-published marketing case study highlighting ClickHouse Cloud adoption.",
+  "points": [
+   "SpotOn migrated 27 TB of reporting data from Postgres to ClickHouse Cloud to achieve sub-second query latency."
+  ],
+  "published_on": "2026-12-16",
+  "reject_reason": "marketing"
+ },
+ "5687848fa9fdfb8c": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+  "link": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "A very brief marketing snippet promoting NVIDIA Jetson hardware.",
+  "points": [
+   "Jetson combines embedded accelerated hardware with open vision-language models for edge robotics."
+  ],
+  "published_on": "2026-12-16",
+  "reject_reason": "shallow"
+ },
+ "b5bd8a025f35173b": {
+  "feed": "YC Hacker News",
+  "title": "Linux privilege escalation on every kernel from v4.20",
+  "link": "https://seclists.org/oss-sec/2026/q4/1214",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "A major Linux kernel privilege escalation CVE affecting all versions since 2018 with direct container-escape implications.",
+  "points": [
+   "CVE-2026-145930 ('Dirty Wrap') in kTLS allows local privilege escalation to root by corrupting page cache via send/splice buffer wrapping.",
+   "Enables container breakout to host root on Ubuntu 22.04/24.04 and SLES 16.1 because kTLS auto-loads.",
+   "Fixed in stable kernels; temporary mitigation is disabling the tls kernel module via modprobe."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "04eaf1bdfd0b15fd": {
+  "feed": "Technica",
+  "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+  "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "Geopolitical news concerning US-China diplomatic talks and semiconductor export controls.",
+  "points": [
+   "US and Chinese leaders held discussions regarding semiconductor trade and potential cooperation."
+  ],
+  "published_on": "2026-12-16",
+  "reject_reason": "off_topic"
+ },
+ "e7d1442e165695bf": {
+  "feed": "OpenAI News",
+  "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+  "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "A sponsored customer case study promoting OpenAI's Decisions API and Codex.",
+  "points": [
+   "Ollive AI uses OpenAI APIs to monitor conversation compliance and liability in agent workflows."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "marketing"
+ },
+ "a3a9163e5a6fe6e1": {
+  "feed": "ClickHouse",
+  "title": "How Sentry Transformed Detection Engineering While Saving $36,000 Annually with ClickHouse Security",
+  "link": "https://clickhouse.com/blog/sentry-detection-engineering-clickhouse-security",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "A vendor case study promoting ClickHouse's managed security offering.",
+  "points": [
+   "Sentry implemented ClickHouse Security to consolidate SIEM logs and save detection engineering costs."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "marketing"
+ },
+ "c9db9385ff1fa206": {
+  "feed": "YC Hacker News",
+  "title": "Windscribe Is Leaving Canada",
+  "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "Corporate announcement detailing a VPN company's jurisdiction relocation.",
+  "points": [
+   "Windscribe is moving operations out of Canada following the passage of surveillance bill C-22."
+  ],
+  "published_on": "2026-12-16",
+  "reject_reason": "off_topic"
+ },
+ "af7e9de724f69d75": {
+  "feed": "Technica",
+  "title": "Everyone's pivoting to military space—except this deep space startup",
+  "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "General news article about aerospace industry trends and commercial space startups.",
+  "points": [
+   "A deep-space startup resists the broader industry shift toward US military and defense contracts."
+  ],
+  "published_on": "2026-12-16",
+  "reject_reason": "off_topic"
+ },
+ "b14c2b6f4293d599": {
+  "feed": "OpenAI News",
+  "title": "How teams across MIXI build software with Codex",
+  "link": "https://openai.com/business/customer-stories/mixi-codex",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "Product marketing case study about enterprise employee adoption of OpenAI tools.",
+  "points": [
+   "Japanese entertainment company MIXI uses Codex for mobile game QA automation and internal tooling."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "marketing"
+ },
+ "bdb9f3aa8db7186e": {
+  "feed": "Simon Willison",
+  "title": "xkcd 3338: Internet Friends",
+  "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "A link to a webcomic with no technical substance.",
+  "points": [
+   "A link to xkcd comic 3338."
+  ],
+  "published_on": "2026-12-16",
+  "reject_reason": "off_topic"
+ },
+ "11599be77ad65f41": {
+  "feed": "ClickHouse",
+  "title": "Building Security from Scratch: How Temporal Scaled Their Security Program with ClickHouse Security",
+  "link": "https://clickhouse.com/blog/temporal-scaled-security-program-clickhouse-security",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "Vendor marketing case study highlighting ClickHouse for log management.",
+  "points": [
+   "Temporal built an internal security program using ClickHouse Security over S3 and Athena."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "marketing"
+ },
+ "9f0a2a3ea20d925e": {
+  "feed": "YC Hacker News",
+  "title": "FreeBSD 15.2 Release",
+  "link": "https://www.freebsd.org/releases/15.2R/relnotes/",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "Standard operating system release notes for FreeBSD with little relevance to ML or backend engineering.",
+  "points": [
+   "FreeBSD 15.2-RELEASE ships with cumulative security patches and updated driver packages."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "off_topic"
+ },
+ "78ea7fe20efa327f": {
+  "feed": "Technica",
+  "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+  "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "General science news reporting on Paleolithic archaeological discoveries.",
+  "points": [
+   "Archaeologists found evidence of Neanderthals using red ocher on bone tools for hide treatment."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "off_topic"
+ },
+ "9c6dcac455d4dd97": {
+  "feed": "OpenAI News",
+  "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+  "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "OpenAI promotional case study showing non-technical product designers using Codex.",
+  "points": [
+   "A product designer at CodeRabbit uses Codex to generate ASCII animations and ship PRs directly."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "marketing"
+ },
+ "6d941193a2c2b48b": {
+  "feed": "Simon Willison",
+  "title": "sqlite-utils 4.4",
+  "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "A brief release note for a minor Python SQLite utility library.",
+  "points": [
+   "sqlite-utils 4.4 adds a before_swap callback to inspect tables before atomic table replacements."
+  ],
+  "published_on": "2026-12-14",
+  "reject_reason": "shallow"
+ },
+ "dcbe77c527a19437": {
+  "feed": "YC Hacker News",
+  "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+  "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+  "date": "2026-12-17",
+  "tier": "worth_a_skim",
+  "why": "Essential reliability and security update for backend engineers managing PostgreSQL database connection pooling.",
+  "points": [
+   "PgBouncer 1.26.2 resolves 10 CVEs, including a vulnerability where NULL passwords defaulted to the literal string 'md5'.",
+   "Patches a connection leak in transaction/statement pooling that allowed large queries to bleed across sessions and execute as other users.",
+   "Fixes several use-after-free and SCRAM empty-password bypass issues in core pooling logic."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "0563364490afde37": {
+  "feed": "Technica",
+  "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+  "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+  "date": "2026-12-17",
+  "tier": "low_priority",
+  "why": "Environmental science report on Arctic warming and ocean acidification.",
+  "points": [
+   "The 2026 Arctic Report Card documents accelerating tundra greening and ocean acidification."
+  ],
+  "published_on": "2026-12-15",
+  "reject_reason": "off_topic"
  }
 }
