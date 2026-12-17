@@ -9674,5 +9674,77 @@
   "why": "",
   "points": [],
   "published_on": "2026-11-17"
+ },
+ "2a8e3c8d016dccb9": {
+  "url": "https://doi.org/10.48550/arxiv.2612.02061",
+  "title": "[2612.02061] Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+  "domain": "doi.org",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-17",
+  "tier": "solid_find",
+  "why": "Presents a rigorous and practical method to replace heuristic web scrapers with an LLM-based curation pipeline distilled into a fast multi-stage cascade.",
+  "points": [
+   "Generative curation (GC-LLM) yields 13.5x more training tokens than DCLM and 1.3x more than Nemotron-CC from the same Common Crawl source.",
+   "Distilling the LLM curator into GC-Cascade (FastText + 26M transformer + 68M BERT) matches 94.6% of filtering decisions while speeding up execution to web scale.",
+   "Resulting 17.1T-token Atlantic-CC dataset leads to 5.3-9.1% lower bits per byte on 1B and 2.9B parameter pretraining runs."
+  ],
+  "published_on": "2026-12-01"
+ },
+ "a3790dc911406e96": {
+  "url": "https://arxiv.org/html/2611.26172",
+  "title": "Budget Internalization: Fixed-Budget RLVR Trades Test-Time Scaling for In-Budget Accuracy",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-17",
+  "tier": "hidden_gem",
+  "why": "Reveals an important and counterintuitive failure mode in RLVR where training rollout limits act as an internalized constraint that destroys test-time scaling.",
+  "points": [
+   "Fixed-budget RLVR causes models to internalize the rollout cap, severely curtailing accuracy gains when given extra compute at test time and falling below base model scaling curves.",
+   "The effect is reproduced simply by SFT on artificially truncated traces, proving the issue stems from length censorship rather than RL-specific objectives.",
+   "Forcing an answer upon reaching the truncation limit removes budget internalization but destroys in-budget performance gains."
+  ],
+  "published_on": "2026-11-19"
+ },
+ "8d32a6a1e8ac0a24": {
+  "url": "https://supercharleszhu.github.io/posts/2026-11-24-02/",
+  "title": "From FlashAttention-2 to FlashAttention-3: TMA, WGMMA, Warp Specialization, and FP8 on Hopper | ZCache",
+  "domain": "supercharleszhu.github.io",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-17",
+  "tier": "hidden_gem",
+  "why": "An exceptionally detailed, source-level technical deep dive on Hopper GPU architecture optimizations within the FlashAttention-3 implementation.",
+  "points": [
+   "Details how FA3 refactors the FA2 online softmax recurrence to achieve temporal overlap between TMA loads, asynchronous Tensor Core WGMMA, and SFU scalar operations.",
+   "Breaks down the collective 4-warp 128-thread warpgroup semantics of WGMMA reading operands directly from shared memory descriptors.",
+   "Explains how warp specialization and named barriers isolate producer and consumer pipelines to eliminate register spillage."
+  ],
+  "published_on": "2026-11-24"
+ },
+ "063e4cb89f43c64a": {
+  "url": "https://doi.org/10.1145/3845814.3850081",
+  "title": "Argus: Hardware-Software Co-Scaling of Tensor Parallelism for Efficient LLM Training | Proceedings of the 32nd ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 1",
+  "domain": "doi.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-17",
+  "tier": "skip",
+  "why": "The entry is a truncated paywall stub from ACM Digital Library with almost no readable technical content or abstract text.",
+  "points": [],
+  "published_on": "2026-12-17",
+  "reject_reason": "shallow"
+ },
+ "b80b84ed03596914": {
+  "url": "https://arxiv.org/html/2612.25092",
+  "title": "Tokenizer Choice and the Measured AdamW–SGD Gap in Small Language Models",
+  "domain": "arxiv.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-17",
+  "tier": "solid_find",
+  "why": "Provides a nuanced empirical diagnosis of how tokenizer design artifacts distort experimental measurements of optimizer efficacy between AdamW and SGD.",
+  "points": [
+   "The measured AdamW-versus-SGD validation gap on rare tokens is heavily influenced by token boundary choices rather than genuine optimization advantages.",
+   "Under a 1% frequency threshold on TinyStories, Standard BPE exhibits a 2.00 nats gap compared to just 0.44 and 0.47 for Shifted and boundary-free BPE.",
+   "Shows that comparisons based on rare token subsets can conflate vocabulary frequency distributions with fundamental optimizer dynamics."
+  ],
+  "published_on": "2026-12-15"
  }
 }
