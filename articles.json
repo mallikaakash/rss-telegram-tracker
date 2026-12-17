@@ -116529,5 +116529,336 @@
    "Launch capacity was once thought to be a solved problem, but the United States now faces a growing launch crisis . The causes are many, but chief among them is this: SpaceX has essentially stopped selling commercial Falcon 9 launches for missions after 2028, and it has not widely offered rides on its Starship vehicle. When speaking to satellite operators today, one of their greatest concerns is reaching space ."
   ],
   "published_on": "2026-12-15"
+ },
+ "ec20de4376eeaa1d": {
+  "feed": "YC Hacker News",
+  "title": "Mistral 5 Nano and Flash",
+  "link": "https://mistral.ai/news/mistral-5/",
+  "date": "2026-12-18",
+  "tier": "must_read",
+  "why": "Major open-weights release showcasing cutting-edge sparse MoE architectures designed for extreme parameter efficiency.",
+  "points": [
+   "Mistral 5 Nano is a 95B total / 7B active parameter MoE model engineered to run inference on a single NVIDIA Hopper GPU.",
+   "Mistral 5 Flash is a 422B total / 24B active parameter MoE model competing with DeepSeek and Qwen frontier models.",
+   "Both models were co-developed with NVIDIA on the DSX AI Factory Platform and released under an open-weight license."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "1d68d58916728c84": {
+  "feed": "Technica",
+  "title": "Celebrate the holidays with this nanoscale Christmas tree",
+  "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Novelty chemistry and nanotech news unrelated to backend systems or ML engineering.",
+  "points": [
+   "Researchers synthesized a 39-carbon-atom nanographene molecule shaped like a Christmas tree."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
+ },
+ "cc19098aa4b64fdd": {
+  "feed": "Apple ML Research",
+  "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+  "link": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+  "date": "2026-12-18",
+  "tier": "worth_a_skim",
+  "why": "Practical applied ML search architecture from Apple using mean-pooled user embeddings to personalize queries without heavy two-tower infrastructure.",
+  "points": [
+   "Avoids separate user towers by generating lightweight user embeddings via mean-pooling item embeddings from user history.",
+   "Employs relevance-gating to balance discovery (taste similarity) with historical affinity (play-count) to avoid filter bubbles.",
+   "Gracefully degrades when query intent is highly unambiguous, prioritizing pure search relevance."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "7379159793efdd5e": {
+  "feed": "OpenAI News",
+  "title": "Global post-election report",
+  "link": "https://openai.com/index/global-post-election-report",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "High-level policy and public relations report on election integrity without technical architecture details.",
+  "points": [
+   "OpenAI summarizes election-defense workflows, automated abuse detection, and ChatGPT search accuracy during 2026 elections."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "marketing"
+ },
+ "826ff95d406e8277": {
+  "feed": "Hugging Face Blog",
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "date": "2026-12-18",
+  "tier": "must_read",
+  "why": "Deep engineering post on modifying vLLM's internal pipeline (pre_process, forward, compute_logits) to support non-standard multimodal attention heads.",
+  "points": [
+   "Details how Molmo 3 replaces literal text coordinate generation with attention-based pointing and segmentation heads across multiple patch granularities.",
+   "Walks through the exact code modifications and monkey-patching needed inside vLLM's model runner pipeline to output custom mask embeddings.",
+   "Critiques framework lock-in where serving engines like vLLM tightly couple architecture abstractions to standard autoregressive text generation."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "4f53b7c642df2c03": {
+  "feed": "MIT News (AI)",
+  "title": "To adapt an AI model to a small device, keep its training notes concise",
+  "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+  "date": "2026-12-18",
+  "tier": "worth_a_skim",
+  "why": "Addresses activation memory bottlenecks in fine-tuning, directly relevant to LLM training efficiency and edge adaptation.",
+  "points": [
+   "Identifies that intermediate activation storage—not parameter count—dominates peak memory during long-context fine-tuning.",
+   "Introduces Low-memory Activation Rank Subspace (LARS), pooling activations to save 77% GPU and 53% CPU memory compared to standard PEFT.",
+   "Maintains competitive accuracy while saving 10GB more memory than LoRA when fine-tuning at 128k context lengths on edge devices."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "a7b0183776181d6c": {
+  "feed": "Simon Willison",
+  "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+  "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Video demonstration of a collaborative editing UI plugin for Datasette.",
+  "points": [
+   "Demonstrates Datasette Paper, a plugin enabling multi-user markdown editing with embedded SQL query views."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
+ },
+ "dbc1f6c2018aa335": {
+  "feed": "Railway Blog",
+  "title": "Railway Express: Give the Agents the whole cloud",
+  "link": "https://blog.railway.com/p/railway-express-release",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Commercial product launch announcement for an agent-hosting PaaS feature.",
+  "points": [
+   "Railway announced Railway Express to give AI coding agents isolated ephemeral forks of production environments."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "marketing"
+ },
+ "848020ab8d5c241f": {
+  "feed": "ClickHouse",
+  "title": "Introducing Jolt for Postgres Managed Disks",
+  "link": "https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks",
+  "date": "2026-12-18",
+  "tier": "must_read",
+  "why": "Outstanding database storage performance deep-dive explaining how ClickHouse achieved local NVMe speeds over networked cloud block storage.",
+  "points": [
+   "Introduces Jolt, achieving 94–104% of raw local NVMe pgbench performance on Postgres up to 256TiB backed by EBS durability.",
+   "Delivers 4.7x RDS throughput and 3.5x lower p99 latency on equivalent instance sizes without capacity-bound network latency swings.",
+   "Demonstrates over 21K TPS on a 200TB uniform random dataset by decoupling compute sizing from NVMe disk availability."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "4f78568545308d5c": {
+  "feed": "Ramp",
+  "title": "Saving Time and Money with Decision Models",
+  "link": "https://builders.ramp.com/post/decision-models-for-reporting",
+  "date": "2026-12-18",
+  "tier": "worth_a_skim",
+  "why": "Covers a practical optimization using small decision models to speed up query generation pipelines 6x.",
+  "points": [
+   "Replaces slow frontier model steps with specialized decision models to reduce latency in AI-driven data reporting pipelines.",
+   "Highlights the industry pattern of distilling large model steps into targeted routing and classification models."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "07848cdbf7b76f4b": {
+  "feed": "Dropbox Tech",
+  "title": "How AI Protected helps creators share their work with an invisible watermark",
+  "link": "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark",
+  "date": "2026-12-18",
+  "tier": "worth_a_skim",
+  "why": "Explores adversarial perturbations engineered to resist fine-tuning on image models, useful for understanding training data poisoning dynamics.",
+  "points": [
+   "Implements invisible watermarking techniques based on Glaze and Mist to disrupt style extraction during diffusion model fine-tuning.",
+   "Balances perturbation budget against visible artifacts in smooth gradients and solid colors to preserve human visual fidelity."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "a3cb288c524e08e3": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+  "link": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+  "date": "2026-12-18",
+  "tier": "worth_a_skim",
+  "why": "Practical tutorial on post-training an 8B decision model in PyTorch for specialized taxonomy labeling and routing.",
+  "points": [
+   "Covers fine-tuning NVIDIA's open 8B Nemotron 3.5 Decision model for domain-specific categorization tasks.",
+   "Shows how custom classification heads and calibrated probabilities streamline downstream agentic workflows."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "fc4e8e19a6cb1f33": {
+  "feed": "YC Hacker News",
+  "title": "Google Search now forcing login after 30 results",
+  "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "SEO scraping mechanics and search engine product update.",
+  "points": [
+   "Google Search now prompts users to sign in when attempting to paginate past the first 30 search results."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
+ },
+ "edbdef6c795485b1": {
+  "feed": "Technica",
+  "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+  "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Corporate hardware procurement and supply-chain partnership announcement.",
+  "points": [
+   "Apple committed to sourcing LPDDR5X mobile DRAM from Micron's expanded fabrication plant in Virginia."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
+ },
+ "f4110be563fa6a85": {
+  "feed": "Hugging Face Blog",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "date": "2026-12-18",
+  "tier": "worth_a_skim",
+  "why": "Demonstrates efficient LLM routing using adapter switches, calibrated probabilities, and prompt cache reuse in vLLM.",
+  "points": [
+   "Granite Switch 4.1.2 trains a Decision adapter with a calibrated scoring objective, boosting decision benchmarks substantially across 8B and 30B base models.",
+   "Integrates with vLLM's /v1/systemone endpoint to evaluate multiple routing questions in a single pass without custom decoding logic.",
+   "Shares KV prompt cache between conversation context and routing aLoRA adapters to drastically cut enterprise routing latency."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "79d5b69d558f6809": {
+  "feed": "Simon Willison",
+  "title": "datasette-enrichments-re2 0.2a0",
+  "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Minor release notes for a SQLite regular expression plugin.",
+  "points": [
+   "datasette-enrichments-re2 0.2a0 adds support for previewing regex edits and running in WebAssembly via Pyodide."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "shallow"
+ },
+ "75bd166263755266": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Flexible Floating Point Precision and Analysis in CCCL",
+  "link": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+  "date": "2026-12-18",
+  "tier": "worth_a_skim",
+  "why": "Low-level GPU performance engineering post covering precision emulation and analysis tools inside CUDA CCCL.",
+  "points": [
+   "CUDA Core Compute Libraries (CCCL) introduced float-float, double-double, and integer-based FP64 software emulation.",
+   "Provides profiling tools to analyze numerical drift versus performance tradeoffs across custom CUDA kernels."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "b2038f33b6766e39": {
+  "feed": "YC Hacker News",
+  "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+  "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Bare CVE notice without technical vulnerability analysis.",
+  "points": [
+   "Keycloak has an actively exploited vulnerability rated CVSS 9.6."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "shallow"
+ },
+ "d2aa08076f3d82a4": {
+  "feed": "Technica",
+  "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+  "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Consumer desktop display hardware software announcement.",
+  "points": [
+   "LG announced AIbyMe monitor software to dock chatbot sidebars on gaming displays."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "marketing"
+ },
+ "2521eacaea280db2": {
+  "feed": "Hugging Face Blog",
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Survey of the AI safety and policy evaluation ecosystem rather than technical ML engineering.",
+  "points": [
+   "HF Policy cataloged 72 third-party AI evaluator organizations, analyzing access disparities to frontier models across geographies."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
+ },
+ "3ac0533e6de7eb94": {
+  "feed": "Simon Willison",
+  "title": "re2-pyodide v1.1.20261208",
+  "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Brief release announcement for a Pyodide wheel packaging re2.",
+  "points": [
+   "Builds and distributes Google re2 Pyodide/WebAssembly wheels on PyPI."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "shallow"
+ },
+ "46dfa077535d42ef": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+  "link": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Product marketing for enterprise semantic layers and BI agents.",
+  "points": [
+   "NVIDIA introduced Auto-Ontology to standardize business metric definitions for SQL-generating analytics agents."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "marketing"
+ },
+ "247363c2e219ca5f": {
+  "feed": "YC Hacker News",
+  "title": "Unshredding the Epstein Files",
+  "link": "https://thijs.net/posts/epstein-files-unshredded",
+  "date": "2026-12-18",
+  "tier": "worth_a_skim",
+  "why": "Fascinating applied multi-agent LLM pipeline combining computer vision segmentation with constrained geometric assembly.",
+  "points": [
+   "Used multimodal models to isolate 17,637 paper shred cutouts and match front-and-back pairs across 109 scanned pages.",
+   "Employed coordinated multi-agent verification to achieve an 89.7% fragment assembly rate, outperforming forensic FBI software baselines."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "31d6cf965263295c": {
+  "feed": "Technica",
+  "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+  "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Regulatory news regarding social media fines in the European Union.",
+  "points": [
+   "The European Commission fined TikTok $2 billion under the Digital Services Act over addictive UI patterns."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
+ },
+ "7543a9d564250e09": {
+  "feed": "YC Hacker News",
+  "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+  "link": "https://www.workatastartup.com/jobs/131519",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Job listing post.",
+  "points": [
+   "YC startup Sprites is hiring an AI harness engineer in SF."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
  }
 }

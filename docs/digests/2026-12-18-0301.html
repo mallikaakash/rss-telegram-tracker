@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digest &middot; Fri 18 Dec 2026, 03:01 IST</title><style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3ead6; --panel:#fbf6ea; --border:#cdb98c; --border-strong:#a8905f;
+  --text:#241c10; --muted:#7a6a4c; --accent:#9c3b1a; --link:#7a3315;
+  --must-bg:#9c3b1a; --must-fg:#f6ecd9;
+  --skim-bg:#9c7a1f; --skim-fg:#231a06;
+  --low-bg:#6b6b4c; --low-fg:#f0ead9;
+  --gem-bg:#3c5c3a; --gem-fg:#f0ead9;
+  --font-serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;
+  --font-mono:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#191309; --panel:#211a10; --border:#4a3c26; --border-strong:#6b5636;
+    --text:#e9dfc4; --muted:#a3906c; --accent:#d4763f; --link:#e08a52;
+    --must-bg:#7a2c12; --must-fg:#f6ecd9;
+    --skim-bg:#7a5f16; --skim-fg:#f6ecd9;
+    --low-bg:#4a4a36; --low-fg:#d9d2ba;
+    --gem-bg:#2e4a2c; --gem-fg:#e9dfc4;
+  }
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font-serif);background:var(--bg);color:var(--text);
+ max-width:720px;margin:0 auto;padding:28px 18px 70px;line-height:1.6}
+a{color:var(--link)}
+h1{font-family:var(--font-mono);font-size:1.05rem;font-weight:700;
+ letter-spacing:.02em;text-transform:uppercase;margin-bottom:6px}
+.meta{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-bottom:22px;text-transform:uppercase;letter-spacing:.04em;
+ border-bottom:1px solid var(--border);padding-bottom:12px}
+.meta a{color:var(--muted)}
+.tldr{background:var(--panel);border:1px solid var(--border);
+ border-left:4px solid var(--accent);padding:14px 16px;margin-bottom:26px;
+ font-size:.98rem}
+.card{background:var(--panel);border:1px solid var(--border);
+ box-shadow:3px 3px 0 0 var(--border);padding:16px 18px;margin:0 0 18px}
+.badge{display:inline-block;font-family:var(--font-mono);font-size:.68rem;
+ font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+ padding:2px 7px;border:1px solid rgba(0,0,0,.15);margin-bottom:9px}
+.badge.must{background:var(--must-bg);color:var(--must-fg)}
+.badge.skim{background:var(--skim-bg);color:var(--skim-fg)}
+.badge.low{background:var(--low-bg);color:var(--low-fg)}
+.badge.gem{background:var(--gem-bg);color:var(--gem-fg)}
+.src{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-left:8px;text-transform:uppercase;letter-spacing:.03em}
+.card h2{font-size:1.08rem;line-height:1.4;margin:2px 0 8px;font-weight:700}
+.card h2 a{text-decoration:none;color:var(--text)}
+.card h2 a:hover{color:var(--accent)}
+.why{color:var(--muted);font-size:.88rem;font-style:italic;margin-bottom:9px;
+ border-left:2px solid var(--border);padding-left:10px}
+ul{padding-left:20px}
+li{font-size:.92rem;margin-bottom:5px}
+.section{margin:30px 0 12px;font-family:var(--font-mono);font-size:.74rem;
+ font-weight:700;color:var(--muted);text-transform:uppercase;
+ letter-spacing:.08em;border-bottom:1px solid var(--border);padding-bottom:6px}
+.idx a{display:block;padding:12px 14px;background:var(--panel);
+ border:1px solid var(--border);box-shadow:3px 3px 0 0 var(--border);
+ margin-bottom:10px;text-decoration:none;color:var(--text)}
+.idx .sub{font-family:var(--font-mono);color:var(--muted);font-size:.72rem;
+ margin-top:3px;text-transform:uppercase;letter-spacing:.03em}
+.stamp{font-family:var(--font-mono);color:var(--muted);font-size:.7rem;
+ float:right;text-transform:uppercase}
+.toolbar{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.toolbar input[type=text]{font-family:var(--font-mono);font-size:.85rem;
+ background:var(--panel);color:var(--text);border:1px solid var(--border);
+ padding:8px 10px;flex:1;min-width:160px}
+.toolbar input[type=text]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.chip{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;
+ letter-spacing:.04em;background:var(--panel);color:var(--muted);
+ border:1px solid var(--border);padding:7px 11px;cursor:pointer;user-select:none}
+.chip.active{background:var(--accent);color:var(--must-fg);border-color:var(--accent)}
+.empty{color:var(--muted);font-size:.9rem;font-style:italic;padding:20px 0}
+</style></head><body><h1>Reading Digest</h1><div class="meta">Fri 18 Dec 2026, 03:01 IST &middot; 11 new posts &middot; <a href="../index.html">library</a> &middot; <a href="../runs.html">all runs</a></div><div class="tldr">&#9889; Mistral dropped its Mistral 5 MoE models, while key deep-dives cover hacking vLLM&#x27;s inference pipeline and ClickHouse&#x27;s NVMe-speed storage engine for Postgres.</div><div class="section">Must read &middot; 3</div><div class="card"><span class="badge must">Must read</span><span class="src">YC Hacker News</span><h2><a href="https://mistral.ai/news/mistral-5/">Mistral 5 Nano and Flash</a></h2><div class="why">Major open-weights release showcasing cutting-edge sparse MoE architectures designed for extreme parameter efficiency.</div><ul><li>Mistral 5 Nano is a 95B total / 7B active parameter MoE model engineered to run inference on a single NVIDIA Hopper GPU.</li><li>Mistral 5 Flash is a 422B total / 24B active parameter MoE model competing with DeepSeek and Qwen frontier models.</li><li>Both models were co-developed with NVIDIA on the DSX AI Factory Platform and released under an open-weight license.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/allenai/molmo3-vllm">Adding segmentation and text-free pointing to vLLM for Molmo 3</a></h2><div class="why">Deep engineering post on modifying vLLM&#x27;s internal pipeline (pre_process, forward, compute_logits) to support non-standard multimodal attention heads.</div><ul><li>Details how Molmo 3 replaces literal text coordinate generation with attention-based pointing and segmentation heads across multiple patch granularities.</li><li>Walks through the exact code modifications and monkey-patching needed inside vLLM&#x27;s model runner pipeline to output custom mask embeddings.</li><li>Critiques framework lock-in where serving engines like vLLM tightly couple architecture abstractions to standard autoregressive text generation.</li></ul></div><div class="card"><span class="badge must">Must read</span><span class="src">ClickHouse</span><h2><a href="https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks">Introducing Jolt for Postgres Managed Disks</a></h2><div class="why">Outstanding database storage performance deep-dive explaining how ClickHouse achieved local NVMe speeds over networked cloud block storage.</div><ul><li>Introduces Jolt, achieving 94–104% of raw local NVMe pgbench performance on Postgres up to 256TiB backed by EBS durability.</li><li>Delivers 4.7x RDS throughput and 3.5x lower p99 latency on equivalent instance sizes without capacity-bound network latency swings.</li><li>Demonstrates over 21K TPS on a 200TB uniform random dataset by decoupling compute sizing from NVMe disk availability.</li></ul></div><div class="section">Worth a skim &middot; 8</div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Apple ML Research</span><h2><a href="https://machinelearning.apple.com/research/relevance-gated-personalization">Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search</a></h2><div class="why">Practical applied ML search architecture from Apple using mean-pooled user embeddings to personalize queries without heavy two-tower infrastructure.</div><ul><li>Avoids separate user towers by generating lightweight user embeddings via mean-pooling item embeddings from user history.</li><li>Employs relevance-gating to balance discovery (taste similarity) with historical affinity (play-count) to avoid filter bubbles.</li><li>Gracefully degrades when query intent is highly unambiguous, prioritizing pure search relevance.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">MIT News (AI)</span><h2><a href="https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217">To adapt an AI model to a small device, keep its training notes concise</a></h2><div class="why">Addresses activation memory bottlenecks in fine-tuning, directly relevant to LLM training efficiency and edge adaptation.</div><ul><li>Identifies that intermediate activation storage—not parameter count—dominates peak memory during long-context fine-tuning.</li><li>Introduces Low-memory Activation Rank Subspace (LARS), pooling activations to save 77% GPU and 53% CPU memory compared to standard PEFT.</li><li>Maintains competitive accuracy while saving 10GB more memory than LoRA when fine-tuning at 128k context lengths on edge devices.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Ramp</span><h2><a href="https://builders.ramp.com/post/decision-models-for-reporting">Saving Time and Money with Decision Models</a></h2><div class="why">Covers a practical optimization using small decision models to speed up query generation pipelines 6x.</div><ul><li>Replaces slow frontier model steps with specialized decision models to reduce latency in AI-driven data reporting pipelines.</li><li>Highlights the industry pattern of distilling large model steps into targeted routing and classification models.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Dropbox Tech</span><h2><a href="https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark">How AI Protected helps creators share their work with an invisible watermark</a></h2><div class="why">Explores adversarial perturbations engineered to resist fine-tuning on image models, useful for understanding training data poisoning dynamics.</div><ul><li>Implements invisible watermarking techniques based on Glaze and Mist to disrupt style extraction during diffusion model fine-tuning.</li><li>Balances perturbation budget against visible artifacts in smooth gradients and solid colors to preserve human visual fidelity.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">NVIDIA Technical Blog</span><h2><a href="https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/">Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch</a></h2><div class="why">Practical tutorial on post-training an 8B decision model in PyTorch for specialized taxonomy labeling and routing.</div><ul><li>Covers fine-tuning NVIDIA&#x27;s open 8B Nemotron 3.5 Decision model for domain-specific categorization tasks.</li><li>Shows how custom classification heads and calibrated probabilities streamline downstream agentic workflows.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">Hugging Face Blog</span><h2><a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2">Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</a></h2><div class="why">Demonstrates efficient LLM routing using adapter switches, calibrated probabilities, and prompt cache reuse in vLLM.</div><ul><li>Granite Switch 4.1.2 trains a Decision adapter with a calibrated scoring objective, boosting decision benchmarks substantially across 8B and 30B base models.</li><li>Integrates with vLLM&#x27;s /v1/systemone endpoint to evaluate multiple routing questions in a single pass without custom decoding logic.</li><li>Shares KV prompt cache between conversation context and routing aLoRA adapters to drastically cut enterprise routing latency.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">NVIDIA Technical Blog</span><h2><a href="https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/">Flexible Floating Point Precision and Analysis in CCCL</a></h2><div class="why">Low-level GPU performance engineering post covering precision emulation and analysis tools inside CUDA CCCL.</div><ul><li>CUDA Core Compute Libraries (CCCL) introduced float-float, double-double, and integer-based FP64 software emulation.</li><li>Provides profiling tools to analyze numerical drift versus performance tradeoffs across custom CUDA kernels.</li></ul></div><div class="card"><span class="badge skim">Worth a skim</span><span class="src">YC Hacker News</span><h2><a href="https://thijs.net/posts/epstein-files-unshredded">Unshredding the Epstein Files</a></h2><div class="why">Fascinating applied multi-agent LLM pipeline combining computer vision segmentation with constrained geometric assembly.</div><ul><li>Used multimodal models to isolate 17,637 paper shred cutouts and match front-and-back pairs across 109 scanned pages.</li><li>Employed coordinated multi-agent verification to achieve an 89.7% fragment assembly rate, outperforming forensic FBI software baselines.</li></ul></div></body></html>
