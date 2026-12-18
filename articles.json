@@ -116860,5 +116860,200 @@
   ],
   "published_on": "2026-12-17",
   "reject_reason": "off_topic"
+ },
+ "33c883f1b4afd24a": {
+  "feed": "YC Hacker News",
+  "title": "The Hacker News community in your city",
+  "link": "https://meet.hn",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "This is a social directory for local Hacker News meetups, entirely unrelated to ML or backend engineering.",
+  "points": [
+   "A directory platform to map and connect local Hacker News community members."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "b5db69034a8de96f": {
+  "feed": "Technica",
+  "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+  "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Covers consumer hardware rumors and delay reports about an unreleased OpenAI smart speaker.",
+  "points": [
+   "OpenAI reportedly delayed its planned $300+ smart speaker device to spring 2027 due to supply chain issues."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
+ },
+ "d1aa0653965d08f5": {
+  "feed": "Apple ML Research",
+  "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+  "link": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+  "date": "2026-12-18",
+  "tier": "must_read",
+  "why": "Directly addresses critical MoE inference serving bottlenecks when pairing speculative decoding with accelerator memory constraints.",
+  "points": [
+   "Speculative decoding for MoEs is bottlenecked by DRAM-to-accelerator transfers as parallel verification tokens demand loading more distinct expert weights.",
+   "Proposes expert coactivation strategies to minimize memory movement and improve inference runtime on NPUs."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "e86c773126ef292a": {
+  "feed": "Hugging Face Blog",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "date": "2026-12-18",
+  "tier": "worth_a_skim",
+  "why": "Provides useful empirical findings on how prompt language impacts decoding behavior in instruction-following speech LLMs.",
+  "points": [
+   "Using native Arabic prompts over English prompts dropped Word Error Rate by 19.9% on the SADA test set for Nemotron 3.5 Transcribe.",
+   "Language mismatch in prompts can derail output script generation, occasionally causing the decoder to output completely wrong alphabets like Tamil."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "5e6e4b492d3a0255": {
+  "feed": "Simon Willison",
+  "title": "Quoting Gilad Edelman",
+  "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "A non-technical quote reflecting on the cultural and literary impact of generative AI on creative writing.",
+  "points": [
+   "Argues that AI-generated text undermines literary credibility and disadvantages human writers."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "ca5b7bd8262a408c": {
+  "feed": "Stripe Blog",
+  "title": "The 10-year Stripe Atlas census: How AI is reshaping startups",
+  "link": "https://stripe.com/blog/atlas-10-year-census",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "A promotional marketing census and landing page for Stripe Atlas startup incorporation services.",
+  "points": [
+   "Marketing material discussing broad startup formation trends and AI companies."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "marketing"
+ },
+ "8fae465004a8a855": {
+  "feed": "GitHub Engineering",
+  "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+  "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+  "date": "2026-12-18",
+  "tier": "worth_a_skim",
+  "why": "Offers a concrete architecture breakdown of production multi-model routing patterns for agentic developer workflows.",
+  "points": [
+   "Defines three operational routing topologies: Single model, Cascade (draft model escalated to judge), and Critique (parallel reviewers).",
+   "Reports a 58% cost reduction and 41% energy reduction compared to running Opus 5.5 Max directly."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "df185622f887c7a7": {
+  "feed": "YC Hacker News",
+  "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+  "link": "https://github.com/jonathanmuller/NoModem",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "An embedded systems software-defined radio hack on an ESP32-S3, not aligned with ML infra or backend systems.",
+  "points": [
+   "Implements a software-defined 4G LTE stack using an ESP32-S3's Wi-Fi radio and SoftSIM."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "1c140b42597064d4": {
+  "feed": "Technica",
+  "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+  "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "A consumer e-bike product review with no engineering or ML relevance.",
+  "points": [
+   "Reviews Gazelle's Class 3 Ultimate C380+ e-bike motor assistance tuning."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
+ },
+ "29a6b13e2c00615e": {
+  "feed": "Simon Willison",
+  "title": "UK mountains in the Grand Canyon",
+  "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "A brief personal blog note sharing a toy vibe-coded prompt visualization.",
+  "points": [
+   "Used GPT-6.3 Astra to calculate if the Brecon Beacons fit inside the Grand Canyon."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "shallow"
+ },
+ "75dcf071e3ca634a": {
+  "feed": "YC Hacker News",
+  "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+  "link": "https://github.com/web-casa/divemakeup",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "A desktop client application for voice control and screen automation rather than backend or ML infrastructure.",
+  "points": [
+   "Provides an open-source, 30MB Go-based desktop assistant client supporting multiple LLM backends."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "fb095e7777a609f1": {
+  "feed": "Technica",
+  "title": "Caution: That typeface could be hazardous to your driving",
+  "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Human factors research studying the impact of in-vehicle infotainment fonts on driver distraction.",
+  "points": [
+   "Eye-tracking simulator tests show fonts with open apertures and distinct character shapes like Neue Frutiger reduce reading glance duration."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
+ },
+ "19e7f1c48a3adc59": {
+  "feed": "YC Hacker News",
+  "title": "Gmail \"Send as\" for third-party accounts is staying",
+  "link": "https://support.google.com/mail/answer/17101213?hl=en",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "A routine product policy announcement about consumer Gmail third-party email configuration.",
+  "points": [
+   "Google reversed its decision to deprecate the 'Send as' feature for external email addresses in Gmail."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
+ },
+ "679925a0c295c4fe": {
+  "feed": "Technica",
+  "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+  "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "General tech crime news regarding cargo theft of GPU hardware rather than technical systems content.",
+  "points": [
+   "California police arrested suspects and recovered $200M worth of stolen Nvidia data center chips."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
+ },
+ "73d138c7e0a28a8b": {
+  "feed": "YC Hacker News",
+  "title": "Internet Friends",
+  "link": "https://xkcd.com/3338/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "An xkcd webcomic with no technical or engineering insights.",
+  "points": [
+   "A comic about online friendships."
+  ],
+  "published_on": "2026-12-16",
+  "reject_reason": "off_topic"
  }
 }
