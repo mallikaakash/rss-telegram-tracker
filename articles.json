@@ -117055,5 +117055,138 @@
   ],
   "published_on": "2026-12-16",
   "reject_reason": "off_topic"
+ },
+ "973ef3aef236b40e": {
+  "feed": "YC Hacker News",
+  "title": "Show HN: Everything Is Shit Now",
+  "link": "https://enshittification.peng.ly/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "A consumer tracker listing tech product degradation that is entirely irrelevant to ML and backend engineering.",
+  "points": [
+   "Tracks consumer tech downgrades, pricing changes, and anti-features across consumer products."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "41ba6ab6a94e8e29": {
+  "feed": "Technica",
+  "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+  "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Space and rocketry news recap with no connection to distributed systems or ML infra.",
+  "points": [
+   "Covers European reusable rocketry delays and upcoming 2027 space launch milestones."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "2bce7c1a02278a90": {
+  "feed": "Hugging Face Blog",
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "date": "2026-12-18",
+  "tier": "must_read",
+  "why": "Directly covers Priority 1 (reasoning RL/GRPO) by detailing how to train efficient LoRA adapters for agentic coding across reasoning levels.",
+  "points": [
+   "Uses GRPO inside an agent harness to train Qwen4-35B-A3B adapters across distinct reasoning levels (low, high, xhigh).",
+   "Achieves 69.3% solve rate on SWE-bench Pro Hard while cutting output tokens by 21% compared to base model baselines.",
+   "Adapts length penalties and removes default GRPO normalizations to optimize agent cost and efficiency."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "d9b1f9b0879d3545": {
+  "feed": "Simon Willison",
+  "title": "Quoting Hang Xu",
+  "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "A short, opinionated quote about UI/UX design workflow shifts when using AI tools.",
+  "points": [
+   "Discusses how AI design tools cause designers to curate and subtract rather than build from scratch."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "shallow"
+ },
+ "bd15e12012035d79": {
+  "feed": "ClickHouse",
+  "title": "December 2026 Newsletter",
+  "link": "https://clickhouse.com/blog/202612-newsletter",
+  "date": "2026-12-18",
+  "tier": "worth_a_skim",
+  "why": "Good backend and analytics infrastructure updates from ClickHouse, including S3 tables support and workload replay tooling.",
+  "points": [
+   "Amazon S3 Tables support has reached GA, enabling direct analytics over lakehouse tables.",
+   "ClickHouse introduced Schema Advisor, which replays production workloads to test proposed schema migrations before application.",
+   "Features an architecture talk on how Atlys restructured event and application pipelines onto ClickHouse."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "85f4bae9d77c3569": {
+  "feed": "YC Hacker News",
+  "title": "Long Live Anna's Archive",
+  "link": "https://murugappan.com/long-live-annas-archive/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "An emotional opinion essay on copyright, AI dataset scraping, and piracy with no technical depth.",
+  "points": [
+   "Rants against the takedown of Anna's Archive and criticizes AI lab training data acquisition practices."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "f85ea63c67752538": {
+  "feed": "Simon Willison",
+  "title": "llm-openai-via-codex 0.1a1",
+  "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "A minor patch release note for a personal CLI wrapper plugin.",
+  "points": [
+   "Updates the llm-openai-via-codex plugin to version 0.1a1 to maintain compatibility with recent LLM releases."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "shallow"
+ },
+ "80f0109b675dbd4b": {
+  "feed": "YC Hacker News",
+  "title": "IP address retention by ISPs approved in Germany",
+  "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "German legislative record regarding ISP IP address retention laws, completely off-target.",
+  "points": [
+   "Deutscher Bundestag parliamentary update on the introduction of mandatory ISP IP retention."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "d7ed07e784d4c4f7": {
+  "feed": "YC Hacker News",
+  "title": "Lies, Damned Lies, and AI Benchmarks",
+  "link": "https://hamel.dev/blog/posts/benchmarks/",
+  "date": "2026-12-18",
+  "tier": "must_read",
+  "why": "Crucial deep-dive into LLM evals and failure modes in popular agent benchmarks, highly relevant for senior ML engineering and tech threads.",
+  "points": [
+   "Uncovers severe grading bugs across DeepSWE, OSWorld, and RTEB, including graders overwriting agent code, incorrect answer keys, and broken prompts.",
+   "Highlights how prompt leakage or unstated requirements swung benchmark scores massively (e.g., Terminal-Bench from 63% to 89%).",
+   "Argues that industry benchmark aggregations are deeply flawed and engineers must inspect trace-level executions rather than trust published leaderboards."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "6f878a2664d13717": {
+  "feed": "YC Hacker News",
+  "title": "Ask HN: Should HN have its own /meet page?",
+  "link": "https://news.ycombinator.com/item?id=50950472",
+  "date": "2026-12-18",
+  "tier": "low_priority",
+  "why": "Meta-discussion about Hacker News social features with no engineering value.",
+  "points": [
+   "Community discussion on whether Hacker News should natively support an in-person meetup directory."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
  }
 }
