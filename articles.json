@@ -117188,5 +117188,293 @@
   ],
   "published_on": "2026-12-18",
   "reject_reason": "off_topic"
+ },
+ "5b08f1191efa716f": {
+  "feed": "YC Hacker News",
+  "title": "Anna's Archive Torrent Swarm Triage",
+  "link": "https://project-elyx.github.io/ATor/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "ATor — Torrent Swarm Triage ☠ Torrent Swarm Triage Live health dashboard for Anna's Archive torrent swarm. Last Scrape: loading… ago · — torrents Torrents — Total — Dead — Critical — Endangered — Healthy Terabytes — Total — Dead — Critical — Endangered — Healthy How to help save the archive Find a torrent below marked dead or critical that fits your available disk space Click copy to grab its magnet link Paste the magnet link into your torrent client (qBittorrent, Transmission, Deluge, etc.) Keep seeding."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "bd91b46a2a118e79": {
+  "feed": "Technica",
+  "title": "Foxfire is the key to this wooden necklace's green glow",
+  "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Aristotle recorded the earliest known observation of the foxfire phenomenon—the bioluminescent glow produced by certain species of fungi glomming onto decaying wood—around 382 BCE, referring to a light that was cold to the touch. Swiss scientists have developed a special biohybrid glowing wood that exploits the foxfire effect, even fashioning a simple necklace out of the wood, according to a new paper published in the journal Matter & Light."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "7ce5239169bd4195": {
+  "feed": "Google Research",
+  "title": "Mathematical proof discovery with Gemini",
+  "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Mathematical proof discovery with Gemini Skip to main content Explore our many areas of focus Explore all research areas Applied AI & sciences AI for Education Earth AI Health AI Science AI Sustainability & crisis resilience Foundational ML & algorithms Algorithms & theory Information retrieval Machine intelligence Machine perception Natural language processing People, systems & quantum AI Human-computer interaction and visualization Networking Quantum AI Responsible AI Anti abuse Software engineering Software systems Learn More Publications Projects Building a collaborative ecosystem Datasets Access high-quality datasets to accelerate your research."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "d0e0c3863b688bce": {
+  "feed": "Google DeepMind",
+  "title": "Introducing Gemini Helium",
+  "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Gemini Helium: fast AI for high-volume workloads Skip to main content Introducing Gemini Helium Innovation & AI Products & platforms Company news Feed Newsletter Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Back Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Back Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Innovation & AI Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Products & platforms Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Company news Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed Introducing Gemini Helium Share x.com Facebook LinkedIn Mail Copy link [] Preferences Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) Malaysia (English) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) Dark mode Links Images RSS feed x.com Facebook LinkedIn Mail Copy link Newsletter Breadcrumb Home Innovation & AI Models & research Gemini Models Introducing Gemini Helium Dec 18, 2026 | x.com Facebook LinkedIn Mail Copy link Bringing best-in-class intelligence with speed and efficiency for high volume workflows Koray Kavukcuoglu SVP, Google DeepMind and Chief AI Architect, Google Share x.com Facebook LinkedIn Mail Copy link Read AI-generated summary We're introducing Gemini Helium, our newest model built for speed, efficiency, and high-volume tasks."
+  ],
+  "published_on": "2026-12-08"
+ },
+ "16ea74b3004cdf1f": {
+  "feed": "Apple ML Research",
+  "title": "Scaling Laws for Speech-Only Language Models",
+  "link": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision. Yet when one next-token objective must jointly model multiple scales of abstraction, from local acoustics to global linguistic structure, it remains unclear how spoken LMs scale with compute or compare with text LMs."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "7937d54a3be5daec": {
+  "feed": "OpenAI News",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "link": "https://openai.com/index/human-oversight-of-ai-research",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Staying in the loop: Measuring human oversight of agent-mediated AI research | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 18, 2026 Research Publication Safety and Alignment Staying in the loop: Measuring human oversight of agent-mediated AI research Share From tasks to decisions From tasks to decisions Measures of human oversight and understanding Oversight of agent-driven decisions Understanding of systems A qualitative study of consequential decision-making Conclusion We believe that people must remain in control of the future ⁠ —including the future of AI development."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "b884073529502e29": {
+  "feed": "Together AI",
+  "title": "Multi-cluster is where you start, not where you end up",
+  "link": "https://www.together.ai/blog/multi-cluster-fine-tuning",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Multi-cluster is where you start, not where you end up Webflow Analyze/Optimize tracking bridge --> Introducing Polymorphic Inference → Inference Serverless Inference High-performance inference as APIs Batch Inference Inference for batch workloads Provisioned Throughput Token-based capacity with SLAs Dedicated Model Inference Inference on custom hardware Dedicated Container Inference Inference for custom models Together Link Run open models in your harness New Polymorphic Inference Inference that gets better over time Explore Top Open-Source Models Chat Image Code Vision Video Show all Compute Accelerated Compute GPU Clusters Reliable GPU clusters at scale Developer Environments Sandbox Build development environments for AI Storage Managed Storage Store model weights & data securely GB300 GB200 B300 B200 H200 H100 Model Shaping Post-Training Define your own RL and SFT loop Fine-Tuning Launch managed SFT and DPO jobs kimi K2.7 Code Gemma 4 31B-it FP8 GLM 5.1 FP4 gpt-oss-120b Qwen3.5 397B A17b Llama 4 Maverick Model library Fine-tune top open-source models Research Research Systems research for production AI Research blog All our research publications Featured publications FlashAttention ATLAS Kernel Collection ThunderKittens DSGym Show all Developers Documentation Technical docs for Together AI Blog Our latest news & blog posts Demos Our open-source demo apps Cookbooks Practical implementation guides Open-source AI Build better with open models Together Link Run open models in your harness Events Explore our events calendar Model Library Playground Together Chat Which LLM to use Open-source ROI calculator Customers Pricing Serverless Inference High-performance inference as APIs Batch Inference Inference for batch workloads Provisioned Throughput Token-based capacity with SLAs Dedicated Model Inference Inference on custom hardware Dedicated Container Inference Inference for custom models Together Link Run open models in your harness New Polymorphic Inference Inference that gets better over time Explore Top Open-Source Models Chat Image Code Vision Video Show all Accelerated Compute GPU Clusters Reliable GPU clusters at scale Developer Environments Sandbox Build development environments for AI Storage Managed Storage Store model weights & data securely GB300 GB200 B300 B200 H200 H100 Post-Training Define your own RL and SFT loop Fine-Tuning Launch managed SFT and DPO jobs kimi K2.7 Code Gemma 4 31B-it FP8 GLM 5.1 FP4 gpt-oss-120b Qwen3.5 397B A17b Llama 4 Maverick Model library Fine-tune top open-source models Research Systems research for production AI Research blog All our research publications Featured publications FlashAttention ATLAS Kernel Collection ThunderKittens DSGym Show all Documentation Technical docs for Together AI Blog Our latest news & blog posts Demos Our open-source demo apps Cookbooks Practical implementation guides Open-source AI Build better with open models Together Link Run open models in your harness Events Explore our events calendar Model Library Playground Together Chat Which LLM to use Open-source ROI calculator Contact sales Contact sales Sign in All blog posts Model Shaping Published 12/18/2026 Multi-cluster is where you start, not where you end up You can own a thousand GPUs and still be unable to run a job that needs sixteen nodes."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "632eb9575a93c468": {
+  "feed": "MIT News (AI)",
+  "title": "Concerto Biosciences is tapping into the power of microbial communities",
+  "link": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "To study the function of microbes, scientists often isolate them in a lab and see how they behave under different conditions. But microbes rarely exist in isolation in nature. A single droplet of ocean water or a swab from your skin will produce hundreds to thousands of different microbial strains, which act differently in a community than they do alone."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "820558e3e4a0606f": {
+  "feed": "Cloudflare Blog",
+  "title": "Observing BGP during an RPKI outage",
+  "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "This article, co-authored by Cloudflare Senior Principal Network Engineer Bryton Herdes and Ties de Kock of RIPE NCC, was originally published on the website of RIPE Labs, a publication and experimentation platform created by the RIPE NCC (Réseaux IP Européens Network Coordination Centre). On November 18, 2026, something went wrong with the renewal of the RIPE Network Coordination Centre (NCC)’s Resource Public Key Infrastructure (RPKI) trust anchor (TA) certificate."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "d6a0696103e1cf80": {
+  "feed": "ClickHouse",
+  "title": "Building headless AI SRE agents with ClickStack MCP API keys",
+  "link": "https://clickhouse.com/blog/building-headless-ai-sre-agents-with-clickstack-mcp-api-keys",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> Building headless AI SRE agents with ClickStack MCP API keys | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "f9ab584189077b7d": {
+  "feed": "GitHub Engineering",
+  "title": "Adding custom CodeQL queries to Code Scanning",
+  "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning . In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be beneficial to set up custom CodeQL queries. CodeQL finds vulnerabilities by taking the source code of a project, parsing that code into a database of facts about your source code—a CodeQL database—and then running specialized CodeQL queries which spot vulnerable patterns in the code."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "78da77ddbc9939d9": {
+  "feed": "NVIDIA Technical Blog",
+  "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+  "link": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on... An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on how the engine integrates with the software that routes requests and delivers responses."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "51ee449fa4ffd42f": {
+  "feed": "YC Hacker News",
+  "title": "M 7.1 – East of Hokkaido, Japan",
+  "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2026-12-18"
+ },
+ "9e2add8012de2a90": {
+  "feed": "Technica",
+  "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+  "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The Trump administration appears close to unmasking dozens, if not hundreds, of anonymous ICE critics online, the American Civil Liberties Union warned Thursday. In November, four social media users filed a proposed class action , alleging that Trump-appointed officials at the Department of Justice and Department of Homeland Security were abusing grand jury subpoenas to retaliate against ICE protestors."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "b14cd55ce9234312": {
+  "feed": "Google Research",
+  "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+  "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Beyond the bottleneck: Rapid AI prototyping with Model Specializer Skip to main content Explore our many areas of focus Explore all research areas Applied AI & sciences AI for Education Earth AI Health AI Science AI Sustainability & crisis resilience Foundational ML & algorithms Algorithms & theory Information retrieval Machine intelligence Machine perception Natural language processing People, systems & quantum AI Human-computer interaction and visualization Networking Quantum AI Responsible AI Anti abuse Software engineering Software systems Learn More Publications Projects Building a collaborative ecosystem Datasets Access high-quality datasets to accelerate your research."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "d7e1ba763c15f50e": {
+  "feed": "OpenAI News",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "link": "https://openai.com/index/how-we-built-intelligent-ui",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How we built Intelligent UI in ChatGPT | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI Show structure Replay build Model output stage Response source 03 blocks Markdown # How we built JavaScript const [ui, build] = useState() JSX <Heading state={ui} /> section.hero h1 · streamed text stack · gap 24 December 18, 2026 Engineering How we built b u i l t verb → interface Intelligent UI in ChatGPT Our new response system equips ChatGPT with richer visual communication formats to build the right interface for each answer."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "d838727752078cf2": {
+  "feed": "YC Hacker News",
+  "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+  "link": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Persoonsgegevens van 600.000 Belgen gestolen bij cyberaanval op FOD Financiën | VRT NWS Nieuws Naar hoofdinhoud Hoofdpunten VRT NWS Hoofdpunten VRT NWS Waar ben je naar op zoek? Stel je vraag Instellingen Hoofdpunten Recent De Warmste Week Regio Thema's NWS kort Kijk Luister Puzzels Taal Nederlands NL De getroffen personen zullen individueel op de hoogte worden gebracht."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "964c096dc9832df6": {
+  "feed": "Technica",
+  "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+  "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Underwater drone swarms capable of mimicking dolphin communication could begin patrolling subsea cables near Europe in 2027 while keeping an eye out for lurking military submarines and explosive naval mines. The Greyshark autonomous underwater vehicle , designed for stealthy surveillance missions, was developed by Euroatlas, a Bremen-based defense technology company in Germany, in partnership with the Berlin-based company EvoLogics ."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "3aeade938fbaf241": {
+  "feed": "OpenAI News",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "link": "https://openai.com/index/introducing-gpt-live-1-2",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Introducing GPT-Live-1.2 with full-duplex video | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 18, 2026 Release Product Introducing GPT‑Live‑1.2 with full-duplex video A new voice model that can listen, speak, and see—all at the same time Share Native full-duplex video Native full-duplex video Improved intelligence and naturalness Evaluations Show ChatGPT what you see Build audio-visual agents with the OpenAI API Building on our commitment to empower everyone Safety Availability & limitations We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "f6a07373e18d2f1f": {
+  "feed": "YC Hacker News",
+  "title": "GPT‑Live‑1.2 with full-duplex video",
+  "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Introducing GPT-Live-1.2 with full-duplex video | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 18, 2026 Release Product Introducing GPT‑Live‑1.2 with full-duplex video A new voice model that can listen, speak, and see—all at the same time Share Native full-duplex video Native full-duplex video Improved intelligence and naturalness Evaluations Show ChatGPT what you see Build audio-visual agents with the OpenAI API Building on our commitment to empower everyone Safety Availability & limitations We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "e38a815c5bdde1dc": {
+  "feed": "Technica",
+  "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+  "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "If you've been too busy to join this year's Ars Technica Charity Drive sweepstakes , don't worry. You still have time to donate to a good cause and get a chance to win your share of nearly $4,000 worth of swag (no purchase necessary to win). In the first few days of this year's drive, over 100 readers have contributed over $14,000 to either the Electronic Frontier Foundation or Child's Play as part of the charity drive (the EFF has a roughly 60/40 donation lead at the moment)."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "73dd2a7b8870ab58": {
+  "feed": "OpenAI News",
+  "title": "Market beyond your means",
+  "link": "https://openai.com/index/market-beyond-your-means",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Market beyond your means | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 18, 2026 Product Market beyond your means ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "f51189499a1d39e1": {
+  "feed": "YC Hacker News",
+  "title": "Contabo got pwned. How bad is it? They'd like to know too",
+  "link": "https://chalmovsky.com/posts/contabo",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Contabo got pwned. How bad is it? They'd like to know too Contabo got pwned. How bad is it? They'd like to know too 2026-12-18 Contabo is a small indie hosting company from Munich, with only 450,000 servers on four continents. In 2022, a majority of it was bought by KKR , a small indie private equity firm with only hundreds of billions of dollars. So let's not be too hard on them."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "e54c613aa544f195": {
+  "feed": "Technica",
+  "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+  "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them."
+  ],
+  "published_on": "2026-12-18"
  }
 }
