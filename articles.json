@@ -117476,5 +117476,293 @@
    "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them."
   ],
   "published_on": "2026-12-18"
+ },
+ "1e81f7a864f175c4": {
+  "feed": "YC Hacker News",
+  "title": "Expanding our safeguards on AI research",
+  "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "date": "2026-12-19",
+  "tier": "must_read",
+  "why": "A critical strategic policy shift from Anthropic directly impacting LLM training workflows by blocking Claude from pretraining research assistance.",
+  "points": [
+   "Anthropic will block Claude from assisting with pretraining research starting with the next Opus model.",
+   "Model training algorithms are actively modified to cap capability improvements in LLM R&D to slow down 'compute multipliers'.",
+   "Coding on non-LLM machine learning (fraud, recommendation systems, finance) remains unblocked."
+  ],
+  "published_on": "2026-12-19"
+ },
+ "6a4469b64a5fb136": {
+  "feed": "Technica",
+  "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+  "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Scientific discovery in polymer chemistry and carbon capture, unrelated to ML engineering.",
+  "points": [
+   "Chemists developed supramolecular plastics formed via salt bridges from ambient CO2 without catalysts or heat."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "7adb1b2fe86a9e2e": {
+  "feed": "Google Research",
+  "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+  "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Policy analysis regarding European search privacy mandates without ML systems or technical infrastructure content.",
+  "points": [
+   "Google evaluates user privacy risks under European search query data sharing regulations."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "82e2ef08ecd121b5": {
+  "feed": "OpenAI News",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Non-technical marketing case study about a wealth management firm using ChatGPT and Codex.",
+  "points": [
+   "Small financial advisory firm uses OpenAI tools to automate paperwork and interview guides."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "marketing"
+ },
+ "5ed14987e24ae19e": {
+  "feed": "Simon Willison",
+  "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+  "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Announcement of lightweight UI plugins for importing public data into Datasette.",
+  "points": [
+   "Introduces two Datasette Advent plugins for importing tabular data from Socrata open data portals."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "shallow"
+ },
+ "2573d7ef144e3e1f": {
+  "feed": "Modal Blog",
+  "title": "The Best Defense is a Good Offense: Red Teaming Modal with AI Agents",
+  "link": "https://modal.com/blog/the-best-defense-is-a-good-offense-red-teaming-modal-with-ai-agents",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "Valuable engineering write-up from Modal detailing how they run autonomous agent harnesses in isolated sandboxes to red-team cloud infrastructure.",
+  "points": [
+   "Modal built an automated agent pipeline running in sandboxes nightly to hunt for CVEs and validate exploits, cutting verification time from days to hours.",
+   "Combines LLM code exploration with execution feedback in isolated runtime environments to detect chained vulnerabilities."
+  ],
+  "published_on": "2026-12-11"
+ },
+ "046d01c054b86618": {
+  "feed": "Stripe Blog",
+  "title": "Store and protect payment credentials with Stripe Vault",
+  "link": "https://stripe.com/blog/introducing-stripe-vault",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Commercial product marketing announcement for Stripe's credential vault.",
+  "points": [
+   "Stripe launches Vault to store and tokenize payment credentials across processors."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "marketing"
+ },
+ "1b9b24912020f97a": {
+  "feed": "Prime Intellect",
+  "title": "INTELLECT-4",
+  "link": "https://www.primeintellect.ai/blog/intellect-4",
+  "date": "2026-12-19",
+  "tier": "must_read",
+  "why": "Directly hits priority 1 with an open-source MoE release, technical report, and an end-to-end post-training RL stack.",
+  "points": [
+   "INTELLECT-4 is a 284B total / 13B active MoE recursive language model with a 1M token context window derived from DeepSeek-V4-Flash.",
+   "Trained end-to-end with supervised fine-tuning, asynchronous reinforcement learning, and persistent-kernel Python tool execution.",
+   "Open-sourced model weights alongside its post-training software stack including prime-rl and verifiers."
+  ]
+ },
+ "4cb2c144b712f903": {
+  "feed": "YC Hacker News",
+  "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+  "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Consumer gaming and graphics driver benchmark on Apple Silicon hardware.",
+  "points": [
+   "Benchmarks Cyberpunk 2077 on M5 Max under Linux vs. macOS Metal, reaching 70 FPS at 1600p."
+  ],
+  "published_on": "2026-12-19",
+  "reject_reason": "off_topic"
+ },
+ "c4eafe5620a7d392": {
+  "feed": "Technica",
+  "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+  "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Legal dispute over enterprise data center custody following vendor bankruptcy.",
+  "points": [
+   "A broadcast affiliate sued to recover 50TB of archival data after its cloud storage vendor became defunct."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "d0c14dbf5a76a849": {
+  "feed": "OpenAI News",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "link": "https://openai.com/business/customer-stories/qodo",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Promotional customer story highlighting token savings for a code review vendor using OpenAI APIs.",
+  "points": [
+   "Qodo reports 50% fewer tokens and 1.5x faster reviews when migrating to newer OpenAI models."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "marketing"
+ },
+ "7331f45a06e52fc7": {
+  "feed": "Simon Willison",
+  "title": "datasette-import-from-url 0.1a1",
+  "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Minor release announcement for a Datasette URL import plugin.",
+  "points": [
+   "Published datasette-import-from-url version 0.1a1."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "shallow"
+ },
+ "c0c7f0abf1ca077f": {
+  "feed": "YC Hacker News",
+  "title": "Muse Glimmer 1.5",
+  "link": "https://dev.meta.ai/models/muse-glimmer",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "Release of a 30B dense local open-weight model with explicit cookbooks for vLLM, llama.cpp, and ExecuTorch inference.",
+  "points": [
+   "Muse Glimmer 1.5 is an Apache 2.0 30B dense multimodal agent model capable of running on single consumer GPUs or Macs.",
+   "Achieves 74.1 on DeepSWE v1.1 and includes deployment recipes for speculative decoding and vLLM."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "153fb1ae792cb662": {
+  "feed": "Technica",
+  "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+  "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Mainstream legal news covering a consumer wrongful action lawsuit against Google.",
+  "points": [
+   "A lawsuit claims Gemini contributed to a teenager running away from home."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "d89c0cd582d77935": {
+  "feed": "OpenAI News",
+  "title": "From better models to faster inference with Etched",
+  "link": "https://openai.com/index/faster-inference-with-etched",
+  "date": "2026-12-19",
+  "tier": "must_read",
+  "why": "Exceptional deep dive into AI-driven GPU/ASIC kernel optimization, Gated MLA architectures, and hardware roofline performance engineering.",
+  "points": [
+   "Models autonomously authored and tuned a Kimi-K3 Gated MLA kernel from raw architectural specs to 97% of hardware roofline in 28 hours.",
+   "Improved prefill throughput by 14.2% on engineer-optimized Kimi K3 kernels while preserving numerical fidelity (>0.999 cosine similarity).",
+   "Achieved up to 116% decode performance gains for DeepSeek-V3.1 671B at batch concurrency 256 on custom Etched hardware."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "24330fc6bbb87644": {
+  "feed": "Simon Willison",
+  "title": "datasette-open-data-search 0.1a0",
+  "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Alpha release note for an open data discovery plugin.",
+  "points": [
+   "Published datasette-open-data-search version 0.1a0."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "shallow"
+ },
+ "a123c3cfef3407c9": {
+  "feed": "YC Hacker News",
+  "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+  "link": "https://opendingo.com/research/2026-11-popular-websites",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Web security and GDPR cookie compliance empirical study.",
+  "points": [
+   "Study finds 42% of 9,260 analyzed EU websites continue loading tracking scripts after users click 'Reject all'."
+  ],
+  "published_on": "2026-12-19",
+  "reject_reason": "off_topic"
+ },
+ "1292f17b6fc78a65": {
+  "feed": "Technica",
+  "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+  "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Aerospace launch pad propellant testing report.",
+  "points": [
+   "SpaceX conducts cryogenic propellant loading tests for Starship at Kennedy Space Center Pad 39A."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "7654c1a5d078a4f3": {
+  "feed": "Simon Willison",
+  "title": "ijson-pyodide 3.6.0.post1",
+  "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Packaging shim for compiling a Python streaming JSON parser to Pyodide/Wasm.",
+  "points": [
+   "Published temporary Pyodide wheel for ijson streaming parser."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "shallow"
+ },
+ "550f5b152a1e19b5": {
+  "feed": "YC Hacker News",
+  "title": "Ask HN: How can one help improve open models?",
+  "link": "https://news.ycombinator.com/item?id=50960937",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "Insightful discussion on practical post-training, data curation, and synthetic fine-tuning strategies for open-source LLMs.",
+  "points": [
+   "Engineers discuss actionable ways individuals can contribute to open weights via PEFT post-training, synthetic dataset curation, and Allen AI methodologies.",
+   "Debates API terms-of-service and telemetry data donation to open models like DeepSeek in light of frontier pretraining restrictions."
+  ],
+  "published_on": "2026-12-19"
+ },
+ "89e6da27de6d7eae": {
+  "feed": "Technica",
+  "title": "State Department takes systems offline amid cybersecurity investigation",
+  "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "General cybersecurity incident news regarding US government IT systems.",
+  "points": [
+   "US State Department temporarily took internal networks offline during an ongoing cyber investigation."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "df503fdbfb19a8db": {
+  "feed": "Simon Willison",
+  "title": "datasette-unsafe-root-for-all 0.1a0",
+  "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "Trivial five-line mock auth plugin for local development.",
+  "points": [
+   "Plugin hardcodes root actor authentication for local Datasette test instances."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "shallow"
  }
 }
