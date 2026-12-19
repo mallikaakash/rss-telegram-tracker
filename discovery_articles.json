@@ -9860,5 +9860,103 @@
    "Eliminates the 2.1x slowdown of gather-replicate baselines, matching or exceeding FSDP2+AdamW training throughput on 256 H100s."
   ],
   "published_on": "2026-11-04"
+ },
+ "50c7391219c3c0af": {
+  "url": "https://turingwire.com/research/muongs-pretraining-llms-with-relaxed-weight-norm-control/",
+  "title": "MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control — Turing Wire",
+  "domain": "turingwire.com",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-19",
+  "tier": "skip",
+  "why": "This is an automated, surface-level summary of an arXiv paper with missing quantitative details rather than an in-depth analysis.",
+  "points": [],
+  "published_on": "2026-10-27",
+  "reject_reason": "shallow"
+ },
+ "46461434411fb68e": {
+  "url": "https://twist-shan.github.io/posts/2026/12/pre-training/",
+  "title": "LLM Pre-training: From Data Curation to Mid-Training and Beyond — Liang (Twist) Shan",
+  "domain": "twist-shan.github.io",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-19",
+  "tier": "hidden_gem",
+  "why": "An exceptionally detailed, hands-on practitioner guide dissecting the subtle mechanics of large-scale pre-training data mixtures and training dynamics.",
+  "points": [
+   "Highlights how document ratios diverge from prediction target ratios: code can make up 50% of raw documents in a batch but only 10% of prediction tokens.",
+   "Deconstructs NVIDIA's Nemotron 3 Nano schedule, showing that shifting data mixtures late (at 23.5T of 25T tokens) leaves 89% of math tokens already ingested earlier in training.",
+   "Emphasizes measuring data mix interventions on both base and post-trained checkpoints to verify whether gains survive the downstream alignment recipe."
+  ],
+  "published_on": "2026-12-12"
+ },
+ "06ad0f02a7e73b24": {
+  "url": "https://arxiv.org/abs/2611.07639",
+  "title": "[2611.07639] Measuring the Marginal Value of Verifier-Based RL Beyond Supervised Fine-Tuning",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-19",
+  "tier": "hidden_gem",
+  "why": "A rigorous, pre-registered empirical paper with a counterintuitive finding questioning the prevailing orthodoxy around RLVR gains over SFT.",
+  "points": [
+   "Finds that 1,200 supervised demonstrations nearly solve the benchmark (0.785 score), while 60 steps of GRPO yield zero statistically significant in-distribution improvement (+0.22 points, 95% CI [-0.06, +0.51]).",
+   "Demonstrates that verifier-based RL only provides modest gains under out-of-distribution shift (+0.33 points), because residual errors post-SFT are systematic and leave little intra-group variance for GRPO.",
+   "The entire rigorous benchmark and study was conducted and reproduced on a modest $8.69 compute budget."
+  ],
+  "published_on": "2026-11-05"
+ },
+ "6409c8d79706f875": {
+  "url": "https://abrarakhunji.com/blog/kv4-hopper-4bit-kv-cache-decoding-cuda-kernels/",
+  "title": "kv4-hopper: Why 4-Bit KV Caches Stall on Hopper GPUs, and How Register-Direct WGMMA Fixes Them | Abrar Akhunji",
+  "domain": "abrarakhunji.com",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-19",
+  "tier": "solid_find",
+  "why": "A deep hardware-level explainer of GPU memory architecture and custom CUDA kernel optimization for 4-bit KV caches on Hopper.",
+  "points": [
+   "Explains why naive 4-bit KV decodes drop Hopper (H200) memory throughput to 10-20%: lacking native FP4 silicon, manual unpack instructions choke thread issue pipelines.",
+   "Shows how TMA warp specialization paired with operand-swapped, register-direct WGMMA restores memory throughput back to 67-75%."
+  ],
+  "published_on": "2026-11-27"
+ },
+ "5b4870997c7f8884": {
+  "url": "https://bayesiansapien.github.io/cere-bro/inference-efficiency/2026-12-03-fast-4bit-kv-hopper/",
+  "title": "Fast 4-bit KV-cache decoding on Hopper GPUs without FP4 hardware — cere-bro",
+  "domain": "bayesiansapien.github.io",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-19",
+  "tier": "solid_find",
+  "why": "Dense, technical notebook dissecting the instruction issue bottleneck and exact numerical recipes required to make 4-bit KV cache work on Hopper.",
+  "points": [
+   "Identifies that H200 is bound by an issue budget of ~7 thread instructions per loaded byte; existing 4-bit kernels exceeded this budget by 2-6x by serializing unpack and compute.",
+   "Details the numerical stabilization stack needed to prevent degradation: K mean subtraction, K rotation (outlier flattening), BF16 attention sinks, and preserving layer 0 in BF16.",
+   "Delivers 1.12-1.64x decode speedup over FlashInfer FP8 in vLLM at batch size 8+ with a 1.63x KV token capacity expansion."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "9f4282259d05dacd": {
+  "url": "https://arxiv.org/html/2612.15224",
+  "title": "1Key performance. (a) End-to-end training throughput on Nex N3-266B (8K context) across 256–1,024 GPUs, achieving 2.13–2.14 × speedup over TorchTitan and 2.58–2.64 × over Megatron-LM. (b–c) Aggregate cluster throughput (total tokens/s, log scale) of DModel from 256 to 1,024 GPUs under weak and strong scaling across Nex N3-266B, Nex N2.6, and GLM-5.3, reaching up to 2.96M tokens/s with 96.5–99.4% weak and 94.0–96.3% strong scaling efficiency.",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-19",
+  "tier": "solid_find",
+  "why": "A solid systems paper detailing communication-computation overlap schedules for hybrid-parallel training across 1,024 GPUs.",
+  "points": [
+   "Introduces DModel to address communication pipeline stalls in FSDP and context parallelism across large-scale clusters.",
+   "Achieves 2.13-2.14x speedup over TorchTitan and 2.58-2.64x over Megatron-LM on a 266B model across 256 to 1,024 GPUs.",
+   "Demonstrates 96.5-99.4% weak scaling efficiency and aggregate throughput reaching 2.96M tokens/s."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "5e4ca6854beb3b96": {
+  "url": "https://pkg.go.dev/github.com/kvcache-ai/mooncake",
+  "title": "mooncake module - github.com/kvcache-ai/mooncake - Go Packages",
+  "domain": "pkg.go.dev",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-19",
+  "tier": "skip",
+  "why": "This is a package registry page displaying raw repository badges and high-level README text without technical depth.",
+  "points": [],
+  "published_on": "2026-11-03",
+  "reject_reason": "shallow"
  }
 }
