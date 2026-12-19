@@ -117922,5 +117922,84 @@
   ],
   "published_on": "2026-12-18",
   "reject_reason": "off_topic"
+ },
+ "d608a5b0482f64b6": {
+  "feed": "YC Hacker News",
+  "title": "Mitnc – MIT for everyone except Anthropic license",
+  "link": "https://github.com/the-shop/mitnc",
+  "date": "2026-12-19",
+  "tier": "worth_a_skim",
+  "why": "Captures the open-source community's immediate retaliatory licensing backlash against Anthropic's pretraining research restrictions.",
+  "points": [
+   "Introduces the MITNC-1.0 license, providing permissive MIT terms to all entities while explicitly barring Anthropic.",
+   "Directly responds to Anthropic's policy blocking users from leveraging future Opus models for LLM pretraining and architecture R&D."
+  ],
+  "published_on": "2026-12-19"
+ },
+ "33e277dfbecce901": {
+  "feed": "Interconnects (Nathan Lambert)",
+  "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+  "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+  "date": "2026-12-19",
+  "tier": "must_read",
+  "why": "A crucial critique of Anthropic's strategic decision to kneecap public model assistance for LLM pretraining and architectural research.",
+  "points": [
+   "Anthropic plans to actively block Claude from aiding LLM pretraining research (data curation, tokenizers, architectures) starting with its next Opus model.",
+   "Nathan Lambert argues that gatekeeping AI research capabilities stifles open science, slows safety diffusion, and centralizes control.",
+   "Signals a major frontier-lab shift toward deliberately degrading models for automated AI R&D while leaving other enterprise domains unaffected."
+  ],
+  "published_on": "2026-12-19"
+ },
+ "5e82c789627e0734": {
+  "feed": "YC Hacker News",
+  "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+  "link": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "A local human interest story about pet turtles with no ML or engineering relevance.",
+  "points": [
+   "Relates a 51-year story of an Upper West Side resident caring for two rescued pet turtles."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
+ },
+ "c8674f293dc35d69": {
+  "feed": "YC Hacker News",
+  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+  "link": "https://twitter.com/mark_k/status/2134189805395120497",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "An unrendered tweet stub that failed to capture any text content.",
+  "points": [
+   "Page contains only an X JavaScript-disabled placeholder."
+  ],
+  "published_on": "2026-12-19",
+  "reject_reason": "shallow"
+ },
+ "9fecbf61a961ebb5": {
+  "feed": "YC Hacker News",
+  "title": "Low Tech Webring Directory",
+  "link": "https://emreed.net/LowTech_Directory",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "A directory of personal Web 1.0 homepages with no technical or ML value.",
+  "points": [
+   "Lists retired webring members focused on low-tech personal sites and indie art games."
+  ],
+  "published_on": "2026-12-19",
+  "reject_reason": "off_topic"
+ },
+ "87c17ee81ac27b28": {
+  "feed": "YC Hacker News",
+  "title": "The Wastefulness of Tech",
+  "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+  "date": "2026-12-19",
+  "tier": "low_priority",
+  "why": "A casual personal essay about consumer electronics and keeping an old iPhone.",
+  "points": [
+   "Author reflects on modern consumer wastefulness while continuing to use an iPhone 8."
+  ],
+  "published_on": "2026-12-19",
+  "reject_reason": "off_topic"
  }
 }
