@@ -118001,5 +118001,111 @@
   ],
   "published_on": "2026-12-19",
   "reject_reason": "off_topic"
+ },
+ "63cf05c9cb3f9b48": {
+  "feed": "YC Hacker News",
+  "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+  "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+  "date": "2026-12-20",
+  "tier": "low_priority",
+  "why": "This is a promotional pricing page for a third-party inference provider rather than an architectural or engineering breakdown.",
+  "points": [
+   "Compute Cheap claims 812 tok/s on abliterated DeepSeek V4.1 Flash at $0.0938 input and $0.375 output per million tokens."
+  ],
+  "published_on": "2026-12-20",
+  "reject_reason": "marketing"
+ },
+ "4f524aab29b90f00": {
+  "feed": "Technica",
+  "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+  "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+  "date": "2026-12-20",
+  "tier": "low_priority",
+  "why": "This is a movie review and completely unrelated to engineering, ML, or systems infrastructure.",
+  "points": [
+   "Review of Denis Villeneuve's sci-fi film adaptation of Dune: Messiah."
+  ],
+  "published_on": "2026-12-19",
+  "reject_reason": "off_topic"
+ },
+ "0aef20c228a3368a": {
+  "feed": "Simon Willison",
+  "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+  "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+  "date": "2026-12-20",
+  "tier": "low_priority",
+  "why": "It is an extremely brief link post without substantive technical depth on backend architecture or ML infrastructure.",
+  "points": [
+   "Datasette's advent calendar and transcript pages use the 'Baked Data' pattern alongside MacWhisper and Claude Code."
+  ],
+  "published_on": "2026-12-19",
+  "reject_reason": "shallow"
+ },
+ "dbac23fc743de97b": {
+  "feed": "YC Hacker News",
+  "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+  "link": "https://news.ycombinator.com/item?id=50968353",
+  "date": "2026-12-20",
+  "tier": "low_priority",
+  "why": "This is an anecdotal Hacker News user complaint thread about Anthropic safety guardrails rather than a technical analysis.",
+  "points": [
+   "Users report Opus 5.5 aggressively refusing benign bioinformatics code due to biosafety filters."
+  ],
+  "published_on": "2026-12-19",
+  "reject_reason": "shallow"
+ },
+ "bbc5bb7a87e2b81a": {
+  "feed": "Simon Willison",
+  "title": "Quoting Maciej Cegłowski",
+  "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+  "date": "2026-12-20",
+  "tier": "low_priority",
+  "why": "This is a two-sentence pull quote about perceptions of AI coding assistants without technical insight.",
+  "points": [
+   "Highlights the cultural divide between coders viewing LLMs as transformative tools and non-technical observers viewing them as overhyped."
+  ],
+  "published_on": "2026-12-19",
+  "reject_reason": "shallow"
+ },
+ "53b2031ed3417b77": {
+  "feed": "YC Hacker News",
+  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+  "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+  "date": "2026-12-20",
+  "tier": "low_priority",
+  "why": "This is pure academic number theory with no relevance to ML systems or backend infrastructure.",
+  "points": [
+   "HN discussion on the Birch and Swinnerton-Dyer conjecture in pure mathematics."
+  ],
+  "published_on": "2026-12-20",
+  "reject_reason": "off_topic"
+ },
+ "7bbd39d1de256f50": {
+  "feed": "YC Hacker News",
+  "title": "Don't pay Claude API rates",
+  "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "date": "2026-12-20",
+  "tier": "worth_a_skim",
+  "why": "Offers a pragmatic cost-intelligence evaluation useful for backend engineers making LLM API routing and procurement decisions.",
+  "points": [
+   "Plots the Artificial Analysis Intelligence Index on a linear task-cost scale rather than logarithmic, demonstrating Anthropic models fall off the Pareto frontier.",
+   "Argues that except for Claude Fable 5.2 holding the absolute top intelligence score, competitor models offer drastically superior intelligence per dollar.",
+   "Recommends viewing LLM providers on a contract/subscription level rather than treating Anthropic as a default platform."
+  ],
+  "published_on": "2026-12-19"
+ },
+ "21c74e1c7af306cf": {
+  "feed": "YC Hacker News",
+  "title": "AMD's Venice SoC: Navigating the Data Canals",
+  "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+  "date": "2026-12-20",
+  "tier": "must_read",
+  "why": "An outstanding microarchitectural deep-dive into server CPU memory interconnects and bandwidth bottlenecks critical for high-performance ML/backend infra.",
+  "points": [
+   "AMD's Venice platform hits 1.64 TB/s theoretical memory bandwidth via 16-channel MRDIMM-12800, 2.67x Turin DDR5-6400.",
+   "Venice splits into two IO dies (handling ~800 GB/s each), where NPS1 interleaving adds 17-18 ns latency over the 400 GB/s bidirectional die-to-die interconnect.",
+   "The 12-core Zen 6 CCDs (9996) reach 1.42 TB/s read bandwidth (86% theoretical), whereas the 32-core Zen 6c CCDs (9686F) bottleneck on CCD-to-IOD links before saturating DRAM."
+  ],
+  "published_on": "2026-12-20"
  }
 }
