@@ -9958,5 +9958,32 @@
   "points": [],
   "published_on": "2026-11-03",
   "reject_reason": "shallow"
+ },
+ "591e664405d0a75e": {
+  "url": "https://blomega.com/research/opus-optimizer-induced-data-selection-llm-pretraining-2026/",
+  "title": "OPUS Picks LLM Pretraining Data by Its Effect on the Optimizer's Update, Adds 4.7% Compute, Beats a 2x Random Token Budget | BLOMEGA",
+  "domain": "blomega.com",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-20",
+  "tier": "solid_find",
+  "why": "Detailed breakdown of a dynamic pretraining data selection method that makes per-iteration optimizer-aware selection practical via ghost gradients and CountSketch compression.",
+  "points": [
+   "Dynamic selection adds only 4.7% compute overhead versus the 3.5x slowdown typical of naive per-iteration gradient scoring methods.",
+   "GPT-2 XL trained with Muon on FineWeb reached an average score of 41.75 using 30B tokens with OPUS, outperforming 60B tokens of random sampling (41.29).",
+   "Overcomes per-example gradient bottlenecks by using CountSketch dimensionality reduction alongside ghost gradients to align updates with a stable reference objective."
+  ],
+  "published_on": "2026-12-13"
+ },
+ "acaf8c41eca6996a": {
+  "url": "https://pubsonline.informs.org/doi/abs/10.1287/educ.2026.0311",
+  "title": "A Tutorial on Reinforcement Learning for LLMs: RLHF and Beyond | Operations Research and Artificial Intelligence: Better Together | Tutorials in OR",
+  "domain": "pubsonline.informs.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-20",
+  "tier": "skip",
+  "why": "A standard introductory journal tutorial summarizing well-known RLHF and policy optimization concepts (DPO, PPO, GRPO) with only a paywalled abstract available.",
+  "points": [],
+  "published_on": "2026-11-01",
+  "reject_reason": "shallow"
  }
 }
