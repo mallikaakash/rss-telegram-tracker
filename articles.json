@@ -118107,5 +118107,83 @@
    "The 12-core Zen 6 CCDs (9996) reach 1.42 TB/s read bandwidth (86% theoretical), whereas the 32-core Zen 6c CCDs (9686F) bottleneck on CCD-to-IOD links before saturating DRAM."
   ],
   "published_on": "2026-12-20"
+ },
+ "293a93e68933a7aa": {
+  "feed": "YC Hacker News",
+  "title": "Block Anthropic traffic from your websites",
+  "link": "https://github.com/LEXUGE/robotic",
+  "date": "2026-12-20",
+  "tier": "low_priority",
+  "why": "It is a barebones firewall blocklist repository reacting to Anthropic's policies rather than a technical ML training or systems deep-dive.",
+  "points": [
+   "Provides nftables and Cloudflare configs to block Anthropic traffic in protest of policy restrictions on public LLM pretraining research."
+  ],
+  "published_on": "2026-12-20",
+  "reject_reason": "shallow"
+ },
+ "1542d11f4e0dedfc": {
+  "feed": "Technica",
+  "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+  "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+  "date": "2026-12-20",
+  "tier": "low_priority",
+  "why": "Focuses on global climatology and extreme weather events, which is completely unrelated to ML engineering and backend systems.",
+  "points": [
+   "Analyzes the climate drivers behind record-breaking global temperatures in November 2026 exceeding 2°C above preindustrial levels."
+  ],
+  "published_on": "2026-12-20",
+  "reject_reason": "off_topic"
+ },
+ "d8bb5bc31996eba1": {
+  "feed": "YC Hacker News",
+  "title": "Show HN: A web browser for going down rabbit holes",
+  "link": "https://news.ycombinator.com/item?id=50975131",
+  "date": "2026-12-20",
+  "tier": "low_priority",
+  "why": "Presents a consumer UI canvas browser experiment rather than backend infrastructure or ML techniques.",
+  "points": [
+   "Showcases a macOS canvas-based spatial web browser built with Swift, Rust, and Chromium."
+  ],
+  "published_on": "2026-12-20",
+  "reject_reason": "off_topic"
+ },
+ "6d89e8592c1df816": {
+  "feed": "YC Hacker News",
+  "title": "TypeScript's new Content Mapper API is a big deal",
+  "link": "https://colinhacks.com/essays/typescript-content-mappers",
+  "date": "2026-12-20",
+  "tier": "worth_a_skim",
+  "why": "Explains TypeScript 7.1's Content Mapper API, an architectural shift in compiler extensibility relevant to backend developers and tooling engineers.",
+  "points": [
+   "TypeScript 7.1 introduces Content Mappers, a first-party compiler plugin architecture allowing native type resolution for non-JS files like .sql and .toml.",
+   "Eliminates the traditional need for external codegen daemons, file watchers, and disk-generated .d.ts files."
+  ],
+  "published_on": "2026-12-20"
+ },
+ "4f2116a97de8d7d1": {
+  "feed": "YC Hacker News",
+  "title": "We Still Need to Memorise",
+  "link": "https://www.dcaulfield.com/memorisation-chatgpt",
+  "date": "2026-12-20",
+  "tier": "low_priority",
+  "why": "An introductory conceptual post on human working memory versus AI lookup with no technical depth for ML practitioners.",
+  "points": [
+   "Argues that internal human long-term memory remains necessary for associative problem-solving even with ChatGPT available."
+  ],
+  "published_on": "2026-12-18",
+  "reject_reason": "off_topic"
+ },
+ "98ea66c12fe83727": {
+  "feed": "YC Hacker News",
+  "title": "The reconstructed Simula 1986 standard is now available",
+  "link": "https://news.ycombinator.com/item?id=50929628",
+  "date": "2026-12-20",
+  "tier": "low_priority",
+  "why": "Covers programming language archaeology regarding the 1986 Simula specification, which is irrelevant to modern distributed systems and ML.",
+  "points": [
+   "Reconstructs the official 1986 Simula language standard using recovered Simula Standards Group meeting minutes."
+  ],
+  "published_on": "2026-12-17",
+  "reject_reason": "off_topic"
  }
 }
