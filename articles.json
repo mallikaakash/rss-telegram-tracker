@@ -118185,5 +118185,65 @@
   ],
   "published_on": "2026-12-17",
   "reject_reason": "off_topic"
+ },
+ "dc955f0de454f473": {
+  "feed": "YC Hacker News",
+  "title": "3FS: High Performance Distributed Filesystem",
+  "link": "https://github.com/deepseek-ai/3fs",
+  "date": "2026-12-21",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "GitHub - deepseek-ai/3FS: A high-performance distributed file system designed to address the challenges of AI training and inference workloads. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place."
+  ],
+  "published_on": "2026-12-20"
+ },
+ "a219fa2fe888461a": {
+  "feed": "YC Hacker News",
+  "title": "Mistral 5 Architecture Notes",
+  "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+  "date": "2026-12-21",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Mistral 5 Architecture Notes | Sebastian Raschka, PhD Skip to main content Sebastian Raschka --> Home Blog Blog --> Books AI Newsletter --> Courses LLM Gallery LLMs From Scratch Reasoning Models Talks More From Scratch Blog Archive Podcast X / Twitter Archive Research About Contact --> More --> Mistral 5 Architecture Notes RSS Feed Subscribe via Email Dec 18, 2026 by Sebastian Raschka What a week (again)!"
+  ],
+  "published_on": "2026-12-18"
+ },
+ "bc8a75898d9a6bd9": {
+  "feed": "YC Hacker News",
+  "title": "A 17 year old macOS bug",
+  "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+  "date": "2026-12-21",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "A 17 year old macOS bug ENOSUCHBLOG Programming, philosophy, pedaling. Home Tags Series Favorites Archive Main Site TILs A 17 year old macOS bug Dec 20, 2026 Tags: c , programming , reverse-engineering This is a short writeup of a bug that my colleague Konsti hit recently. As far as I can tell, itâs been lurking in macOS since 2009 (or 2001, depending on how you count)."
+  ],
+  "published_on": "2026-12-20"
+ },
+ "ea9b65c77c6b5596": {
+  "feed": "YC Hacker News",
+  "title": "Ask HN: What are your predictions for 2027?",
+  "link": "https://news.ycombinator.com/item?id=50977627",
+  "date": "2026-12-21",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Ask HN: What are your predictions for 2027? | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What are your predictions for 2027? 111 points by csomar 4 hours ago | past | favorite | 178 comments - Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020: https://news.ycombinator.com/item?id=21802596 2019: https://news.ycombinator.com/item?id=18753859 2018: https://news.ycombinator.com/item?id=16007988 2017: none?"
+  ],
+  "published_on": "2026-12-20"
+ },
+ "ee019a4af33837cc": {
+  "feed": "YC Hacker News",
+  "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+  "link": "https://luxir.org/",
+  "date": "2026-12-21",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Luxir: open source hybrid search engine Skip to content Luxir Docs Download Blog Community Search Ctrl K Cancel GitHub Discord RSS Select theme Dark Light Auto Full-spectrum search. Built to be the fastest. Full-text, vector, and faceted search with analytics, from one open source engine. Start with curl and plain JSON. Native code that gets more from every core and every gigabyte."
+  ],
+  "published_on": "2026-12-20"
  }
 }
