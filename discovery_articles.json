@@ -9985,5 +9985,82 @@
   "points": [],
   "published_on": "2026-11-01",
   "reject_reason": "shallow"
+ },
+ "1c97689191179183": {
+  "url": "https://arxiv.org/abs/2612.02061",
+  "title": "[2612.02061] Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+  "domain": "arxiv.org",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-21",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-01"
+ },
+ "8ccb5f136efe70d7": {
+  "url": "https://arxiv.org/abs/2611.32013",
+  "title": "[2611.32013] To Critic Or Not To Critic",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-21",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-24"
+ },
+ "e02ec161bc039aea": {
+  "url": "https://formulateai.in/blog/cuda-llm-inference-optimization",
+  "title": "CUDA kernels for LLM inference: attention on a compressed KV cache | Formulate AI",
+  "domain": "formulateai.in",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-21",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-16"
+ },
+ "80b901866d26135a": {
+  "url": "https://arxiv.org/abs/2611.07477",
+  "title": "[2611.07477] KOSMOS: Self-scheduling Persistent Kernels for Communication-Compute Overlap",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-21",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-05"
+ },
+ "51ba4202fad1fb87": {
+  "url": "https://arxiv.org/abs/2612.24604",
+  "title": "[2612.24604] Scaling Laws for Speech-Only Language Models",
+  "domain": "arxiv.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-21",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-15"
+ },
+ "3a5bb430917ad073": {
+  "url": "https://www.everydev.ai/tools/ai-performance-engineering",
+  "title": "AI Performance Engineering - AI GPU Performance Engineering Guide | EveryDev.ai",
+  "domain": "everydev.ai",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-21",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-18"
+ },
+ "4956b74317506e12": {
+  "url": "https://startcrate.app/item/github-amitshekhariitbhu-ai-system-design-trending",
+  "title": "amitshekhariitbhu/ai-system-design · StartCrate",
+  "domain": "startcrate.app",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-21",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-13"
  }
 }
