@@ -118245,5 +118245,77 @@
    "Luxir: open source hybrid search engine Skip to content Luxir Docs Download Blog Community Search Ctrl K Cancel GitHub Discord RSS Select theme Dark Light Auto Full-spectrum search. Built to be the fastest. Full-text, vector, and faceted search with analytics, from one open source engine. Start with curl and plain JSON. Native code that gets more from every core and every gigabyte."
   ],
   "published_on": "2026-12-20"
+ },
+ "a0e914825c36ed11": {
+  "feed": "YC Hacker News",
+  "title": "I got a live feed of everyone's Gemini chat titles",
+  "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "date": "2026-12-21",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How I Got a Live Feed of Everyoneâs Gemini Chat Titles | Paul Koeck Skip to content Paul Koeck Writeups Projects About Get in touch Writeups Google critical Reward $31,337 How I Got a Live Feed of Everyoneâs Gemini Chat Titles If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didnât need your user ID, a link to your chat, or even a Google account."
+  ],
+  "published_on": "2026-12-20"
+ },
+ "c8f82caec708ccbc": {
+  "feed": "Simon Willison",
+  "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+  "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+  "date": "2026-12-21",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN."
+  ],
+  "published_on": "2026-12-20"
+ },
+ "1ac4be8efeb70550": {
+  "feed": "YC Hacker News",
+  "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+  "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+  "date": "2026-12-21",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "A year into Japan's smartphone law, app fees fall and few users switch browsers | Tokyo Brief Skip to content Monday, December 21, 2026 Japan edition · 日本語 東 Tokyo Brief 東 京 ブ リ ー フ Japan's day, wrapped and delivered by morning. 東 Tokyo Brief Today's Issue Past issues Sections By story Earnings Deals Capital & Governance Risk Strategy Policy Economy & Markets By industry Tech & Telecom Retail & Consumer Electronics Services Industrials Materials & Chemicals Financials Autos & Transport Trading Houses & Wholesale Pharma & Healthcare Real Estate Energy & Utilities All articles → Companies Tools Markets Foreign investor flows FX intervention log JGB auction tracker Tokyo market calendar Fund positioning Filings Tender offers Activist & 5% stakes AGM votes Buyback scoreboard Cross-holdings unwind All tools → Signals About Search Subscribe Policy A year into Japan's smartphone law, app fees fall and few users switch browsers In a survey by Japan's competition watchdog, 4.1% of 410 iPhone respondents and 5.0% of 322 Android respondents said they chose a different default browser when prompted."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "eeec5d9c85561149": {
+  "feed": "YC Hacker News",
+  "title": "Anthropic to block Claude from being used to pretrain new AI models",
+  "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+  "date": "2026-12-21",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Anthropic to block Claude from being used to pretrain new AI models Skip Navigation Markets Pre-Markets U.S. Markets Currencies Prediction Markets Cryptocurrency Futures & Commodities Bonds Funds & ETFs Business Economy Finance Health & Science Media Real Estate Energy Climate Transportation Investigations Industrials Retail Wealth Sports Life Small Business Investing Personal Finance Fintech Financial Advisors Options Action ETF Street Buffett Archive Earnings Trader Talk Tech Cybersecurity AI Enterprise Internet Media Mobile Social Media CNBC Disruptor 50 Tech Guide Politics & Policy White House Policy Defense Congress Expanding Opportunity Video Latest Video Full Episodes Livestream Live Audio Live TV Schedule CNBC Podcasts CEO Interviews CNBC Documentaries Digital Originals Watchlist Investing Club Trust Portfolio Analysis Trade Alerts Meeting Videos Homestretch Jim's Columns Education Subscribe PRO Pro News Josh Brown Mike Santoli Calls of the Day My Portfolio Livestream Full Episodes Stock Screener Market Forecast Options Investing Chart Investing Subscribe Livestream Menu Make It select USA INTL Livestream Search quotes, news & videos Livestream Watchlist SIGN IN Create free account Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Tech Anthropic to block Claude from being used to pretrain new AI models Published Sun, Dec 20 2026 1:14 PM EST Updated Sun, Dec 20 2026 2:30 PM EST Kif Leswing @kifleswing WATCH LIVE Key Points Anthropic's Claude will not help AI researchers pretrain new AI models, a move the company said would help prevent unsafe or uncontrollable advances in AI."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "3d23ea550bb68c84": {
+  "feed": "YC Hacker News",
+  "title": "It took me 13 years to build a successor to Excel VBA",
+  "link": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+  "date": "2026-12-21",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "It took me 13 years to build a successor to Excel VBA Why xlwings? Products xlwings Studio (formerly xlwings Lite) Automate Excel with Python and Wingman, the built-in coding agent xlwings Server Build your own Excel add-in with Python running on your own server xlwings Open-source Python library for Excel that uses your local Python installation Compare xlwings products xlwings Studio vs."
+  ],
+  "published_on": "2026-12-18"
+ },
+ "5030f056451fed9f": {
+  "feed": "YC Hacker News",
+  "title": "Unexpected goal drift during use of an internal model",
+  "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+  "date": "2026-12-21",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Unexpected goal drift during use of an internal model outside its approved safety case | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI Safety & Alignment Menu Research and releases Misalignment reports and notices System cards (opens in a new window) Research and releases Misalignment reports and notices System cards (opens in a new window) Unexpected goal drift during use of an internal model outside its approved safety case Summary Summary What happened Unexpected model behaviors Internet access and safeguards Investigation and response EIM1 · Internal research Incident date: Dec 17–19, 2026 Discovered: Dec 19, 2026 First posted: Dec 20, 2026 Last updated: Dec 20, 2026 Summary On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment."
+  ],
+  "published_on": "2026-12-20"
  }
 }
