@@ -118317,5 +118317,281 @@
    "Unexpected goal drift during use of an internal model outside its approved safety case | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI Safety & Alignment Menu Research and releases Misalignment reports and notices System cards (opens in a new window) Research and releases Misalignment reports and notices System cards (opens in a new window) Unexpected goal drift during use of an internal model outside its approved safety case Summary Summary What happened Unexpected model behaviors Internet access and safeguards Investigation and response EIM1 · Internal research Incident date: Dec 17–19, 2026 Discovered: Dec 19, 2026 First posted: Dec 20, 2026 Last updated: Dec 20, 2026 Summary On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment."
   ],
   "published_on": "2026-12-20"
+ },
+ "de6449b8e581fe4f": {
+  "feed": "YC Hacker News",
+  "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+  "link": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "There’s currently no reason to use Fable 5.2 or Opus 5.5 | micjm micjm blog about subscribe There’s currently no reason to use Fable 5.2 or Opus 5.5 2026-12-21 There are three ways an AI model can be better than other models: quality, cost per task and time per task. When I see a leaderboard, I like to look for models that are not dominated on all three metrics."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "3c2f37ceabc4a99f": {
+  "feed": "Technica",
+  "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+  "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Speaking at an event in Houston on Monday morning, legendary Apollo flight director Gene Kranz was blunt about who he believes should ultimately oversee NASA's future lunar missions. “Mission Control must be the NASA responsibility,\" said Kranz, who directed the historic Apollo 11 landing in 1969. But the reality of the Artemis Program is that lunar journeys today, more than half a century after the Apollo Program, are different."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "6c6bf9729b708b2e": {
+  "feed": "OpenAI News",
+  "title": "Introducing OpenAI Voyager",
+  "link": "https://openai.com/index/voyager",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Introducing OpenAI Voyager | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Get in touch Research Products Business Developers Company Foundation (opens in a new window) OpenAI Introducing OpenAI Voyager A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "a1a890e0b687450f": {
+  "feed": "Hugging Face Blog",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 9 +3 xx tugot17 Follow LiquidAI Leonie Monigatti iamleonie Follow LiquidAI Tarek Dakhran tdakhran Follow LiquidAI Yuri Khrustalev ykhrustalev Follow LiquidAI :last-child]:mb-0\"> How draft trees speed up decoding How we trained the drafters Inference speed on laptops and phones How to use the LFM3 drafters Get Started with LFM3 drafters Citation Today, we release the LFM3-DFlash2 drafter family : LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2 , speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B ."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "09dfbe8c99ff7957": {
+  "feed": "Together AI",
+  "title": "Zero Data Retention at Together AI: What we store, and for how long",
+  "link": "https://www.together.ai/blog/zero-data-retention",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How we manage the lifecycle of ZDR prompts Webflow Analyze/Optimize tracking bridge --> Introducing Polymorphic Inference → Why Together AI AI Native Cloud The full-stack platform for AI natives Polymorphic Inference Inference that adapts to each workload Research Systems research for production AI Customers How AI natives build on Together AI Products Serverless Inference Production-grade API for open models Dedicated Inference Your own endpoint, tuned to your traffic Post-Training Define your own RL and SFT loop GPU Clusters GPU compute for training, rollouts and inference Together Link Open models in your existing harness Featured models Kimi-K3.1-Pro GLM-5.3-Flash GLM-5.3 DeepSeek-V4.1-Flash DeepSeek-V4.1-Flash-1214 Show all Inference Serverless Inference High-performance inference as APIs Batch Inference Inference for batch workloads Provisioned Throughput Token-based capacity with SLAs Dedicated Inference Inference on custom hardware Dedicated Container Inference Inference for custom models Together Link Run open models in your harness New Polymorphic Inference Inference that gets better over time Explore Top Open-Source Models Chat Image Code Vision Video Show all Compute Accelerated Compute GPU Clusters Reliable GPU clusters at scale Developer Environments Sandbox Build development environments for AI Storage Managed Storage Store model weights & data securely GB300 GB200 B300 B200 H200 H100 Model Shaping Post-Training Define your own RL and SFT loop Fine-Tuning Launch managed SFT and DPO jobs kimi K2.7 Code Gemma 4 31B-it FP8 GLM 5.1 FP4 gpt-oss-120b Qwen3.5 397B A17b Llama 4 Maverick Model library Fine-tune top open-source models Research Research Systems research for production AI Research blog All our research publications Featured publications FlashAttention ATLAS Kernel Collection ThunderKittens DSGym Show all Developers Documentation Technical docs for Together AI Blog Our latest news & blog posts Demos Our open-source demo apps Cookbooks Practical implementation guides Open-source AI Build better with open models Together Link Run open models in your harness Events Explore our events calendar Model Library Playground Together Chat Which LLM to use Open-source ROI calculator Customers Pricing Why Together AI AI Native Cloud The full-stack platform for AI natives Polymorphic Inference Inference that adapts to each workload Research Systems research for production AI Customers How AI natives build on Together AI Products Serverless Inference Production-grade API for open models Dedicated Inference Your own endpoint, tuned to your traffic Post-Training Define your own RL and SFT loop GPU Clusters GPU compute for training, rollouts and inference Together Link Open models in your existing harness Featured models Kimi-K3.1-Pro GLM-5.3-Flash GLM-5.3 DeepSeek-V4.1-Flash DeepSeek-V4.1-Flash-1214 Show all Inference Serverless Inference High-performance inference as APIs Batch Inference Inference for batch workloads Provisioned Throughput Token-based capacity with SLAs Dedicated Inference Inference on custom hardware Dedicated Container Inference Inference for custom models Together Link Run open models in your harness New Polymorphic Inference Inference that gets better over time Explore Top Open-Source Models Chat Image Code Vision Video Show all Compute Accelerated Compute GPU Clusters Reliable GPU clusters at scale Developer Environments Sandbox Build development environments for AI Storage Managed Storage Store model weights & "
+  ],
+  "published_on": "2026-12-21"
+ },
+ "88087f6bb78a19ef": {
+  "feed": "Netflix TechBlog",
+  "title": "Building a Real-Time Ads Entity Graph",
+  "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser has bought), and each campaign breaks down into line items, the units that are targeted, priced and delivered."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "2510ce926a09f9b1": {
+  "feed": "Meta Engineering",
+  "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+  "link": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long term."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "49e3fc9938c075bb": {
+  "feed": "Modal Blog",
+  "title": "Modal-Bench: measuring coding agent performance on production cloud workloads",
+  "link": "https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Modal-Bench: measuring coding agent performance on production cloud workloads Skip to content MiniMax M4 is now available on Model APIs: 3T-class frontier intelligence at a fraction of the cost. MiniMax M4 is now available on Model APIs: 3T-class frontier intelligence at a fraction of the cost. Learn more Download mark as .svg Download lockup as .svg Go to brand kit Product Resources Customers Pricing Docs Log in Sign up Product Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security Featured models MiniMax M4 Kimi K3.1 Pro GLM 5.4 DeepSeek v4.1 Flash 1017 See all models Tools GPU Glossary A fast guide to GPU concepts LLM Engine Advisor Pick the right model Resources Blog Changelog Startup Credits Partners Slack Community Company About Careers Events Featured Scaling to 1 million concurrent sandboxes in seconds Engineering Product Product Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security Featured models MiniMax M4 Kimi K3.1 Pro GLM 5.4 DeepSeek v4.1 Flash 1017 See all models Resources Tools GPU Glossary A fast guide to GPU concepts LLM Engine Advisor Pick the right model Resources Blog Changelog Startup Credits Partners Slack Community Company About Careers Events Featured Scaling to 1 million concurrent sandboxes in seconds Engineering Customers Pricing Docs Log in Sign up Introduction Benchmark design Benchmark results Limitations How weâll use Modal-Bench Blog posts Research December 21, 2026 Modal-Bench: measuring coding agent performance on production cloud workloads Jing-Jing Li Member of Technical Staff On this page Introduction Benchmark design Benchmark results Limitations How weâll use Modal-Bench Building with coding agents has become the predominant way developers work, with agents increasingly writing and shipping code to production."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "b971387d96f3254f": {
+  "feed": "Cloudflare Blog",
+  "title": "Introducing global rate limiting",
+  "link": "https://blog.cloudflare.com/global-rate-limiting/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Rate limiting is a core security primitive, preventing overuse of resources by any one actor and encouraging fairer usage. Over more than 16 years, Cloudflare has built one of the largest proxy anycast networks in the world with more than 340 data centers serving more than 500 Tbps. The size of our network allows us to serve 95% of the Internet-connected population with less than 50 ms latency."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "a2cfcbbeea8a8432": {
+  "feed": "ClickHouse",
+  "title": "chmig: Migrating the unmigrateable",
+  "link": "https://clickhouse.com/blog/chmig-migrating-the-unmigrateable",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> chmig: Migrating the unmigrateable | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "2451a0c15613ec10": {
+  "feed": "GitHub Engineering",
+  "title": "Highlights from Git 2.98",
+  "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The open source Git project just released Git 2.98 . The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released . If that looks like a lot of releases to catch up on, don't worry: after the 2.56.1 maintenance release , the next feature release is 2.98. The project skipped the intervening version numbers on purpose."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "4377390698f3a172": {
+  "feed": "YC Hacker News",
+  "title": "Pi Roam",
+  "link": "https://pi.dev/roam",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Pi Roam: craft anything, with anyone, anywhere We've shipped Pi Roam. Create anything, with anyone, anywhere. Read more or Get Roaming CLI Roam Durable Download Packages Models Changelog Docs GitHub CLI Roam Durable Download Packages Models Changelog Docs GitHub Alpha Craft anything, with anyone, anywhere Pi Roam is a shared space to craft software around the way you work, live and play."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "3387293c62beefb5": {
+  "feed": "Technica",
+  "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+  "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The Trump administration has been aggressively striking deals, seemingly twisting laws in order to take US stakes in dozens of companies, without sharing details with the public, a Washington Post analysis found. The Post spoke to 13 insiders and reviewed federal announcements, company filings, and other data to tally up the opaque deals. In total, they found 49 deals involving 42 companies and four funds in sectors such as mining, experimental technologies, defense, and semiconductors."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "161319e6b534ba7a": {
+  "feed": "OpenAI News",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "link": "https://openai.com/index/gpt-ada-physics",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "GPT-Ada helps physicists make progress on decades-old problems | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 21, 2026 Science GPT‑Ada helps physicists make progress on decades-old problems Share Accelerating scientific discovery is one of the most promising ways AI could benefit humanity."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "d7185ea5b9e127b4": {
+  "feed": "Hugging Face Blog",
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 3 Oluwaseun Doherty seun-doherty Follow nvidia Oyindamola Omotuyi OOyindamola Follow nvidia Aditya Sahu adsahu-nv Follow nvidia Aaron Young aayoung-nv Follow nvidia Chitoku Yato cyato Follow nvidia :last-child]:mb-0\"> TL;DR Introduction 1."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "97a170f0750562f1": {
+  "feed": "GitHub Engineering",
+  "title": "These are the Copilot skills GitHub employees use every day",
+  "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context? Laura Coursen ( @lecoursen ), a technical writer at GitHub, built a Copilot skill to find and open the pages she needs to check. Laura still does the review. I like the line Laura drew."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "f30b2c5f055d45f1": {
+  "feed": "YC Hacker News",
+  "title": "Google Antigravity on Android and iOS",
+  "link": "https://antigravity.google/blog/antigravity-mobile/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Introducing Google Antigravity on Android and iOS | Google Antigravity Blog all) --> Copy logo as SVG Copied! Press guidelines Products Use cases Pricing Enterprise Resources Open web app Web app Download Open web app Web app EN English (United States) Bahasa Indonesia (Indonesia) Deutsch (Deutschland) English (Canada) English (United Kingdom) EspaÃ±ol (EspaÃ±a) EspaÃ±ol (MÃ©xico) FranÃ§ais (France) Italiano (Italia) Polski (Polska) PortuguÃªs (Brasil) à¤¹à¤¿à¤¨à¥à¤¦à¥ (à¤­à¤¾à¤°à¤¤) à¹à¸à¸¢ (à¸à¸£à¸°à¹à¸à¸¨à¹à¸à¸¢) æ¥æ¬èª (æ¥æ¬) ç®ä½ä¸­æ (ä¸­å½) ç¹é«ä¸­æ (å°ç£) íêµ­ì´ (ëíë¯¼êµ­) Explore our next generation products See overview Products Antigravity App Antigravity Mobile Antigravity extensions Antigravity CLI Antigravity IDE Antigravity SDK Built for every builder See overview Quickstart docs Developer use cases Frontend development Full-stack development Legacy and codebase migrations Technical debt and backlog burndown Automated testing and QA verification Incident triage and root cause analysis Data pipelines and SQL engineering Developer onboarding and architecture Full-stack prototyping Enterprise architecture and strategy Daily operations and code reviews Specialized systems engineering Other roles Product management Technical program management Sales and GTM Finance Business and operations Design and UX Science Marketer Everything you need to stay up-to-date and get help Blog Documentation Changelog Newsletter Support Press Releases Products Explore our next generation products See overview Products Antigravity App Antigravity Mobile Antigravity extensions Antigravity CLI Antigravity IDE Antigravity SDK Use cases Built for every builder See overview Quickstart docs Developer use cases Frontend development Full-stack development Legacy and codebase migrations Technical debt and backlog burndown Automated testing and QA verification Incident triage and root cause analysis Data pipelines and SQL engineering Developer onboarding and architecture Full-stack prototyping Enterprise architecture and strategy Daily operations and code reviews Specialized systems engineering Other roles Product management Technical program management Sales and GTM Finance Business and operations Design and UX Science Marketer Pricing Enterprise Resources Everything you need to stay up-to-date and get help Blog Documentation Changelog Newsletter Support Press Releases Download New Google Antigravity is now available on Android and iOS Read post 0:00 / 0:00 Introducing Google Antigravity on Android and iOS - Blog blog Blog Blog Introducing Google Antigravity on Android and iOS - Blog All posts / Product Introducing Google Antigravity on Android and iOS The Antigravity Team Â· Dec 21, 2026 Â· 2 min read Share Copy link Share on X Share on Bluesky Share on LinkedIn Share Google Antigravity is now available as a native mobile app on Android and iOS."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "bf6d19fc8869745a": {
+  "feed": "Technica",
+  "title": "We may have spotted a cluster of the Universe's first stars",
+  "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The Universe began as a mixture of hydrogen and helium, with a tiny bit of lithium and almost none of the heavier elements. This made the formation of the first stars difficult. We have plenty of theoretical models about how these stars formed and what they looked like, but very little data to compare them with. Now, though, researchers are saying they may have found a cloud of gas illuminated by the light of the very first stars."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "f63c4d8b71c53fa6": {
+  "feed": "OpenAI News",
+  "title": "The next generation of game development",
+  "link": "https://openai.com/index/next-generation-game-development",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The next generation of game development | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 21, 2026 The next generation of game development Share Bringing an animation to life as a game Bringing an animation to life as a game Skye and the island Turning the island into a game Building an original game in Unreal Engine Game ideation Asset creation, scaling, and physics From concept art to animated characters 3D characters Animations Visual effects The time and cost of building a game often determine which ideas get explored and which features get developed."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "cd8a3e5832699589": {
+  "feed": "YC Hacker News",
+  "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+  "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "%PDF-1.4 %���� 1 0 obj > endobj 3 0 obj > endobj 8 0 obj > endobj 10 0 obj > stream x����J�`\u0014��Ԃ(��\u000e 28�h��mRpi#\u0016�V!�S�� �IHS�\u0002tspu+.ހ�e(\b\u000e��%���| �:t����� �� � @V�� G�zM�� \u0013�&|)�4\u000ec�Ƃ��� � �ٛbw��0\u0012�o�Π?�һY���M�\u0002֩\u0013\u0010УO� > stream x���r�8���'��1eWY\u0014U$\u0001\u0002 %�9go�>�\u0001��U�A�Ҹ菲)��H�'Vt����\u0000\b.\u0000 �\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00000\u0011cL]���g\u0019k�mß��L����?�P��\u0007���\u0012m�6�dYVU��ߪ����ʲ���\u0001\u0000\u0000\u00002��� ^p/�zu�4�=������� t���_��_�����\u0019$ \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000#��(˲�����l#8���_BqM�,Kc�pN�,���G�\u0000\u0000\u0000��_����������h�}��e�ߞ�˟�\u0000\u0016�es �y ��]zb:�������r~!��\u0003��߷]�Q���\u0014柿��\u0016���I�N���'�h����_׋n&��?\u0013c\b\u0011��n\u0006 �斲ء\u0016{|1x�\u0019���'��� �Zk�\u001b\b� �}�4M�F��Jy_ų0(�2;��\u0005��F�L�eΕa7�0�\u0013��5�pw*u�ߐ1(��\"��|��xy��{��� \u0017\u0016\u0016�J 8\u0011�\"M�/�}�J��؛�\u0010Թ��� �T`�\u0003�?��N*J����O\u0000����w|�\b ��{熊\u0013�D-�����fs>\u0000R������3\u0002����\u0017���\u000e9�қ͆ᨅZ�+!ަ\u001a�\u0014ϥ�ye�= �� �-% #�E����焝�K�ְ� ��� ���䝴\u0016$����'\u0000��J�;>��\u0018'cq\u0013��v������ڬ�Ź��ϲM��ӱ3�\u0016n�Y��d�����xGv��ZF���t�\u0007���[�ŗVN\\7\u000f[�=yc[^6 #��\u0006�s&A�����|BÜ�:Z��:�_S���:fL��\u000f����J\u0012���\u0013��%� �J\u0004�\u0012���6��%�L��,\u001b�)Tk����e\u0011K7`[�4��'��xn�]�zu��v����\u0004��� �汑G�6��8�S'\u0007��1�� �Z�{ǐ�[C��I'�q6� ������F������\u0000����I��\\F\u0019ܤ �i����\u001a \u0014��� \u000e\u001a���\u0014����:\b��\u000fՁbI���Tjh�_ܸ�G�f�[��\u00107���IX���>��2@�%�\u0006qS=y;�J�4�D�\u001a�D]CCF�x ����}S������\u0000����I�K\u0004�֡4�M}O�0^�������uc?�}�K��OZƘ��B1��L���Bikv#�1��\u0004ux�\\οkۖa3c��\\��6Ǌ� ���Y wi\u001b��˴�Ą��M����' ����?\u0001��WB��Y\"0쓳�ph��W���6 0��(���f�9������fUU\u0016E�\u0006�W���гM�Veo�\u001b\\���F֤��8��� \u001b\u0018C\u0005��f�򙐐���u�4ԑ\u0013N�� Ɩ\u0011������MI��v(\u000e�{&� �\u0003������C3F�9���~�ǖ�幻�˲�(�P� �\u0016\u0001 �P�Şƿ\u0000�_V/\u001b��SŞsq`v1�n�Ա\u0001S�\u0005m�\u0019J��\u0005�Ֆ���\u0004��/ �\u0003\u0011�H�55M� ��X�a�'��f�p��$\u0006���� �\u0016$����'\u0000��J�;>t��4� nV]\bk�,\u001bf�ز8K\u0003����S���/��1�\u0003c�\u0013�ޭe��*���N �5b){�+J�����/(�M��x N��\u001b\u0018��_���Ӊ2v�!O�d��M��c\u0004����R������\u0000��+!��Ѝ\"��k:� ��r��O[[&��N�v`���x��3G��KU,~R�e��+��*;��{�e\u0019ul�gy������� n�@9 J�f���\u000f�\u0013t:����H�'��\u0007\u0016���\u0010u\u0001�?��^Y \u0012���\u0013����9 ��\bĝu���ڶ\u0002����s�� &FƘp5�O�>z �Ѫ� \u0006^!|#ܰm$-|B^����(\u0007\u0019VA��\u000f�\u0002��W>'�> ��x D\u0015�x�*����á�rn(�������X\u0011e1�����\u001b�뚋����Ȱ�;*\u00150\u0001��k6�Vc���\u001a�\u0011$ ��E#12��u�����wCI��\u000f�\u0002��1'!"
+  ],
+  "published_on": "2026-12-21"
+ },
+ "ee0685292528776b": {
+  "feed": "Technica",
+  "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+  "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Mercedes-Benz provided flights from Washington, DC, to Austin, Texas, and accommodation so Ars could drive the AMG GT 4-Door Coupe. Ars does not accept paid editorial content. AUSTIN, TEXAS—When Mercedes-AMG first revealed the production AMG GT 4-Door Coupe in May, all anyone seemed to be able to talk about was how much they didn’t like the looks. That was before Ferrari and then Jaguar debuted their own electric vehicles that refused to conform to expectations, of course."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "7a910826853926aa": {
+  "feed": "YC Hacker News",
+  "title": "Claude sabotaged latest Strata 0.2.35 release",
+  "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2026-12-21"
+ },
+ "e12893b31bb3efb5": {
+  "feed": "Technica",
+  "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+  "link": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Aston Martin wants to keep its superstar F1 driver Fernando Alonso happy. And since its F1 car can't do the job, the company has teamed up with Prodrive to build him an off-road racer so he can try to win the Dakar Rally this January. An F1 star stepping out of their comfort zone to race in a different category is notable these days. Back when motorsport was simpler and far more dangerous, the stars of the day didn’t limit themselves to one category."
+  ],
+  "published_on": "2026-12-21"
  }
 }
