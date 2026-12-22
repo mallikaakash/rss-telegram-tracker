@@ -118857,5 +118857,231 @@
    "Every football weekend, wealth washes over the campus of the University of Notre Dame as well-heeled alumni jet back to tailgate with Touchdown Jesus —and to watch the Fighting Irish \"Play Like a Champion Today.\" But even for one of America's elite universities, a school whose main landmark is an actual golden dome , $50 million is a lot of money. In December 2025, the Lilly Endowment gave $50.8 million to Notre Dame to support the fledgling DELTA Network, which is building a \"shared, faith-based ethical framework\" for AI ethics."
   ],
   "published_on": "2026-12-21"
+ },
+ "5ac4b853eee3b163": {
+  "feed": "YC Hacker News",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "link": "https://mistral.ai/news/mistral-discovery/",
+  "date": "2026-12-22",
+  "tier": "low_priority",
+  "why": "General corporate initiative announcement from Mistral without technical architecture, model weights, or training specifics.",
+  "points": [
+   "Mistral announced Mistral Discovery, an open-science initiative partnering with institutions like CERN and INRIA."
+  ],
+  "published_on": "2026-12-22",
+  "reject_reason": "marketing"
+ },
+ "a386ab1209a64aac": {
+  "feed": "Technica",
+  "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+  "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+  "date": "2026-12-22",
+  "tier": "low_priority",
+  "why": "Covers aerospace policy and congressional funding for NASA rockets, irrelevant to ML and backend infrastructure.",
+  "points": [
+   "Congress is shifting stance on guaranteed funding for NASA's Space Launch System."
+  ],
+  "published_on": "2026-12-22",
+  "reject_reason": "off_topic"
+ },
+ "f3895e62a6bb8729": {
+  "feed": "Google Research",
+  "title": "Embedding-free topic discovery in Google Shopping",
+  "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "Relevant to applied NLP and LLM architectural patterns replacing standard vector embeddings for hierarchical catalog discovery.",
+  "points": [
+   "Explores an embedding-free conversational framework for iterative topic organization and taxonomy generation.",
+   "Addresses latency and accuracy bottlenecks found in conventional dense vector search for e-commerce."
+  ],
+  "published_on": "2026-12-22"
+ },
+ "f3e7113f70edab9f": {
+  "feed": "Google DeepMind",
+  "title": "Bringing real-time security oversight to AI agents",
+  "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "date": "2026-12-22",
+  "tier": "low_priority",
+  "why": "A high-level announcement page for DeepMind agent security lacking concrete algorithmic or architectural implementation details.",
+  "points": [
+   "DeepMind introduced oversight frameworks targeting real-time safety for autonomous agents."
+  ],
+  "published_on": "2026-12-22",
+  "reject_reason": "shallow"
+ },
+ "28d968d7b7b008c0": {
+  "feed": "OpenAI News",
+  "title": "Opening an OpenAI Office in Canada",
+  "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "date": "2026-12-22",
+  "tier": "low_priority",
+  "why": "A standard corporate real estate and geographic hiring announcement with zero technical content.",
+  "points": [
+   "OpenAI opened a regional engineering and business office in Toronto, Canada."
+  ],
+  "published_on": "2026-12-22",
+  "reject_reason": "marketing"
+ },
+ "2f219fe512840085": {
+  "feed": "MIT News (AI)",
+  "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+  "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+  "date": "2026-12-22",
+  "tier": "must_read",
+  "why": "Directly parallels your blast-furnace work by using RL-driven constrained optimization on physical process equipment under fluctuating inputs.",
+  "points": [
+   "Reinforcement learning controls electrolyzer ramp rates against volatile grid power prices, reducing material wear by 60%.",
+   "Demonstrates multi-objective balancing between short-term operational energy costs and long-term hardware degradation dynamics.",
+   "Serves as an operational blueprint for industrial process optimization involving physical equipment wear constraints."
+  ],
+  "published_on": "2026-12-22"
+ },
+ "7e34f268833447e6": {
+  "feed": "Cloudflare Blog",
+  "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+  "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+  "date": "2026-12-22",
+  "tier": "worth_a_skim",
+  "why": "Practical infrastructure security post detailing how automated AI agent scanners exploit staging environments and CI preview deployments.",
+  "points": [
+   "REACT incident response observed a 3,000% spike in attacks leveraging agentic offensive frameworks (AOFs).",
+   "Attackers systematically targeted non-production environments like sequential PR preview URLs and unauthenticated platform staging domains.",
+   "Recommends enforcing zero-trust identity gates on ephemeral preview deployments and non-production API routes."
+  ],
+  "published_on": "2026-12-22"
+ },
+ "2b4f40cb21a8290a": {
+  "feed": "ClickHouse",
+  "title": "Lessons From Strict Overcommit on Postgres",
+  "link": "https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres",
+  "date": "2026-12-22",
+  "tier": "must_read",
+  "why": "Essential Linux kernel and backend systems deep-dive on memory overcommit mechanics, OS allocations, and production database reliability.",
+  "points": [
+   "ClickHouse details setting vm.overcommit_memory=2 to prevent Linux OOM-killer from crashing entire Postgres instances.",
+   "Strict overcommit caused unexpected process fork failures after an Ubuntu upgrade increased baseline memory footprints on small VMs.",
+   "Shows how strict overcommit policies trade individual query allocation failures against cluster-wide backend availability."
+  ],
+  "published_on": "2026-12-22"
+ },
+ "bc506cf9765223b4": {
+  "feed": "GitHub Engineering",
+  "title": "What if your data analytics agent can learn in between requests?",
+  "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+  "date": "2026-12-22",
+  "tier": "must_read",
+  "why": "A premier LLM systems architecture breakdown on building asynchronous self-improving agent loops using real user execution logs.",
+  "points": [
+   "Qubot decouples runtime user inference from offline learning loops to prevent per-request latency and token overhead.",
+   "A nightly pipeline normalizes, fingerprints, and scores ad-hoc warehouse queries to automatically expand the agent's few-shot context library.",
+   "Weekly automated reviews parse agent failure logs and propose code and prompt improvements via automated pull requests."
+  ],
+  "published_on": "2026-12-22"
+ },
+ "78cdae99956ccadf": {
+  "feed": "YC Hacker News",
+  "title": "Endometriosis: A Cancer-Like Phenomenon",
+  "link": "https://www.intechopen.com/chapters/1241764",
+  "date": "2026-12-22",
+  "tier": "low_priority",
+  "why": "Biomedical research paper on endometriosis pathology with no relation to engineering or computer science.",
+  "points": [
+   "Discusses benign invasive cellular mechanisms shared between endometriosis and malignant tumors."
+  ],
+  "published_on": "2026-12-22",
+  "reject_reason": "off_topic"
+ },
+ "d260391a0476f72e": {
+  "feed": "Technica",
+  "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+  "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+  "date": "2026-12-22",
+  "tier": "low_priority",
+  "why": "Consumer tech commentary on surveillance risks and smart glasses hardware.",
+  "points": [
+   "Analyzes the societal privacy backlash against camera-enabled smart glasses from Meta and Google."
+  ],
+  "published_on": "2026-12-22",
+  "reject_reason": "off_topic"
+ },
+ "e90cc7a92e91ffe9": {
+  "feed": "YC Hacker News",
+  "title": "Linux on Apple Silicon M1-M6",
+  "link": "https://aurorasilicon.org/",
+  "date": "2026-12-22",
+  "tier": "low_priority",
+  "why": "A distribution release announcement for running Linux on Apple Silicon hardware.",
+  "points": [
+   "Aurora Silicon released a beta installer bringing Linux distributions to Apple Silicon M1 through M6 chips."
+  ],
+  "published_on": "2026-12-22",
+  "reject_reason": "off_topic"
+ },
+ "e2064b9c76cf59b9": {
+  "feed": "Technica",
+  "title": "Robots build solar farms as US solar power growth faces labor shortage",
+  "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+  "date": "2026-12-22",
+  "tier": "low_priority",
+  "why": "General robotics news covering automated mechanical panel placement on solar farms.",
+  "points": [
+   "Robotic panel-handling platforms doubled solar installation throughput to over 600 modules per day."
+  ],
+  "published_on": "2026-12-21",
+  "reject_reason": "off_topic"
+ },
+ "9860aca1658fd431": {
+  "feed": "YC Hacker News",
+  "title": "Bosch launches official heat pump APIs for local and remote access",
+  "link": "https://developer.bosch-homecomfortgroup.com/",
+  "date": "2026-12-22",
+  "tier": "low_priority",
+  "why": "Commercial IoT API announcement for residential heat pump integration.",
+  "points": [
+   "Bosch launched local and cloud REST APIs for smart home and energy management integration with heat pumps."
+  ],
+  "published_on": "2026-12-22",
+  "reject_reason": "off_topic"
+ },
+ "0f46d47e2b102225": {
+  "feed": "Technica",
+  "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+  "link": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+  "date": "2026-12-22",
+  "tier": "low_priority",
+  "why": "Clinical guidelines regarding cardiology and medical risk assessment.",
+  "points": [
+   "AHA and ACC updated lifetime prevention and lifestyle guidelines for cardiovascular disease."
+  ],
+  "published_on": "2026-12-21",
+  "reject_reason": "off_topic"
+ },
+ "d14de1e1f33c0779": {
+  "feed": "YC Hacker News",
+  "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+  "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+  "date": "2026-12-22",
+  "tier": "must_read",
+  "why": "Exceptional low-level runtime performance engineering case study detailing garbage collection and memory compaction techniques.",
+  "points": [
+   "Ruby 4.1 saves 18.4MB on railsbench by expanding GC object slot granularity from 5 fixed sizes to 12 sizes (32B to 1024B).",
+   "Saved 13MB alone by compressing bytecode instruction sequence (iseq) structures.",
+   "Avoids allocating call cache structures for cold methods and dynamically sizes hash array-tables to reduce object overhead."
+  ],
+  "published_on": "2026-12-20"
+ },
+ "12ce2ce351f0cc4f": {
+  "feed": "Technica",
+  "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+  "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+  "date": "2026-12-22",
+  "tier": "low_priority",
+  "why": "Political and policy commentary on local zoning votes against data center construction.",
+  "points": [
+   "Examines voter opposition to regional data center infrastructure projects during recent elections."
+  ],
+  "published_on": "2026-12-21",
+  "reject_reason": "off_topic"
  }
 }
