@@ -10062,5 +10062,61 @@
   "why": "",
   "points": [],
   "published_on": "2026-12-13"
+ },
+ "e71c5e1a39265e2b": {
+  "url": "https://www.semanticscholar.org/paper/Beyond-Data-Schedule%3A-Fast-LLM-Pretraining-on-Data-Li-Zhang/adab9a908f710d79387abdd7c880522c2a6ef347",
+  "title": "[PDF] Beyond Data Schedule: Fast LLM Pretraining on Data Mixtures by Loss-Reweighting | Semantic Scholar",
+  "domain": "semanticscholar.org",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-22",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-10-23"
+ },
+ "f916877f90b4fa17": {
+  "url": "https://allanyz.com/writing/dataloader/",
+  "title": "A Tale of Weird Loss Curves and Dataloaders · Allan Zhang",
+  "domain": "allanyz.com",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-22",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-17"
+ },
+ "05d198b7bb80f54b": {
+  "url": "https://arxiv.org/abs/2611.13560",
+  "title": "[2611.13560] Are Dense Rewards Worth Their Tokens in GRPO?",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-22",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-10"
+ },
+ "d5dba5e091d76c67": {
+  "url": "https://arxiv.org/html/2611.18956",
+  "title": "Supercharging Olmo-core for Efficient and Scalable MoE Training",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-22",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-13"
+ },
+ "824e4d8c1080c444": {
+  "url": "https://deepwiki.com/mit-han-lab/EvolvingInfra",
+  "title": "mit-han-lab/EvolvingInfra | DeepWiki",
+  "domain": "deepwiki.com",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-22",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-11"
  }
 }
