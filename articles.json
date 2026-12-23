@@ -119650,5 +119650,185 @@
    "The Department of Justice last week invoked the recently passed Bipartisan American Affordability and Jobs Act and its changes to the permitting process to defend the federal government in a lawsuit from the Lummi Nation over the desecration of ancestral burial grounds at Point Roberts, Washington. It’s the first example of the federal government citing the law to defend itself in litigation over harm to sacred Indigenous sites—something tribes warned Congress would happen if the bill was passed."
   ],
   "published_on": "2026-12-23"
+ },
+ "0157219599a91a20": {
+  "feed": "YC Hacker News",
+  "title": "Shellvetica",
+  "link": "https://eieio.games/shellvetica/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The Shellvetica Font Operating System _____ _ _ ______ _ _ __ ________ _______ _____ _____ / ____| | | | ____| | | |\\ \\ / / ____|__ __|_ _/ ____| /\\ | (___ | |__| | |__ | | | | \\ \\ / /| |__ | | | || | / \\ \\___ \\| __ | __| | | | | \\ \\/ / | __| | | | || | / /\\ \\ ____) | | | | |____| |____| |___\\ / | |____ | | _| || |____ / ____ \\ |_____/|_| |_|______|______|______\\/ |______| |_| |_____\\_____/_/ \\_\\ The Shellvetica Font Operating System Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "70d1a57d32e96ba1": {
+  "feed": "Technica",
+  "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+  "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "With Democrats set to take control of Congress in less than two weeks, SpaceX sought Wednesday to head off a simmering controversy over its control of Starlink internet service in Ukraine by issuing a lengthy statement on its website . \"It’s important to clarify SpaceX’s involvement and support for Ukraine, and to directly address misinformation about Starlink and Starshield in Ukraine,\" the company said at the beginning of the statement."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "47c8b3394061b9a3": {
+  "feed": "OpenAI News",
+  "title": "Animating worlds",
+  "link": "https://openai.com/index/animating-worlds",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Animating worlds | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI What you are about to see was created by humans using one of our Voyager models."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "ac72e536692738eb": {
+  "feed": "Cloudflare Blog",
+  "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+  "link": "https://blog.cloudflare.com/tepd-disaggregation/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Cloudflare Workers AI hosts serverless endpoints for frontier open-weight large language models (LLMs), including GLM 5.3, Inkling 2 Small, Gemma 4 26B, and DeepSeek-V4.1-Flash-1214, among others. We previously discussed how we efficiently serve frontier LLMs using prefill-decode (PD) disaggregation , which allows us to independently scale compute-bound prefill and memory-bound decode based on real-time traffic patterns."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "5e3fc2b2ad03a705": {
+  "feed": "Fly.io",
+  "title": "A Penny for Your Bots",
+  "link": "https://fly.io/blog/a-penny-for-your-bots/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "If you’re reading this, chances are great that you’re building something that we think you should build on a Sprite. Fly.io people are now running our company and personal projects on Sprites 2 and—yeah, we’re marking our own homework here—we think they’re fun. Of course, many of you are out there trying to build businesses that, you know, make money."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "459ef0743af02b1c": {
+  "feed": "Ramp",
+  "title": "Advent of Security ☃️",
+  "link": "https://builders.ramp.com/post/advent-of-security",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Bringing holiday cheer and a bit of whimsy to the team sport of securing Ramp, or how to convince 400 engineers to give up sudo with one neat trick."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "5044073a2b104c54": {
+  "feed": "Dropbox Tech",
+  "title": "Shaping how AI tools save files: Building the MCP upload standard with Claude",
+  "link": "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "When you create a report in an AI app, you still need to get it into Dropbox for your team to review. Until now, that often meant downloading the report from the chat and uploading it to your team’s Dropbox folder. And, if you revise the report after getting feedback, you may have to do it all again so everyone has the latest copy. As we evolve Dropbox to help people do more with their files , we want to make it easier for work that starts in an AI app to continue where the team already works."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "2dddb68f85802e6d": {
+  "feed": "YC Hacker News",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Hacker News sentiment towards AI labs Adrian Krebs Blog About Subscribe Hacker News sentiment towards AI labs I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model. Published Dec 23, 2026 Updated Dec 23, 2026 Sentiment and discussion volume by AI lab Share of the comments naming a lab that praise or criticize the company."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "c1acc2c1cde9f076": {
+  "feed": "Technica",
+  "title": "One of the most intricate planetary missions ever stung by its own complexity",
+  "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The European Space Agency says its BepiColombo spacecraft failed to jettison a sunshield after arriving in orbit around Mercury last month, a snag that could curtail a subset of the $2 billion mission's planned science operations. Engineers are studying the problem, but they may not have any solid answers for at least several weeks. BepiColombo and Mercury are entering a period of solar conjunction, when the planet passes behind the Sun from the perspective of Earth."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "e5f811cdf98a4299": {
+  "feed": "YC Hacker News",
+  "title": "We are entering the software singularity",
+  "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Boris Cherny's Blog We are entering the software singularity | Boris Cherny’s Blog Boris Cherny's Blog About We are entering the software singularity December 21, 2026 In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior."
+  ],
+  "published_on": "2026-12-22"
+ },
+ "a22e85875d454a88": {
+  "feed": "Technica",
+  "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+  "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situation is like \"putting treacle rather than oil into a machine.\" Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "d4358d66df507f24": {
+  "feed": "YC Hacker News",
+  "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+  "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Reverse-engineering a tiny 1980s chip that plays Christmas tunes Ken Shirriff's blog Computer history, restoring vintage computers, IC reverse engineering, and whatever Reverse-engineering a tiny 1980s chip that plays Christmas tunes For the holidays, I decapped a chip that plays three Christmas melodies. The UM66T melody chip from the 1980s was designed for applications such as greeting cards and toys."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "c24083719180064d": {
+  "feed": "Technica",
+  "title": "Hundreds of papers include randomly generated data",
+  "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The polymath and computer pioneer John von Neumann once wrote, “Anyone who considers arithmetical methods of producing random digits is, of course, in the state of sin.” That’s because random numbers produced by a computer aren’t really random. They’re generated through a procedure based on a seed, and a list of random numbers generated from the same seed will always be the same."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "c6aedf67deb04fc6": {
+  "feed": "YC Hacker News",
+  "title": "Paged Out Issue #10 [pdf]",
+  "link": "https://pagedout.institute/download/PagedOut_010.pdf",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "%PDF-2.0 %�쏢 %%Invocation: gs -sDEVICE=pdfwrite -dCompatibilityLevel=2.0 -dPDFSETTINGS=/prepress -dAutoRotatePages=/None -dEmbedAllFonts=true -dSubsetFonts=true -dCompressFonts=true -dColorConversionStrategy=/LeaveColorUnchanged -dProcessColorModel=/DeviceRGB %%+ -dHaveTransparency=true -dPreserveOverprintSettings=true -dAutoFilterColorImages=true -dAutoFilterGrayImages=true -dAutoFilterMonoImages=false -dDownsampleColorImages=true -dDownsampleGrayImages=true -dDownsampleMonoImages=true %%+ -dColorImageDownsampleType=/Bicubic -dGrayImageDownsampleType=/Bicubic -dMonoImageDownsampleType=/Subsample -dColorImageResolution=720 -dGrayImageResolution=720 -dMonoImageResolution=2880 -dEncodeMonoImages=true -dMonoImageFilter=/CCITTFaxEncode %%+ -dCompressPages=true -dUseFlateCompression=true -dOptimize=true -dDetectDuplicateImages=true -dPreserveAnnots=true -dPreserveMarkedContent=true -dNOINTERPOLATE -dAntiAliasColorImages=false -dAntiAliasGrayImages=false -dAntiAliasMonoImages=false %%+ -dGraphicsAlphaBits=1 -dTextAlphaBits=1 -dAlignToPixels=0 -dGridFitTT=2 -dNOPAUSE -dQUIET -dBATCH -sOutputFile=?"
+  ],
+  "published_on": "2026-12-23"
+ },
+ "1ba3804944262ff8": {
+  "feed": "Technica",
+  "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+  "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "After the US passed sweeping export controls to crack down on Chinese chip smuggling , China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported . If that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls."
+  ],
+  "published_on": "2026-12-23"
  }
 }
