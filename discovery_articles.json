@@ -10118,5 +10118,116 @@
   "why": "",
   "points": [],
   "published_on": "2026-11-11"
+ },
+ "420cbc9a6bdab725": {
+  "url": "https://arxiv.org/pdf/2511.21622",
+  "title": "On the Origin of Algorithmic Progress in AI:Evidence from Language Model Pre-Training",
+  "domain": "arxiv.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-23",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-11-10"
+ },
+ "b100e339916ef945": {
+  "url": "https://kenashe.ai/blog/2026-10-28-muongs-relaxes-weight-norm-control-without-giving-up-training-speed/",
+  "title": "MuonGS relaxes weight-norm control without giving up training speed – Ken Ashe",
+  "domain": "kenashe.ai",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-23",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-10-28"
+ },
+ "16ff4aab8e4c2475": {
+  "url": "https://arxiv.org/abs/2611.24963",
+  "title": "[2611.24963] Physics of Language Models: Part 4.2, Canon Layers at Scale where Synthetic Pretraining Resonates in Reality",
+  "domain": "arxiv.org",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-23",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-12"
+ },
+ "d04b0713e358c8b4": {
+  "url": "https://doi.org/10.1109/tnnls.2026.3755247",
+  "title": "Reinforcement Learning for Large Language Models: A Comprehensive Survey on Fine-Tuning, Alignment, and Optimization",
+  "domain": "doi.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-23",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-01"
+ },
+ "dd4ad0a91b9e02b2": {
+  "url": "https://arxiv.org/abs/2611.18075",
+  "title": "[2611.18075] Zero-SM NCCL: A Systematic Guide to Designing and Deploying SM-Free GPU Communication",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-23",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-13"
+ },
+ "e7c1cee8d3d53443": {
+  "url": "https://arxiv.org/abs/2612.27662",
+  "title": "[2612.27662] Leveraging Collective Communication to Relieve Straggler Situation in Hybrid Parallel LLM Training",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-23",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-16"
+ },
+ "9370217f978a7593": {
+  "url": "https://arxiv.org/abs/2612.20117",
+  "title": "[2612.20117] TRIAD: An INC-Native Transport with In-band Resource Coordination",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-23",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-12"
+ },
+ "7a04d1d9d8ad5f59": {
+  "url": "https://arxiv.org/html/2611.10984",
+  "title": "Network Contention-Aware Dynamic Optimizer for AI Accelerator Collective Communication",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-23",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-07"
+ },
+ "14b8aa2d1c289467": {
+  "url": "https://hotrepo.ai/deepseek-ai/DeepInfer",
+  "title": "deepseek-ai/DeepInfer: DeepSeek's serving stack for large-scale inference | HotRepo",
+  "domain": "hotrepo.ai",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-23",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-10-24"
+ },
+ "3d7ed95b138d7f38": {
+  "url": "https://doi.org/10.5281/zenodo.23735147",
+  "title": "Inference Fabric: A throughput-first GPU inference pipeline on consumer NVIDIA hardware: broker, saturated runtime, completion, vector store | Zenodo",
+  "domain": "doi.org",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-23",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-10-28"
  }
 }
