@@ -119482,5 +119482,173 @@
    "Highlights safehttpx, a Python utility built on HTTPX to safely stream outbound HTTP requests."
   ],
   "published_on": "2026-12-21"
+ },
+ "caf11fb46704aa2d": {
+  "feed": "YC Hacker News",
+  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+  "link": "https://github.com/erfanzar/inferrex",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "GitHub - erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "eb57984e46fa8296": {
+  "feed": "Technica",
+  "title": "US AI regulations, from principles to (a lack of) actions",
+  "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Should the US regulate artificial intelligence software? And if so, to what end? It's a question deeply tied to national politics right now, as the Trump administration's anti-regulatory approach is running headlong into a new Congress demanding accountability. Meanwhile, states are trying to make up for the lack of federal action, and the Nvidia scandal continues to dominate the news."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "e9e50463739e9336": {
+  "feed": "Google Research",
+  "title": "Transforming raw NMR spectra into precise molecular structures",
+  "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Transforming raw NMR spectra into precise molecular structures Skip to main content Explore our many areas of focus Explore all research areas Applied AI & sciences AI for Education Earth AI Health AI Science AI Sustainability & crisis resilience Foundational ML & algorithms Algorithms & theory Information retrieval Machine intelligence Machine perception Natural language processing People, systems & quantum AI Human-computer interaction and visualization Networking Quantum AI Responsible AI Anti abuse Software engineering Software systems Learn More Publications Projects Building a collaborative ecosystem Datasets Access high-quality datasets to accelerate your research."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "db812162e11990c5": {
+  "feed": "MIT News (AI)",
+  "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+  "link": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Samuel R. Madden ’99, MEng ’99, the inaugural College of Computing Distinguished Professor of Computing at MIT, has been named the new head of the MIT Department of Electrical Engineering and Computer Science (EECS), effective Jan. 16, 2027. “Sam is an accomplished, thoughtful scholar and leader. His commitment to excellence and ability to bring academic and industry perspectives together make him exceptionally well suited as the next leader of EECS,” says Dan Huttenlocher, dean of the MIT Schwarzman College of Computing and the Panasonic Professor of Electrical Engineering and Computer Science."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "1fee6f221105f7ff": {
+  "feed": "Simon Willison",
+  "title": "Quoting Boris Cherny",
+  "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "ac2b8eea8e289ab5": {
+  "feed": "Modal Blog",
+  "title": "Expanding Availability of RBAC, Audit Logs, SSO, and SCIM for Modal Workspaces",
+  "link": "https://modal.com/blog/expanding-availability-of-rbac-audit-logs-sso-and-scim-for-modal-workspaces",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Expanding Availability of RBAC, Audit Logs, SSO, and SCIM for Modal Workspaces Skip to content MiniMax M4 is now available on Model APIs: 3T-class frontier intelligence at a fraction of the cost. MiniMax M4 is now available on Model APIs: 3T-class frontier intelligence at a fraction of the cost. Learn more Download mark as .svg Download lockup as .svg Go to brand kit Product Resources Customers Pricing Docs Log in Sign up Product Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security Featured models MiniMax M4 Kimi K3.1 Pro GLM 5.4 DeepSeek v4.1 Flash 1017 See all models Tools GPU Glossary A fast guide to GPU concepts Modal-Bench Agents ranked on real Modal tasks LLM Engine Advisor Find the right setup to serve your LLM Resources Blog Changelog Startup Credits Partners Slack Community Company About Careers Events Featured Scaling to 1 million concurrent sandboxes in seconds Engineering Product Product Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security Featured models MiniMax M4 Kimi K3.1 Pro GLM 5.4 DeepSeek v4.1 Flash 1017 See all models Resources Tools GPU Glossary A fast guide to GPU concepts Modal-Bench Agents ranked on real Modal tasks LLM Engine Advisor Find the right setup to serve your LLM Resources Blog Changelog Startup Credits Partners Slack Community Company About Careers Events Featured Scaling to 1 million concurrent sandboxes in seconds Engineering Customers Pricing Docs Log in Sign up Introduction Role-Based Access Control (RBAC) Audit Logs Single Sign-On (SSO) and System for Cross-Domain Identity Management (SCIM) More to come!"
+  ],
+  "published_on": "2026-12-23"
+ },
+ "1dbe473a80561a27": {
+  "feed": "YC Hacker News",
+  "title": "Tell HN: Claude Is Stopping My Everything",
+  "link": "https://news.ycombinator.com/item?id=51019938",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Tell HN: Claude Is Stopping My Everything | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login Tell HN: Claude Is Stopping My Everything 1240 points by cik 8 hours ago | past | favorite | 512 comments Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "bc6bfb93b51fc346": {
+  "feed": "Technica",
+  "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+  "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "SpaceX took another key step this week toward full and rapid reusability with the safe return of both the first and second stages of its massive Starship rocket. Now nearly a quarter of a century old, SpaceX has spent every year bending its every effort toward this goal. And what an effort it has been. Seeking to build not just the most powerful rocket in the world but to optimize it to launch, land, and launch again in short order is akin to taking the steepest path up the tallest mountain."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "d42adcb803fc80b4": {
+  "feed": "YC Hacker News",
+  "title": "Undocumented Hacker News Features",
+  "link": "https://github.com/minimaxir/hacker-news-undocumented",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "GitHub - minimaxir/hacker-news-undocumented: Some of the hidden norms about Hacker News not otherwise covered in the Guidelines and the FAQ. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "c4992319b6a623d6": {
+  "feed": "Technica",
+  "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+  "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Digital records uncovered by ProPublica show how the cryptocurrency firm Donald Trump started with his sons has served as a conduit to rapidly move hundreds of millions of dollars to the president and his family, sometimes from people with checkered pasts or who needed a favorable ruling from his administration. Trump’s financial disclosure told the world how much he made from the company, World Liberty Financial."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "a8f7dfc4bab69562": {
+  "feed": "YC Hacker News",
+  "title": "OpenAI also becomes unusable – what next?",
+  "link": "https://news.ycombinator.com/item?id=51025085",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "OpenAI also becomes unusable – what next? | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login OpenAI also becomes unusable – what next? 25 points by bestouff 34 minutes ago | past | favorite | 17 comments I'm maintaining a not-very-used-anymore tool for generating ext2 filesystems. I'd like it to continue to work well for people still interested."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "7eec5c1431dd1f0b": {
+  "feed": "Technica",
+  "title": "Slate starts truck production, says deliveries will start in 2026",
+  "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Deadlines are dangerous things. They sound completely reasonable when you set one—the end of 2026, say—and then get on with all the other thing you have to do. Next thing you know, it’s December, 2026 is almost done, but that thing you promised to do? Still not finished yet. But enough about me and the things I was supposed to write. Car companies are unlikely to feel the urge to procrastinate the way writers do, but they set deadlines, too."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "96dc5e10ac3d4ac5": {
+  "feed": "YC Hacker News",
+  "title": "Companies Race to Make Their Cochlear Implants Invisible",
+  "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "--> Raven.config('https://6b64f5cc8af542cbb920e0238864390a@sentry.io/147999').install(); Fully Implantable Cochlear Implant Devices Are Coming to Market - IEEE Spectrum IEEE.org IEEE Xplore IEEE Standards IEEE Job Site More Sites Sign In Join IEEE Companies Race to Make Their Cochlear Implants Invisible Share FOR THE TECHNOLOGY INSIDER Search: Explore by topic Aerospace AI Biomedical Climate Tech Computing Consumer Electronics Energy History of Technology Robotics Semiconductors Telecommunications Transportation IEEE Spectrum FOR THE TECHNOLOGY INSIDER Topics Aerospace AI Biomedical Climate Tech Computing Consumer Electronics Energy History of Technology Robotics Semiconductors Telecommunications Transportation Sections Features News Opinion Careers DIY Engineering Resources More Newsletters Special Reports Collections Explainers Top Programming Languages Robots Guide ↗ IEEE Job Site ↗ For IEEE Members Current Issue Magazine Archive The Institute The Institute Archive For IEEE Members Current Issue Magazine Archive The Institute The Institute Archive IEEE Spectrum About Us Contact Us Reprints & Permissions ↗ Advertising ↗ Follow IEEE Spectrum Support IEEE Spectrum IEEE Spectrum is the flagship publication of the IEEE — the world’s largest professional organization devoted to engineering and applied sciences."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "8dda392ff7c5563b": {
+  "feed": "Technica",
+  "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+  "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+  "date": "2026-12-23",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The Department of Justice last week invoked the recently passed Bipartisan American Affordability and Jobs Act and its changes to the permitting process to defend the federal government in a lawsuit from the Lummi Nation over the desecration of ancestral burial grounds at Point Roberts, Washington. It’s the first example of the federal government citing the law to defend itself in litigation over harm to sacred Indigenous sites—something tribes warned Congress would happen if the bill was passed."
+  ],
+  "published_on": "2026-12-23"
  }
 }
