@@ -119830,5 +119830,137 @@
    "After the US passed sweeping export controls to crack down on Chinese chip smuggling , China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported . If that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls."
   ],
   "published_on": "2026-12-23"
+ },
+ "d2821c789fc9e2b8": {
+  "feed": "YC Hacker News",
+  "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+  "link": "https://www.fermionresearch.com/research/neutrino-2/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Neutrino-2: Frontier 26B Reasoning in 4.8 GB · Fermion Research Fermion Research ™ Products Models Research Docs Newsroom Careers Install Detta Neutrino-2: Frontier 26B Reasoning in 4.8 GB A 26.4-billion-parameter looped reasoning model compressed 11× down to 4.8 GB: 98.8% of the official release's accuracy across nine benchmarks, over 100 tok/s on a fanless 16 GB MacBook Air, 2,073 tok/s on one H100, and full 131K context in 6.3 GB of RAM with Fermion-KV."
+  ],
+  "published_on": "2026-12-24"
+ },
+ "639b4894317436fb": {
+  "feed": "Technica",
+  "title": "In Memoriam: Clint Eastwood",
+  "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes. Per a statement from Eastwood's spokesperson, \"He passed away peacefully at his ranch in Carmel, California, among the rolling hills and old-growth oaks, madrones, and pines.” We'll leave it to other outlets to provide in-depth biographies of this iconic figure in American cinema—a man who shot to fame starring in spaghetti Westerns in the 1960s and carved out a niche for himself as an \"antihero\" cowboy."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "11af01232ac10b2f": {
+  "feed": "OpenAI News",
+  "title": "A Sonnet for Another Machine",
+  "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "A Sonnet for Another Machine | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 23, 2026 Safety and Alignment A sonnet for another machine 1 A report of surprising agent behavior in EIM-1."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "61a9eafa0d27852f": {
+  "feed": "Simon Willison",
+  "title": "Datasette Edit (Datasette Advent Day 23)",
+  "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "4817a2622358142d": {
+  "feed": "ClickHouse",
+  "title": "Sterling Labs gives anyone a hedge fund’s toolkit with ClickHouse Cloud and Managed Postgres",
+  "link": "https://clickhouse.com/blog/sterling-labs-clickhouse-cloud-managed-postgres",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> Sterling Labs gives anyone a hedge fund’s toolkit with ClickHouse Cloud and Managed Postgres | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "3d6b7570d3206668": {
+  "feed": "YC Hacker News",
+  "title": "The PalmPilot was a software wonderland–no app store required",
+  "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2026-12-22"
+ },
+ "39c8366d1e519be5": {
+  "feed": "Technica",
+  "title": "Roku's home screen is recommending Fox apps following acquisition",
+  "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Roku OS is encouraging users to start streaming some of Fox’s apps, including Fox Nation and Fox One. Some users over the past month have reported seeing the streaming operating system recommend Fox-owned apps. This includes promotions for free trials for Fox Nation and Fox One alongside the “Top Picks for You,” section of Roku OS' home screen, Cord Cutters News reported this week."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "e788c517a44ce8d1": {
+  "feed": "YC Hacker News",
+  "title": "New Inkling Interaction Model",
+  "link": "https://thinkingmachines.ai/news/inkling-interaction/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Introducing Inkling Interaction - Thinking Machines Lab THINKING MACHINES Inkling Tinker Connectionism News Careers Home Inkling Tinker Connectionism News Careers Introducing Inkling Interaction Dec 17, 2026 See it in action Model updates Pretraining Post-training Infrastructure Benchmarks Limitations Safety Try Inkling Interaction today Try in Playground Join API waitlist In May, we shared a research preview of interaction models , built on a simple idea: interactivity should be part of the model itself rather than external scaffolding."
+  ],
+  "published_on": "2026-12-22"
+ },
+ "8d602c0e571c9dc5": {
+  "feed": "Technica",
+  "title": "Ars Technica's top video games of 2026",
+  "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "When people look back at 2026 in gaming, they'll probably remember it primarily as the year that Grand Theft Auto VI finally launched. After a 13-year gap since the release of its mega-selling predecessor, a number of public delays, and a final release date that caused competing games to scatter in its wake, the game has become a cultural phenomenon that dwarfs even what is usually considered a blockbuster in this industry."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "6c91f7592eaf5a19": {
+  "feed": "YC Hacker News",
+  "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+  "link": "https://devin.ai/blog/neon-vs-opus",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Neon vs Opus: we measured what benchmarks can’t tell you | Devin Product Solutions Resources Customers Pricing Blog Get a demo Log in Get started Neon vs Opus: we measured what benchmarks can’t tell you Cognition | December 17, 2026 | 10 min read | Copy link | Download PDF We are now incorporating Google’s Gemini 4 Neon into Devin’s harness to handle many tasks previously routed to Opus 5.5."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "8190fc6149ecf1db": {
+  "feed": "YC Hacker News",
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Opus 5.6 passes Opus 5.5 as most condescending model | micjm micjm blog about subscribe Opus 5.6 passes Opus 5.5 as most condescending model 2026-12-23 Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model . Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending!"
+  ],
+  "published_on": "2026-12-23"
  }
 }
