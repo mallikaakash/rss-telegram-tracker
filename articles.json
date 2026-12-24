@@ -120081,5 +120081,77 @@
   ],
   "published_on": "2026-12-24",
   "reject_reason": "shallow"
+ },
+ "b37816112f406033": {
+  "feed": "YC Hacker News",
+  "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+  "link": "https://github.com/openai/codex/issues/70477",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Models generate MIDI, music notation, or compose music at all without using the \"sound\" plugin · Issue #70477 · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place."
+  ],
+  "published_on": "2026-12-24"
+ },
+ "7ddd194c30394f37": {
+  "feed": "Technica",
+  "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+  "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "One of the best animal documentaries last year was National Geographic's Underdogs . Narrated with hilarious irreverence by Ryan Reynolds—the anti-Richard Attenborough—the five-part series highlighted nature’s less cool and majestic creatures: the outcasts and benchwarmers, more noteworthy for their “unconventional hygiene choices” and “unsavory courtship rituals.” It was like The Suicide Squad or Thunderbolts* , except these creatures actually exist."
+  ],
+  "published_on": "2026-12-24"
+ },
+ "026de195031cf1b0": {
+  "feed": "YC Hacker News",
+  "title": "Open-source AI backers are organizing for a Washington fight",
+  "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Open-source AI backers are organizing for a Washington fight | Semafor Events Email Briefings Home Politics Business Tech Energy Gulf China Africa Media Healthcare CEO Signal Semafor World Economy Events EmailÂ Briefings Shows About SpeakersÂ Bureau Careers Privacy Â© 2026 Semafor Inc. Home Politics Business Tech Energy Gulf China Africa Media Healthcare CEO Signal Semafor World Economy Events EmailÂ Briefings Shows About SpeakerÂ Bureau Careers Privacy Â© 2026 Semafor Inc."
+  ],
+  "published_on": "2026-12-23"
+ },
+ "ec44997c4b82bf86": {
+  "feed": "YC Hacker News",
+  "title": "Getting Started with Open Models",
+  "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Getting started with open models · GitHub Skip to content --> Search Gists Search Gists All gists Back to GitHub Sign in Sign up Sign in Sign up You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session."
+  ],
+  "published_on": "2026-12-21"
+ },
+ "ed71a8a4f38babb6": {
+  "feed": "YC Hacker News",
+  "title": "Backdoor in upstream anacron since Dec 2025",
+  "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "oss-security - backdoor in upstream anacron since Dec 2025 Products Openwall GNU/*/Linux server OS Linux Kernel Runtime Guard John the Ripper password cracker Free & Open Source for any platform in the cloud Pro for Linux Pro for macOS Wordlists for password cracking passwdqc policy enforcement Free & Open Source for Unix Pro for Windows (Active Directory) yescrypt KDF & password hashing yespower Proof-of-Work (PoW) crypt_blowfish password hashing phpass ditto in PHP tcb better password shadowing Pluggable Authentication Modules scanlogd port scan detector popa3d tiny POP3 daemon blists web interface to mailing lists msulogin single user mode login php_mt_seed mt_rand() cracker Services Publications Articles Presentations Resources Mailing lists Community wiki Source code repositories (GitHub) File archive & mirrors How to verify digital signatures OVE IDs What's new Follow @Openwall on Twitter for new release announcements and other news [<prev] [next>] [day] [month] [year] [list] Message-ID: <CAHe7fjLt4GbuJA3_iifaV3HcXJ7fZVisknayqD_0VQ5Doa+E_A@mail.gmail.com> Date: Wed, 23 Dec 2026 23:59:00 -0800 From: Charlie Schaezlein <cschaez@...gle.com> To: oss-security@...ts.openwall.com Cc: Joshua Graham <jpginc@...gle.com>, Anthony Weems <amlw@...gle.com>, Drew Monroe <drewmonroe@...gle.com> Subject: backdoor in upstream anacron since Dec 2025 Hello, During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53."
+  ],
+  "published_on": "2026-12-24"
+ },
+ "e858143899b79d2c": {
+  "feed": "YC Hacker News",
+  "title": "Roc is sans-io",
+  "link": "https://arjunbajaj.com/roc-is-sans-io/",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Roc is sans-io Â· Arjun Bajaj Roc is sans-io by Arjun Bajaj Roc is a new programming language that just hit v0.1 . As its landing page would tell you, it is a fast, friendly, functional language. Roc was created by Richard Feldman. He is also the host of the fantastic podcast Software Unscripted , likely where I first heard about Roc many years ago. I have been following Roc from afar for a few years, but never quite tried it out."
+  ],
+  "published_on": "2026-12-24"
  }
 }
