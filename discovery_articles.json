@@ -10229,5 +10229,56 @@
   "why": "",
   "points": [],
   "published_on": "2026-10-28"
+ },
+ "2fd5c9d16b914d73": {
+  "url": "https://arxiv.org/abs/2610.34951",
+  "title": "Improving Reasoning with Rollout Agreement for Group-Based Policy Optimization",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-24",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-10-26"
+ },
+ "bdc96a7aa019b350": {
+  "url": "https://keyu-wang-2002.github.io/blog/open-frontier-pretrain/?curius=5775",
+  "title": "Notes on Learning Open Frontier Pre-training · Keyu Wang",
+  "domain": "keyu-wang-2002.github.io",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-24",
+  "tier": "skip",
+  "why": "The excerpt cuts off during the introductory preamble without delivering any concrete engineering data, experimental findings, or technical takeaways.",
+  "points": [],
+  "published_on": "2026-12-22",
+  "reject_reason": "shallow"
+ },
+ "359f6b3da2fd67a8": {
+  "url": "https://arxiv.org/abs/2612.25872",
+  "title": "[2612.25872] Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-24",
+  "tier": "hidden_gem",
+  "why": "A rigorous, surprising empirical study that debunks the hype around weight-space programming by demonstrating it functions merely as a format and termination patch rather than a true replacement for reinforcement learning.",
+  "points": [
+   "Disentangles format errors from reasoning quality using Format-Content Split (FCS), showing WSP improves only 1 of 20 settings with parsed base answers compared to 12 of 20 for GRPO.",
+   "Ablation reveals WSP gains primarily come from rescaling embeddings of just 1-2 tokens (such as end-of-turn or answer tags) to alter stopping behavior.",
+   "Shows that training-free constrained decoding matches WSP's performance gains without modifying model weights."
+  ],
+  "published_on": "2026-12-16"
+ },
+ "23feca7b28b37ab1": {
+  "url": "https://sreday.com/2026-amsterdam-q4/Luca_Berton_The_Production_AI_Expert_The_GPU_Is_Not_Your_SLO_Reliability_Engineering_for_Production_",
+  "title": "Luca Berton: The GPU Is Not Your SLO: Reliability Engineering for Production AI | SREday Amsterdam 2026 Q4",
+  "domain": "sreday.com",
+  "query": "A deep technical postmortem or war story about running large-scale GPU training or inference infrastructure in production, from a small team or individual, not a big lab's PR blog.",
+  "date": "2026-12-24",
+  "tier": "skip",
+  "why": "The transcript snippet consists almost entirely of speaker self-introduction, podcast promotion, and high-level mentions of standard tools without technical depth.",
+  "points": [],
+  "published_on": "2026-12-07",
+  "reject_reason": "shallow"
  }
 }
