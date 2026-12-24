@@ -119962,5 +119962,124 @@
    "Opus 5.6 passes Opus 5.5 as most condescending model | micjm micjm blog about subscribe Opus 5.6 passes Opus 5.5 as most condescending model 2026-12-23 Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model . Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending!"
   ],
   "published_on": "2026-12-23"
+ },
+ "7e080304ea3dd330": {
+  "feed": "YC Hacker News",
+  "title": "Judge bans Meta glasses in the Netherlands",
+  "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+  "date": "2026-12-24",
+  "tier": "low_priority",
+  "why": "Covers legal and consumer privacy rulings regarding smart glasses, completely outside your ML and infra focus.",
+  "points": [
+   "Dutch court issued an immediate ban on Meta glasses over GDPR compliance and bystander data capture."
+  ],
+  "published_on": "2026-12-24",
+  "reject_reason": "off_topic"
+ },
+ "f278851f40e09ed5": {
+  "feed": "Technica",
+  "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+  "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+  "date": "2026-12-24",
+  "tier": "low_priority",
+  "why": "Astrophysics and planetary spectroscopy research with no relevance to ML systems or industrial optimization.",
+  "points": [
+   "OSIRIS-APEX captured Earth crescent spectra to establish ocean-glint signatures for exoplanet detection."
+  ],
+  "published_on": "2026-12-24",
+  "reject_reason": "off_topic"
+ },
+ "bb32aec20a7e73c0": {
+  "feed": "MIT News (AI)",
+  "title": "MIT at COP31: Progress beyond the negotiating table",
+  "link": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+  "date": "2026-12-24",
+  "tier": "low_priority",
+  "why": "Climate policy conference recap lacking any engineering, algorithmic, or systems optimization substance.",
+  "points": [
+   "COP31 saw informal agreements on carbon pricing coalitions and targets to raise electricity's share of global energy to 35% by 2035."
+  ],
+  "published_on": "2026-12-24",
+  "reject_reason": "off_topic"
+ },
+ "d259095bd86aa2f9": {
+  "feed": "YC Hacker News",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "date": "2026-12-24",
+  "tier": "must_read",
+  "why": "Strategically critical shift in the LLM ecosystem detailing Nvidia's foundation model strategy and chip rental model.",
+  "points": [
+   "Nvidia is pivoting to frontier open models across language (Nemotron), physical AI (Cosmos), robotics (Groot), and biology (BioNeMo).",
+   "Mistral 5 Flash (422B) and Nano were jointly pretrained with Nvidia's Nemotron team on the DSX platform.",
+   "Nvidia plans to shift toward renting rather than selling chips where export/end-use concerns arise."
+  ],
+  "published_on": "2026-12-24"
+ },
+ "141812b25c439a93": {
+  "feed": "Technica",
+  "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+  "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+  "date": "2026-12-24",
+  "tier": "low_priority",
+  "why": "Consumer tech editorial regarding hardware pricing and gadget fatigue.",
+  "points": [
+   "Critiques expensive 2026 consumer devices like the $4,300 Surface Laptop Ultra as poor value upgrades."
+  ],
+  "published_on": "2026-12-24",
+  "reject_reason": "off_topic"
+ },
+ "c820671ce05e5e4c": {
+  "feed": "YC Hacker News",
+  "title": "The Hackintosh Is Back",
+  "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+  "date": "2026-12-24",
+  "tier": "worth_a_skim",
+  "why": "Fascinating systems engineering deep dive on running macOS on a 128-core Arm server with custom GPU compute drivers.",
+  "points": [
+   "Patched the XNU kernel to bypass its legacy 64-core ceiling, booting 126 cores of an Ampere Altra Max CPU on macOS.",
+   "Developed custom Metal drivers for discrete AMD GPUs, running local inference on Llama 3.2 3B faster than an M4 Mac mini.",
+   "Achieved 1.5 TFLOPS FP64 on HPL using bare-metal arm64 macOS without Apple Silicon."
+  ],
+  "published_on": "2026-12-24"
+ },
+ "8d51db9254f96579": {
+  "feed": "Technica",
+  "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+  "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+  "date": "2026-12-24",
+  "tier": "low_priority",
+  "why": "Aerospace journalism recap with no connection to backend or machine learning engineering.",
+  "points": [
+   "Reviews 2026 spaceflight milestones, including Starship orbital catches and rocket landing attempts."
+  ],
+  "published_on": "2026-12-24",
+  "reject_reason": "off_topic"
+ },
+ "9385db998b2e6429": {
+  "feed": "YC Hacker News",
+  "title": "Merry Christmas!",
+  "link": "https://news.ycombinator.com/item?id=51039205",
+  "date": "2026-12-24",
+  "tier": "low_priority",
+  "why": "Holiday novelty post reconstructing ROM melody dumps and ASCII art.",
+  "points": [
+   "Includes a 64-word melody ROM dump for the vintage UM66T musical chip playing Christmas carols."
+  ],
+  "published_on": "2026-12-24",
+  "reject_reason": "off_topic"
+ },
+ "c0a3720a89edb738": {
+  "feed": "YC Hacker News",
+  "title": "Meta Glasses Banned in the Netherlands",
+  "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+  "date": "2026-12-24",
+  "tier": "low_priority",
+  "why": "Duplicate discussion stub with no technical or strategic engineering content.",
+  "points": [
+   "Empty discussion thread regarding the Dutch ban on Meta AI glasses."
+  ],
+  "published_on": "2026-12-24",
+  "reject_reason": "shallow"
  }
 }
