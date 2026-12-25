@@ -10280,5 +10280,92 @@
   "points": [],
   "published_on": "2026-12-07",
   "reject_reason": "shallow"
+ },
+ "04005cee7e9b6c61": {
+  "url": "https://jaehun.me/en/posts/paper-2612-20313/",
+  "title": "NexTron: Next-Generation Training Engine for Frontier Models |\nJaehun's Blog",
+  "domain": "jaehun.me",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-25",
+  "tier": "solid_find",
+  "why": "Detailed breakdown of memory state distribution in large-model training and how offloading optimizer state overcomes HBM capacity constraints.",
+  "points": [
+   "Breaks down the 16 bytes per parameter memory footprint required by Adam in mixed precision (BF16 weights/gradients plus FP32 master weights and moments).",
+   "Explains why BF16's 8-bit significand causes gradient updates smaller than 0.2–0.4% to round away without FP32 master weights.",
+   "Contrasts static HBM retention in Megatron/DeepSpeed ZeRO against dynamic paging from system memory."
+  ],
+  "published_on": "2026-12-17"
+ },
+ "ac68a1e308db6168": {
+  "url": "https://arxiv.org/abs/2612.23441",
+  "title": "[2612.23441] Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-25",
+  "tier": "solid_find",
+  "why": "Rigorous empirical study exposing an acute failure mode when applying length penalties in GRPO math training.",
+  "points": [
+   "Applying a length penalty indiscriminately causes complete policy collapse within 10 steps (mean length dropped from 191 to 6 tokens) because zero correctness rewards leave length as the only advantage signal.",
+   "Penalizing only correct answers cuts generation length by 26% (137 vs. 185 tokens) with zero degradation in mathematical accuracy.",
+   "Identifies that apparent GRPO improvements are heavily skewed by answer format compliance (42-point gain under strict scoring vs. 6.6 points under lenient)."
+  ],
+  "published_on": "2026-12-14"
+ },
+ "bc7ef35d613dab0b": {
+  "url": "https://arxiv.org/abs/2611.39347",
+  "title": "[2611.39347] Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-25",
+  "tier": "skip",
+  "why": "Standard incremental LLM preference alignment paper proposing a routine semi-supervised variant of DPO without rare empirical surprises.",
+  "points": [],
+  "published_on": "2026-11-29",
+  "reject_reason": "shallow"
+ },
+ "efcf4320429dfeab": {
+  "url": "https://zaychikliu.github.io/blog/2026/beyond-triton-fa4-and-persistent-megakernels/",
+  "title": "Beyond Triton: CuTe, Tile DSLs, FlashAttention-4 Pipelining, and Persistent Megakernel Walls · Feiyang Liu",
+  "domain": "zaychikliu.github.io",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-25",
+  "tier": "hidden_gem",
+  "why": "Rare, exceptionally deep engineering deep-dive on GPU microarchitecture limits, compiler abstractions, and persistent kernel design across Hopper and Blackwell.",
+  "points": [
+   "Explains why automatic compilers like Triton trail hand-tuned FlashAttention-4 by up to 2.7x on B200 due to black-box handling of TMA, TMEM, and warp-group specialization.",
+   "Derives input arithmetic intensity and SMEM constraints (227 KiB/CTA limit on H100) showing that inner loop tile dimension cancels out.",
+   "Documents concrete compiler regressions, such as torch.compile causing a 3.6x slowdown on a custom L2-norm kernel."
+  ],
+  "published_on": "2026-12-05"
+ },
+ "94f31bde8680f07c": {
+  "url": "https://pith.science/paper/2612.15224",
+  "title": "DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training · Pith",
+  "domain": "pith.science",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-25",
+  "tier": "solid_find",
+  "why": "High-signal distributed systems architecture addressing communication-computation overlap and SM contention for 100B+ MoE models.",
+  "points": [
+   "Introduces prefetched SM-free all-gather and low-SM multi-buffered reduce-scatter over unified memory to prevent collective communication from starving compute cores.",
+   "Demonstrates 2.13x–2.64x training throughput speedups over TorchTitan and Megatron-LM on a 266B parameter model.",
+   "Maintains 94.8% strong scaling efficiency across 256 to 1,024 GPUs and scales sequences up to 1M tokens."
+  ],
+  "published_on": "2026-12-09"
+ },
+ "272094e425e618bf": {
+  "url": "https://arxiv.org/abs/2612.12935",
+  "title": "[2612.12935] Syllable-based Tokenization Improves Robustness for Atypical Speech",
+  "domain": "arxiv.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-25",
+  "tier": "solid_find",
+  "why": "Presents an unexpected double dissociation in ASR showing that phonological tokenizer scaling properties invert at larger encoder capacities.",
+  "points": [
+   "Syllable-based tokenizers match BPE performance at 300M parameters, but substantially outperform BPE at 1B where BPE degrades on atypical speech.",
+   "Shows that optimal tokenizer vocabulary size does not scale with model capacity, with smaller vocabularies outperforming larger ones at 1B parameters.",
+   "Provides an inexpensive in-domain predictive heuristic for determining which speech tokenizers will benefit from parameter scaling."
+  ],
+  "published_on": "2026-12-08"
  }
 }
