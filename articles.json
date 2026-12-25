@@ -120261,5 +120261,101 @@
    "Senior Software Engineer, Machine Learning & Infrastructure at CollectWise | Y Combinator Open menu About What Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog Companies Startup Directory Top Companies Founder Directory Launch YC Library Partners Resources Startup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events Startup Jobs Log in Apply CollectWise Automating consumer debt collection with AI Senior Software Engineer, Machine Learning & Infrastructure $200K - $300K • 0.20% - 0.75% • New York, NY, US Job type Full-time Role Engineering, Machine learning Experience 3+ years Visa US citizen/visa only Connect directly with founders of the best YC-funded startups."
   ],
   "published_on": "2026-12-25"
+ },
+ "c61199643eed1223": {
+  "feed": "YC Hacker News",
+  "title": "Found a backdoor on my NixOS laptop",
+  "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Found a backdoor on my NixOS laptop disguised as a \"nix-update\" service? - Help - NixOS Discourse = 40rem)\" rel=\"stylesheet\" data-target=\"discourse-events_desktop\" /> = 40rem)\" rel=\"stylesheet\" data-target=\"poll_desktop\" /> NixOS Discourse Found a backdoor on my NixOS laptop disguised as a \"nix-update\" service? Help yueyinqiu October 27, 2026, 10:24am 1 Hi everyone, It seems that I’ve found a backdoor program on my NixOS laptop: ~/.local/share/nix/nix-update — a 12 MB Go binary ~/.config/systemd/user/nix-update.service ~/.config/systemd/user/nix-update.timer These files are not managed by my home-manager (not symlinks)."
+  ],
+  "published_on": "2026-12-25"
+ },
+ "f0b9365ea687f524": {
+  "feed": "Technica",
+  "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+  "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "This holiday season, many of us will buy electronics for the people we love. Before you do, let me tell you about my smoke alarm. In September, my smoke alarm announced through its speaker that it was about to expire. I had never thought about a smoke alarm perishing like a carton of milk. The alarm was a Google Nest Protect, and Google explains that its carbon monoxide sensor wears out ."
+  ],
+  "published_on": "2026-12-25"
+ },
+ "d383c390fcb42366": {
+  "feed": "Simon Willison",
+  "title": "Pelican brass band Christmas carols",
+  "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Pelican brass band Christmas carols Simon Willison’s Weblog Newsletter Sponsored by: Langfuse — Langfuse is the open source platform for agent tracing and evals – set up OTel-native tracing, evaluate and understand your AI agents. Self-host or try Langfuse Cloud 25th December 2026 For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals."
+  ],
+  "published_on": "2026-12-25"
+ },
+ "ff7027e9247ba78d": {
+  "feed": "YC Hacker News",
+  "title": "The Grug Brained Developer (2022)",
+  "link": "https://grugbrain.dev/",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The Grug Brained Developer The Grug Brained Developer A layman's guide to thinking like the self-aware smol brained Book | Swag Introduction this collection of thoughts on software development gathered by grug brain developer grug brain developer not so smart, but grug brain developer program many long year and learn some things although mostly still confused grug brain developer try collect learns into small, easily digestible and funny page, not only for you, the young grug, but also for him because as grug brain developer get older he forget important things, like what had for breakfast or if put pants on big brained developers are many, and some not expected to like this, make sour face THINK they are big brained developers many, many more, and more even definitely probably maybe not like this, many sour face (such is internet) (note: grug once think big brained but learn hard way) is fine!"
+  ],
+  "published_on": "2026-12-25"
+ },
+ "c8c84f9757f21c9e": {
+  "feed": "Simon Willison",
+  "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+  "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts."
+  ],
+  "published_on": "2026-12-25"
+ },
+ "b6e88a239882bbe1": {
+  "feed": "YC Hacker News",
+  "title": "Inference Cooperative is AI under users' control",
+  "link": "https://docs.inference.coop/",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Inference Cooperative docs Skip to content Inference Cooperative docs Home Initializing search Home Guides Operations Governance Background Inference Cooperative docs Home Home Table of contents Start here Key links Governance & legal Guides Guides Getting started Local chat apps Pricing Canceling your membership Guest access Models What happens with your data API access Energy & carbon Operations Operations Agentic systems Infrastructure Roles Steward Policy Working Groups Working Groups Community Design Infrastructure & Engineering Compute Governance Governance Charter Code of conduct Terms of Service Privacy Policy How to make a proposal Background Inference Cooperative docs ¶ AI, governed together."
+  ],
+  "published_on": "2026-12-25"
+ },
+ "4f2ac1f041582053": {
+  "feed": "YC Hacker News",
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "link": "https://news.ycombinator.com/item?id=51050528",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? 59 points by dmitriisn 1 hour ago | past | favorite | 41 comments Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings."
+  ],
+  "published_on": "2026-12-25"
+ },
+ "1b489e07c50c8277": {
+  "feed": "YC Hacker News",
+  "title": "KFC Japan breach exposes up to 17.45M app accounts",
+  "link": "https://japan.kfc.co.jp/news_release/8208",
+  "date": "2026-12-25",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ｜日本ケンタッキー・フライド・チキン株式会社 KENTUCKY FRIED CHICKEN JAPAN,LTD トップページ ニュースリリース 会社情報 会社情報 会社概要 人財育成ポリシー 沿革 コミュニケーションレポート サステナビリティ OB会 おいしナブルキッチン About KFC 店舗物件情報 採用情報 お問い合わせ 外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ 2026/12/23 ブランド情報 平素よりケンタッキーフライドチキンをご利用いただき、誠にありがとうございます。 このたび、当社が利用する外部事業者のクラウド型データ分析サービスにおいて、第三者による不正アクセスが発生し、当社のお客さまの個人情報の一部が外部に流出した可能性があることが判明いたしました。 お客さまならびに関係者の皆さまには、多大なるご心配とご迷惑をおかけする事態になりましたことを、深くお詫び申し上げます。 現時点で判明している内容と当社の対応について、以下のとおりお知らせいたします。 1."
+  ],
+  "published_on": "2026-12-25"
  }
 }
