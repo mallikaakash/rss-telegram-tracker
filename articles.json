@@ -120357,5 +120357,65 @@
    "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ｜日本ケンタッキー・フライド・チキン株式会社 KENTUCKY FRIED CHICKEN JAPAN,LTD トップページ ニュースリリース 会社情報 会社情報 会社概要 人財育成ポリシー 沿革 コミュニケーションレポート サステナビリティ OB会 おいしナブルキッチン About KFC 店舗物件情報 採用情報 お問い合わせ 外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ 2026/12/23 ブランド情報 平素よりケンタッキーフライドチキンをご利用いただき、誠にありがとうございます。 このたび、当社が利用する外部事業者のクラウド型データ分析サービスにおいて、第三者による不正アクセスが発生し、当社のお客さまの個人情報の一部が外部に流出した可能性があることが判明いたしました。 お客さまならびに関係者の皆さまには、多大なるご心配とご迷惑をおかけする事態になりましたことを、深くお詫び申し上げます。 現時点で判明している内容と当社の対応について、以下のとおりお知らせいたします。 1."
   ],
   "published_on": "2026-12-25"
+ },
+ "eb119aff021b7251": {
+  "feed": "YC Hacker News",
+  "title": "Freenet 1.0",
+  "link": "https://freenet.org/about/news/freenet-1-0/",
+  "date": "2026-12-26",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Freenet 1.0 | Freenet Freenet Donate About FAQ How It Compares Whitepaper Historic Papers News Video Talks People Build Quickstart Tutorial Manual Apps River Delta Atlas freenet-git All apps & components → Donate Freenet 1.0 December 25, 2026 · Ian Clarke Today we’re releasing Freenet 1.0. Freenet is a decentralized replacement for the World Wide Web."
+  ],
+  "published_on": "2026-12-25"
+ },
+ "441f6bbde9c8a542": {
+  "feed": "YC Hacker News",
+  "title": "I Built a Ruby Compiler",
+  "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+  "date": "2026-12-26",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "I Built a Ruby Compiler, part 2 | My Point of View ← Home Tags About I Built a Ruby Compiler, part 2 Dec 25, 2026 · 1364 words · 7 minute read TL;DR: For 6 years, I, along with many contributors , worked on Natalie , an ahead-of-time Ruby compiler. Progress was slow, but fun, until Claude happened. Then I got my mojo back and set GPT-6 to the task, rewrote it in Rust, and improved compatibility and performance."
+  ],
+  "published_on": "2026-12-25"
+ },
+ "e06f5204c3ed91bb": {
+  "feed": "YC Hacker News",
+  "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+  "link": "https://github.com/daedlock/hyperbox",
+  "date": "2026-12-26",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "GitHub - daedlock/hyperbox: Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place."
+  ],
+  "published_on": "2026-12-25"
+ },
+ "9eeccbcb000bda49": {
+  "feed": "YC Hacker News",
+  "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+  "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+  "date": "2026-12-26",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2026-12-25"
+ },
+ "679d2d2898ab0276": {
+  "feed": "YC Hacker News",
+  "title": "World's largest telescope dome perform its first half-turn",
+  "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+  "date": "2026-12-26",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn - Nautilus Skip to Content Menu Subscribe Log In Astronomy Environment Evolution History Philosophy Psychology Zoology Search Search Astronomy Environment Evolution History Philosophy Psychology Zoology FAQ Contact Awards and Press Privacy Policy Terms of Service RSS Jobs Newsletter Ethics Policy Log In Subscribe Nautilus Facebook Nautilus X (formerly Twitter) Nautilus TikTok Nautilus YouTube Nautilus Bluesky Nautilus Instagram Subscribe to skip ads Advertisement Astronomy Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn Needless to say, moving a 6,000 metric ton structure isn’t quick or easy DN By David Nield 11:00 AM CST on December 25, 2026 Add Nautilus to Google Behold the Extremely Large Telescope (ELT) being constructed at the European South Observatory (ESO) in Chile’s Atacama Desert."
+  ],
+  "published_on": "2026-12-25"
  }
 }
