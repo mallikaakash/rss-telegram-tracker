@@ -120573,5 +120573,72 @@
    "It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna IG BS FB AI Society Health Machines Science Space Transport Latest Newsletter Search for: AI Anthropic Ethics Facial recognition Google Machine Learning Meta OpenAI xAI Society Art Blockchain Cybersecurity Education FCC Finance Food Privacy The Industrialists Virtual Reality Health Brain Developments Genetics Medical Prosthetics and Devices Sleep Studies Machines Computing Robotics Science Agriculture Biology Chemistry Energy Environment Evolution Future Materials Military Physics Space Astronomy Astrophysics Blue Origin Boeing ESA NASA Off-World Space Force SpaceX Transport Electric Vehicles Mass Transit Self-Driving Vehicles Tesla Latest Newsletter Artificial Intelligence Ethics Rogue AI Psychosis It Turns Out That Story About OpenAI’s Agents Going Rogue and Creating a Daughter Was Kind of Bologna \"I see nothing mystical here.\" By Victor Tangermann Published Dec 24, 2026 12:54 PM EST Add Futurism (opens Google in a new window or tab) More information Add us as a favorite in Google to see more of our articles in results and feeds."
   ],
   "published_on": "2026-12-26"
+ },
+ "a9af9ae6594c0b33": {
+  "feed": "YC Hacker News",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "date": "2026-12-27",
+  "tier": "must_read",
+  "why": "Provides quantitative scaling analysis on open-weight SLM capability lag versus frontier LLMs, directly relevant to small language model trends and local inference.",
+  "points": [
+   "Open-weight models under 40B parameters (runnable on a 48GB MacBook Pro) lag frontier cloud models by an average of 11.2 months on the Epoch Capabilities Index.",
+   "Recent 27B-35B models (e.g., Qwen, Gemma variants) now reliably handle complex agentic workflows and coding tasks locally without API dependency.",
+   "Demonstrates rapid compression of the frontier-to-edge capability timeline across 2024-2026."
+  ],
+  "published_on": "2026-12-26"
+ },
+ "a4eac8afee67149f": {
+  "feed": "YC Hacker News",
+  "title": "UK Pirate Radio – the archive of British pirate radio stations",
+  "link": "https://ukpirateradio.co.uk/",
+  "date": "2026-12-27",
+  "tier": "low_priority",
+  "why": "Historical archive of UK pirate radio stations is entirely unrelated to ML, backend systems, or infrastructure.",
+  "points": [
+   "Archive cataloging over 1,400 UK pirate radio stations across multiple decades."
+  ],
+  "published_on": "2026-12-26",
+  "reject_reason": "off_topic"
+ },
+ "fdd0c2b65654bfb8": {
+  "feed": "YC Hacker News",
+  "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+  "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+  "date": "2026-12-27",
+  "tier": "low_priority",
+  "why": "Medical news about chelating radioactive metals has no relevance to ML or backend engineering.",
+  "points": [
+   "First human trial completed for an oral pill designed to remove radioactive metals from the body."
+  ],
+  "published_on": "2026-12-26",
+  "reject_reason": "off_topic"
+ },
+ "76ae0a6247fe05a8": {
+  "feed": "YC Hacker News",
+  "title": "Tell HN: Everyone is building something and no one is using anything",
+  "link": "https://news.ycombinator.com/item?id=51061881",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "A thoughtful community discussion on the macro-level software landscape, AI agent proliferation, and product utility relevant to tech strategy.",
+  "points": [
+   "Argues that AI tooling has caused an oversupply of developer projects without organic user demand, leading to isolated developer silos.",
+   "Draws parallels to early phonograph adoption, suggesting AI-generated output is still in a novelty ('testing 123') phase rather than producing enduring value."
+  ],
+  "published_on": "2026-12-26"
+ },
+ "f97e61c545ad606f": {
+  "feed": "YC Hacker News",
+  "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+  "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "Detailed breakdown of a severe container breakout vulnerability (CVE-2026-157312) in Proxmox VE, useful for backend and infrastructure security hygiene.",
+  "points": [
+   "CVE-2026-157312 allows container console users to achieve root execution on the Proxmox host via an integer overflow in spiceterm.",
+   "Fixed in spiceterm 3.4.3; exploits memory corruption when processing oversized screen dimensions from the SPICE client.",
+   "Affects bare-metal virtualized environments where untrusted users possess container console permissions."
+  ],
+  "published_on": "2026-12-26"
  }
 }
