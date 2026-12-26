@@ -10367,5 +10367,59 @@
    "Provides an inexpensive in-domain predictive heuristic for determining which speech tokenizers will benefit from parameter scaling."
   ],
   "published_on": "2026-12-08"
+ },
+ "07e868499ab1cdb6": {
+  "url": "https://arxiv.org/pdf/2608.09805",
+  "title": "Parameter Exploration for RLVR via Variational Learning",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-26",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-11-05"
+ },
+ "583f3b6a4dceb0c9": {
+  "url": "https://arxiv.org/abs/2611.32057",
+  "title": "[2611.32057] Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-26",
+  "tier": "hidden_gem",
+  "why": "Introduces a foundational unification framework (Generalized Tensor Parallelism) showing DP, TP, SP, CP, and FSDP are special cases of per-GEMM parameter/activation partitioning and re-materialization, achieving extreme scale efficiency.",
+  "points": [
+   "Unifies five major parallelism strategies (DP, TP, sequence parallelism, context parallelism, and FSDP) into Generalized Tensor Parallelism (GTP) for linear layers.",
+   "Demonstrates that parameter all-gather can be treated as a per-GEMM preprocessing step rather than an entire Transformer block step as typically done in FSDP.",
+   "Enables fine-grained scheduling of all-gathers per GEMM to perfectly hide communication latency while minimizing activation memory overhead at 10+ EFLOP/s scale."
+  ],
+  "published_on": "2026-11-24"
+ },
+ "cec321b61543d9c7": {
+  "url": "https://hotrepo.ai/kserve/kserve",
+  "title": "kserve/kserve: Kubernetes platform for LLM and model inference serving | HotRepo",
+  "domain": "hotrepo.ai",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-26",
+  "tier": "skip",
+  "why": "This is an aggregator summary page scraping basic README documentation for the widely known open-source project KServe.",
+  "points": [],
+  "published_on": "2026-10-30",
+  "reject_reason": "shallow"
+ },
+ "496110ef9d8daf3f": {
+  "url": "https://www.adilsher.pro/blog/distributed-gpu-compute-on-kubernetes-2026-the-key-architecture-decisions-and-what-eks-gke-and-aks-give-you",
+  "title": "We're All Going to Get GPU Infrastructure Wrong the First Time, Here's What I'd Do Differently - Blog",
+  "domain": "adilsher.pro",
+  "query": "A deep technical postmortem or war story about running large-scale GPU training or inference infrastructure in production, from a small team or individual, not a big lab's PR blog.",
+  "date": "2026-12-26",
+  "tier": "solid_find",
+  "why": "A personal practitioner reflection breaking down the painful architecture decisions and silent failure modes of orchestrating distributed GPU training on Kubernetes.",
+  "points": [
+   "Analyzes the compounding failure modes of relying on default Kubernetes GPU setups for distributed multi-pod training jobs.",
+   "Breaks down eight interdependent architecture decisions needed for production GPU infra (admission control, fault tolerance, node topology, and metrics).",
+   "Advocates specific pragmatic stacks (NVIDIA GPU Operator, Kueue for admission, JobSet, and DCGM monitoring) over ad-hoc component stitching."
+  ],
+  "published_on": "2026-12-03"
  }
 }
