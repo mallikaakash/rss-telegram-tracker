@@ -120640,5 +120640,72 @@
    "Affects bare-metal virtualized environments where untrusted users possess container console permissions."
   ],
   "published_on": "2026-12-26"
+ },
+ "319ab42324ca3fe5": {
+  "feed": "YC Hacker News",
+  "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+  "link": "https://osaidefense.org/",
+  "date": "2026-12-27",
+  "tier": "low_priority",
+  "why": "It is an advocacy and public policy website for open-source AI rather than technical ML engineering or infrastructure content.",
+  "points": [
+   "OSAI Defense launched a policy forum and draft AI Bill of Rights promoting open-source AI over centralized providers."
+  ],
+  "published_on": "2026-12-27",
+  "reject_reason": "off_topic"
+ },
+ "dc29c70000d534f3": {
+  "feed": "YC Hacker News",
+  "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+  "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "While focused on procedural graphics, it offers an elegant algorithmic breakdown of spatial partitioning using Poisson disk sampling and Voronoi diagrams.",
+  "points": [
+   "Uses Mitchell's Poisson disk sampling to generate evenly distributed anchor points for procedural motifs.",
+   "Computes Voronoi diagrams around anchor sites to define strict non-overlapping boundaries for decorative elements.",
+   "Routes connecting stems along Voronoi cell contours to avoid clipping through interior element shapes."
+  ],
+  "published_on": "2026-12-26"
+ },
+ "e21cded9fb872b14": {
+  "feed": "YC Hacker News",
+  "title": "Stryker – What is mutation testing?",
+  "link": "https://stryker-mutator.io/docs/",
+  "date": "2026-12-27",
+  "tier": "low_priority",
+  "why": "It is a high-level documentation explainer introducing mutation testing basics rather than an in-depth systems or infrastructure post.",
+  "points": [
+   "Explains mutation testing concepts, highlighting why surviving mutants reveal gaps that standard code coverage metrics miss."
+  ],
+  "published_on": "2026-12-27",
+  "reject_reason": "shallow"
+ },
+ "6e499354eb9df428": {
+  "feed": "YC Hacker News",
+  "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+  "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+  "date": "2026-12-27",
+  "tier": "low_priority",
+  "why": "This is a social science criminology study with zero relevance to ML systems or backend engineering.",
+  "points": [
+   "Analyzes 169 systematic reviews to classify crime prevention interventions using the new GEAR grading framework."
+  ],
+  "published_on": "2026-12-27",
+  "reject_reason": "off_topic"
+ },
+ "91d58eb3b22721a6": {
+  "feed": "YC Hacker News",
+  "title": "Revisiting Windows NT circa April 1991",
+  "link": "https://www.pcjs.org/blog/2026/12/21/",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "A solid retro-systems engineering history lesson on early binary emulation and cross-architecture compatibility inside Microsoft's Windows NT team.",
+  "points": [
+   "Recounts the 1991 WOW (Windows on Windows) effort porting an x86 emulator to run 16-bit binaries on MIPS-based NT.",
+   "Floppy disk images preserved from April 1991 were resurrected in 2026 as the earliest known functioning Windows NT build.",
+   "Demonstrates early techniques for cross-ISA application support before binary translation matured."
+  ],
+  "published_on": "2026-12-24"
  }
 }
