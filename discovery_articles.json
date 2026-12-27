@@ -10421,5 +10421,60 @@
    "Advocates specific pragmatic stacks (NVIDIA GPU Operator, Kueue for admission, JobSet, and DCGM monitoring) over ad-hoc component stitching."
   ],
   "published_on": "2026-12-03"
+ },
+ "edc01b85218503ab": {
+  "url": "https://arxiv.org/html/2611.15404",
+  "title": "Is the Importance Ratio Necessary for Stable Reinforcement Learning in LLMs?",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-27",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-11"
+ },
+ "82d7227e1ff6a2ff": {
+  "url": "https://dev.to/woojinlim530/flash-attention-under-the-hood-in-local-inference-sram-tiling-math-hbm-amplification-why-fa-on-2p5b",
+  "title": "Flash Attention Under the Hood in Local Inference: SRAM Tiling Math, HBM Amplification & Why -fa on Isn't Always Faster - DEV Community",
+  "domain": "dev.to",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-27",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-22"
+ },
+ "12fb2eb6ae232b07": {
+  "url": "https://latentuniverse.substack.com/p/inside-mini-sglang-part-2-reading",
+  "title": "Inside mini-sglang, Part 2: Reading the cache with FlashInfer",
+  "domain": "latentuniverse.substack.com",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-27",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-09"
+ },
+ "a08363042e0aa1b9": {
+  "url": "https://arxiv.org/abs/2612.10204",
+  "title": "[2612.10204] A Scaling Law for Injected Knowledge over Occurrence Frequency, Model Size, and Token Budget",
+  "domain": "arxiv.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-27",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-07"
+ },
+ "fc812ecdf33d8c81": {
+  "url": "https://siddhantkhare.com/writing/cluster-scaled-to-zero-before-first-request",
+  "title": "The cluster scaled to zero before its first request · Siddhant Khare",
+  "domain": "siddhantkhare.com",
+  "query": "A deep technical postmortem or war story about running large-scale GPU training or inference infrastructure in production, from a small team or individual, not a big lab's PR blog.",
+  "date": "2026-12-27",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-01"
  }
 }
