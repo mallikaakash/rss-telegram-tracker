@@ -120707,5 +120707,125 @@
    "Demonstrates early techniques for cross-ISA application support before binary translation matured."
   ],
   "published_on": "2026-12-24"
+ },
+ "9544241178bea17a": {
+  "feed": "YC Hacker News",
+  "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+  "link": "https://eprint.iacr.org/2026/3595",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "New Collision Attacks on SHA-512 What a lovely hat Is it made out of tin foil ? Cryptology ePrint Archive Papers Updates from the last: 7 days 31 days 6 months 365 days Listing by year All papers Compact view Subscribe How to cite Harvesting metadata Submissions Submit a paper Revise or withdraw a paper Acceptance and publishing conditions About Goals and history News Statistics Contact Search Advanced search Paper 2026/3595 New Collision Attacks on SHA-512 Sitong Yuan , Tsinghua University Hongbo Yu , Tsinghua University Abstract SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4)."
+  ],
+  "published_on": "2026-12-27"
+ },
+ "7ae5d5093d752f77": {
+  "feed": "Google DeepMind",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Dedicated cryptanalysis safeguards for Gemini â Google DeepMind Skip to main content Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with audio Lyria Generate high fidelity music and audio Genie Generate and explore interactive worlds Gemini Robotics Perceive, reason, use tools and interact Open models Gemma Build responsible AI applications at scale Our latest AI breakthroughs and updates from the lab Explore research Breakthroughs SIMA An agent that plays, reasons, and learns with you Genie Generate and explore interactive worlds AlphaGo Mastering the game of Go Gemini Robotics Perceive, reason, use tools and interact Learn more Evals Publications Responsibility Frontier safety Unlocking a new era of discovery with AI Explore science Breakthroughs AlphaFold Predict protein structures with high accuracy AlphaGenome Using AI to understand the human genome WeatherNext Fast and accurate AI weather forecasting AlphaEarth Map our planet in unprecedented detail AlphaEvolve Design advanced algorithms for math and applications in computing Learn more Gemini for Science Experimental Tools Science on Antigravity Our mission is to build AI responsibly to benefit humanity About Google DeepMind Responsibility Ensuring AI safety through proactive security, even against evolving threats News Discover our latest AI breakthroughs, projects, and updates Careers Weâre looking for people who want to make a real, positive impact on the world Learn more Education Our National Partnerships for AI Accelerator programs The Podcast DeepMind Institute Models Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with audio Lyria Generate high fidelity music and audio Genie Generate and explore interactive worlds Gemini Robotics Perceive, reason, use tools and interact Open models Gemma Build responsible AI applications at scale Research Our latest AI breakthroughs and updates from the lab Explore research Breakthroughs SIMA An agent that plays, reasons, and learns with you Genie Generate and explore interactive worlds AlphaGo Mastering the game of Go Gemini Robotics Perceive, reason, use tools and interact Learn more Evals Publications Responsibility Frontier safety Science Unlocking a new era of discovery with AI Explore science Breakthroughs AlphaFold Predict protein structures with high accuracy AlphaGenome Using AI to understand the human genome WeatherNext Fast and accurate AI weather forecasting AlphaEarth Map our planet in unprecedented detail AlphaEvolve Design advanced algorithms for math and applications in computing Learn more Gemini for Science Experimental Tools Science on Antigravity About Our mission is to build AI responsibly to benefit humanity About Google DeepMind Learn more Education Our National Partnerships for AI Accelerator programs The Podcast DeepMind Institute Responsibility Ensuring AI safety through proactive security, even against evolving threats News Discover our latest AI breakthroughs, projects, and updates Careers Weâre looking for people who want to make a real, positive impact on the world"
+  ],
+  "published_on": "2026-12-27"
+ },
+ "f3df2abbd9888490": {
+  "feed": "Simon Willison",
+  "title": "Publishing Git repos with a static site generator",
+  "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source"
+  ],
+  "published_on": "2026-12-27"
+ },
+ "82ec12b427ab6c20": {
+  "feed": "ClickHouse",
+  "title": "Alexey's favorite features of 2026",
+  "link": "https://clickhouse.com/blog/alexey-favorite-features-2026",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> Alexey's favorite features of 2026 | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "2439b5d51133b302": {
+  "feed": "YC Hacker News",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Nvidia's AI chips use 6â9% of world EUV capacity, up from 1% in 2023 | Epoch AI Latest Our work Featured Trends in AI Data on AI Capabilities & benchmarking Publications Papers & reports Data Insights Newsletter Podcast All publications Data explorers AI capabilities AI models AI data centers AI chip sales AI companies Polling on AI usage All data explorers Our benchmarks Epoch Capabilities Index MirrorCode FrontierMath: Open Problems Epoch Automation Reports Earthborne Rangers Topics AI progress Scaling Software progress Open models Capabilities & benchmarks Math Industry Leading companies Finances Geopolitics Infrastructure Chips Data centers Energy Impacts Adoption & use Economic impact Future of AI AI impacts observatory About Who we are About us Our team Transparency Engage with us Careers Press For policymakers Work with our experts Donate Contact Latest Our work Featured Trends in AI Data on AI Capabilities & benchmarking Publications Papers & reports Data Insights Newsletter Podcast All publications Data explorers AI capabilities AI models AI data centers AI chip sales AI companies Polling on AI usage All data explorers Our benchmarks Epoch Capabilities Index MirrorCode FrontierMath: Open Problems Epoch Automation Reports Earthborne Rangers Navigate by topic AI progress Scaling Software progress Open models Capabilities & benchmarks Math Industry Leading companies Finances Geopolitics Infrastructure Chips Data centers Energy Impacts Adoption & use Economic impact Future of AI AI impacts observatory About Who we are About us Our team Transparency Engage with us Careers Press For policymakers Work with our experts Donate Contact Data Insights Nvidiaâs AI chips are taking up a growing share of the worldâs EUV chip-printing capacity Data Insight Dec."
+  ],
+  "published_on": "2026-12-27"
+ },
+ "c131aa7ec72dd660": {
+  "feed": "Simon Willison",
+  "title": "Endings and Beginnings",
+  "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice."
+  ],
+  "published_on": "2026-12-27"
+ },
+ "3c93c85dd4f9a1ff": {
+  "feed": "YC Hacker News",
+  "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+  "link": "https://tinyapps.org/",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "tinyapps.org tinyapps.org Welcome to tinyapps.org, an aging catalog of tiny, well-made software primarily for Windows. Categories include: network text graphics system file misc Palm OS macOS The site, which now serves mainly as an irregular tech blog and document vault , can be explored via search . If this is your first visit, please read the FAQ ."
+  ],
+  "published_on": "2026-12-27"
+ },
+ "1f42131e05e11d36": {
+  "feed": "Simon Willison",
+  "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+  "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on."
+  ],
+  "published_on": "2026-12-27"
+ },
+ "9715a9f88bb04589": {
+  "feed": "YC Hacker News",
+  "title": "Model_Citizens: 40th Chaos Communication Congress",
+  "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "40C3: Model Citizens Diese Seite ist auch auf Deutsch verfügbar! 40th Chaos Communication Congress 27–30 December 2026, Hamburg Messe get informed Info Pages The info pages are the main source for all information around Congress. Official info and announcements can be found here. Event Blog Announcements about Congress and our other events. Venue Map c3nav, the constantly updated digital map of the Congress venue."
+  ],
+  "published_on": "2026-12-27"
+ },
+ "dce70eec8a1d44d5": {
+  "feed": "YC Hacker News",
+  "title": "Asahi Linux Progress Linux 7.4",
+  "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+  "date": "2026-12-27",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Progress Report: Linux 7.4 - Asahi Linux About Community Contribute Governance Documentation GitHub Blog Merch Donate / Blog / Progress Report: Linux 7.4 Progress Report: Linux 7.4 Previous Happy holidays everyone! Linux 7.4 has finally released, and with it another progress report. More upstreaming We continued to post patches to the kernel mailing lists this cycle, with some exciting changes coming down the pipe."
+  ],
+  "published_on": "2026-12-27"
  }
 }
