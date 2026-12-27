@@ -120827,5 +120827,71 @@
    "Progress Report: Linux 7.4 - Asahi Linux About Community Contribute Governance Documentation GitHub Blog Merch Donate / Blog / Progress Report: Linux 7.4 Progress Report: Linux 7.4 Previous Happy holidays everyone! Linux 7.4 has finally released, and with it another progress report. More upstreaming We continued to post patches to the kernel mailing lists this cycle, with some exciting changes coming down the pipe."
   ],
   "published_on": "2026-12-27"
+ },
+ "df8609354b3315e7": {
+  "feed": "YC Hacker News",
+  "title": "Pulling Up the Ladder, Locking Down the Future",
+  "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+  "date": "2026-12-28",
+  "tier": "low_priority",
+  "why": "An opinionated essay on AI lab safety policies and anti-competitive pretraining bans, lacking technical depth or actionable infra insights.",
+  "points": [
+   "Argues that frontier labs like OpenAI and Anthropic are locking down model capabilities and banning competitive model pretraining."
+  ],
+  "published_on": "2026-12-27",
+  "reject_reason": "shallow"
+ },
+ "fe36ca785f5ba5a0": {
+  "feed": "YC Hacker News",
+  "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+  "link": "http://chunkofcoal.com/posts/gpu-json/",
+  "date": "2026-12-28",
+  "tier": "must_read",
+  "why": "Directly relevant to GPU performance engineering and systems programming, detailing how to parallelize sequential parsing on GPUs.",
+  "points": [
+   "Outlines a 6-step GPU parsing algorithm using maps, monoids, and prefix scans to build a flat token tape.",
+   "Resolves state-dependent parsing challenges (e.g., distinguishing comma separators vs. string commas) using parallel state machines.",
+   "Implemented using 'pleasant', a Rust GPU library aiming to rival simdjson in throughput and energy efficiency."
+  ],
+  "published_on": "2026-12-27"
+ },
+ "d5e4b015911d1614": {
+  "feed": "YC Hacker News",
+  "title": "Everything I know about arithmetic tensor geometry",
+  "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+  "date": "2026-12-28",
+  "tier": "low_priority",
+  "why": "The post has no readable content or technical depth beyond an empty comments thread.",
+  "points": [
+   "No content provided."
+  ],
+  "published_on": "2026-12-25",
+  "reject_reason": "shallow"
+ },
+ "c17a49148f65acef": {
+  "feed": "YC Hacker News",
+  "title": "New stool test detects 90% of colorectal cancer cases",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+  "date": "2026-12-28",
+  "tier": "low_priority",
+  "why": "Biomedical news on gut microbiome diagnostic ML, irrelevant to LLM training, ML infra, or industrial process control.",
+  "points": [
+   "Applies machine learning to bacterial subspecies in stool samples to achieve 90% colorectal cancer detection."
+  ],
+  "published_on": "2026-12-27",
+  "reject_reason": "off_topic"
+ },
+ "1aaf3cbed4e52da9": {
+  "feed": "YC Hacker News",
+  "title": "AI debt insurance cost surges to record level",
+  "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+  "date": "2026-12-28",
+  "tier": "low_priority",
+  "why": "A financial headline with no technical text or relevant infrastructure analysis.",
+  "points": [
+   "No content provided."
+  ],
+  "published_on": "2026-12-27",
+  "reject_reason": "shallow"
  }
 }
