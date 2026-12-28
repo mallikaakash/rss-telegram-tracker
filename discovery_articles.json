@@ -10476,5 +10476,94 @@
   "why": "",
   "points": [],
   "published_on": "2026-11-01"
+ },
+ "5cc70f73e022bdd3": {
+  "url": "https://arxiv.org/html/2602.09789",
+  "title": "When Less is More: The LLM Scaling Paradox in Context Compression",
+  "domain": "arxiv.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2026-12-28",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-10-30"
+ },
+ "d388677d8d971366": {
+  "url": "https://kenashe.ai/blog/2026-11-18-should-representation-structure-be-a-pretraining-objective-not-just-a-byproduct/",
+  "title": "Should Representation Structure Be a Pretraining Objective, Not Just a Byproduct? – Ken Ashe",
+  "domain": "kenashe.ai",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-28",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-18"
+ },
+ "af8a4f15a6ff171b": {
+  "url": "https://mlsanity.com/paper/2612.05253/",
+  "title": "Thoughtful Prediction for Data-Efficient Pretraining · mlsanity",
+  "domain": "mlsanity.com",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-28",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-03"
+ },
+ "1f899e65867ec8de": {
+  "url": "https://arxiv.org/abs/2612.00364",
+  "title": "[2612.00364] Separating Base-Model and RL Contributions to Math Reasoning Gains",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-28",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-30"
+ },
+ "630a195b125ae19b": {
+  "url": "https://djsaunde.github.io/tilecert.html",
+  "title": "Hunting GPU Memory Layout Bugs with Lean 4 | Dan Saunders",
+  "domain": "djsaunde.github.io",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-28",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-14"
+ },
+ "806687fb55c9c774": {
+  "url": "https://www.g-ftech.com/blog/gpu-kernels-cuda-triton-torch-compile-kernelbench",
+  "title": "CUDA vs Triton vs torch.compile: GPU Kernels | g factor",
+  "domain": "g-ftech.com",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-28",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-02"
+ },
+ "2c85c6d2a86ca49e": {
+  "url": "https://arxiv.org/abs/2611.12304",
+  "title": "[2611.12304] Evolving Infra: Agent-Adaptive LLM Serving at Scale",
+  "domain": "arxiv.org",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-28",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-09"
+ },
+ "021bca91e810a061": {
+  "url": "https://tsvinc.dev/posts/gpu-box-took-over-once-i-let-it/",
+  "title": "My GPU box took over in 25 seconds, once I let it · tsvinc",
+  "domain": "tsvinc.dev",
+  "query": "A deep technical postmortem or war story about running large-scale GPU training or inference infrastructure in production, from a small team or individual, not a big lab's PR blog.",
+  "date": "2026-12-28",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-14"
  }
 }
