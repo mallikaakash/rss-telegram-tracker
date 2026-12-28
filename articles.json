@@ -120893,5 +120893,65 @@
   ],
   "published_on": "2026-12-27",
   "reject_reason": "shallow"
+ },
+ "5a36439b636153a4": {
+  "feed": "YC Hacker News",
+  "title": "Writing Leads to Thinking",
+  "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+  "date": "2026-12-28",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2026-12-28"
+ },
+ "612274d9094c240e": {
+  "feed": "YC Hacker News",
+  "title": "M4 Max on Linux: up to 2.8× the battery life",
+  "link": "https://axxzywastaken.github.io/aurora-feed/",
+  "date": "2026-12-28",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "M4 Max on Linux: up to 2.8× the battery life Aurora Feed Results Where gains come from What uses power Changelog M4 Max on Linux: up to 2.8× the battery life This is one 16-inch MacBook Pro, measured before and after 18 battery fixes to Linux, plus work on the graphics driver and the desktop. It now uses 32% to 64% less power , depending on what you are doing."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "fbba19c6832dd9a6": {
+  "feed": "YC Hacker News",
+  "title": "University of Arizona Systems Down After Cybersecurity Incident",
+  "link": "https://it.arizona.edu/incident",
+  "date": "2026-12-28",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Cybersecurity Incident Updates | University Information Technology Services Skip to main content The university is addressing a cybersecurity incident. As a precaution, university systems, including email, are currently unavailable. For the latest information, visit it.arizona.edu/incident . Search search search Search home Home close Close Search search Main navigation Home About Us CIO Division Meet IT Leadership Annual Reports IT Satisfaction Survey Engage Join Our Team Tech Revealed Podcasts UITS Awards for Excellence UITS Feedback UITS Staff Hub IT Services Search for Services Service Portal Knowledge Base Support 24/7 Support Center Classroom Support Submit a Ticket Tech Issues or Questions I Want To..."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "5837efec41d73713": {
+  "feed": "YC Hacker News",
+  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "date": "2026-12-28",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "X JavaScript is not available. We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center. Help Center Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "d026d5f2b16fe363": {
+  "feed": "YC Hacker News",
+  "title": "I'm Exhausted",
+  "link": "https://news.ycombinator.com/item?id=51083345",
+  "date": "2026-12-28",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "I'm Exhausted | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login I'm Exhausted 58 points by eayurt 1 hour ago | past | favorite | 25 comments I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change."
+  ],
+  "published_on": "2026-12-28"
  }
 }
