@@ -120953,5 +120953,173 @@
    "I'm Exhausted | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login I'm Exhausted 58 points by eayurt 1 hour ago | past | favorite | 25 comments I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change."
   ],
   "published_on": "2026-12-28"
+ },
+ "3fc564507c07048e": {
+  "feed": "YC Hacker News",
+  "title": "Claymation with Three.js",
+  "link": "https://github.com/fournarin/claymation",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "GitHub - fournarin/claymation: Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "e8592df635a006d2": {
+  "feed": "Technica",
+  "title": "Scientists turned fish cells into lasers",
+  "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Last year, we told you about the discovery that iridescent peacock feathers can emit laser light when dyed multiple times—the first example of a biolaser cavity within the animal kingdom. Now the same team has produced laser emissions from the cells of neon tetras (a colorful aquarium fish), according to a new paper published in the journal APL Photonics."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "266d0164f7bc8613": {
+  "feed": "Netflix TechBlog",
+  "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+  "link": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting. Dewang Sultania , Harry Singh , Victor Chiapaikeo , Obi-Ike Nwoke , Benjamin Klein Every title on Netflix needs promotional and descriptive material around launch: artwork, clips, synopses, tags, maturity ratings."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "309a81984c9c7d02": {
+  "feed": "Meta Engineering",
+  "title": "Astryx: Building a Design System With the Community",
+  "link": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "In June 2026, we open-sourced Astryx , a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community experiments, and diverse questions about how interfaces should be built."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "e2ce9b12fe2aeb17": {
+  "feed": "ClickHouse",
+  "title": "Inside WalListener: Open sourcing and technical deep-dive",
+  "link": "https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> Inside WalListener: Open sourcing and technical deep-dive | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "55fc487bf394f3bd": {
+  "feed": "GitHub Engineering",
+  "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+  "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could produce similar symptoms, making troubleshooting difficult and recovery more complicated than it needed to be. GitHub's infrastructure has evolved significantly over the years."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "919cf138cf122381": {
+  "feed": "YC Hacker News",
+  "title": "Major breach of Ansible's official registry",
+  "link": "https://lava.security/blog/ansible-galaxy-compromise",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Lava Uncovers Breach of Ansibleâs Official Registry | LAVA Hyperbolic chooses Lava to secure its global neocloud network and multi-tenant AI infrastructure Read more Platform Solutions About us Blog Resources OWASP Top 10 Risks Request demo Environments Neoclouds Neocloud Users AI Data Centers On-Prem & Enterprise Data Centers Capabilities Visibility & Posture Verify Rented Capacity Risk Prioritization & Hardening Runtime Detection & Response Compliance & Audit Readiness Blog Research, news and field notes Learn Security terms, explained FAQ Answers to common questions BMC Exposure Exposed BMCs across the internet Platform Solutions Environments Neoclouds Neocloud Users AI Data Centers On-Prem & Enterprise Data Centers Capabilities Visibility & Posture Verify Rented Capacity Risk Prioritization & Hardening Runtime Detection & Response Compliance & Audit Readiness About us Blog Resources Blog Learn FAQ BMC Exposure OWASP Top 10 Risks Request demo Blog Lava Research Team Uncovers Major Breach of Ansibleâs Official Registry Lava uncovered the exploitation of a critical zero-day vulnerability in Ansibleâs official registry, putting organizations worldwide at risk of a software supply chain attack through malicious updates to trusted collections."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "3050ecd79738a141": {
+  "feed": "Technica",
+  "title": "Why zombie-ant corpses linger longer",
+  "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The parasitic fungi in the Cordyceps genus have infiltrated popular culture via the zombie-apocalypse video game The Last of Us (2013) and its TV adaptation , in which the fungi mutate to infect humans. The complex relationship between the two species—and the role it plays in the broader ecosystem—is of great interest to scientists. A new paper published in the journal PeerJ sheds more light on that relationship, finding corpses of infected ants last significantly longer than the corpses of other arthropod species."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "4c5082050828f38b": {
+  "feed": "YC Hacker News",
+  "title": "What will enter the public domain in 2027?",
+  "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "What Will Enter the Public Domain in 2027? — The Public Domain Review Home Essays Collections Explore Sources Shop Support PDR About Blog Search Search The Public Domain Review Support PDR Essays Collections Explore Sources Shop About Blog X Bluesky What Will Enter the Public Domain in 2027? A Festive Countdown At the start of each year, on January 1st, a new crop of works enter the public domain and become free to enjoy, share, and reuse for any purpose."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "3dcde3806eb1d35b": {
+  "feed": "Technica",
+  "title": "Big scientific publisher down for five days due to cybersecurity incident",
+  "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The quiet week between Christmas and New Year's is often a good opportunity for people to catch up on things they've neglected during the busy year that came before. Those in the research community who were planning on taking the opportunity may have run into a roadblock, though: Access to all the papers hosted by a major scientific publisher has been lost for five days, and there's no indication of when it might be restored."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "b3a5f02cf741d6d1": {
+  "feed": "YC Hacker News",
+  "title": "OpenSSH 10.7",
+  "link": "https://www.openssh.org/releasenotes.html",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "OpenSSH: Release Notes Open SSH Release Notes OpenSSH 10.7 / 10.7p1 (2026-12-28) OpenSSH 10.7 was released on 2026-12-28. It is available from the mirrors listed at https://www.openssh.com/ . OpenSSH is a 100% complete SSH protocol 2.0 implementation and includes sftp client and server support. Recently the OpenSSH team have received a large number of security bug reports, many of which are findings from AI models or made with AI assistance."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "cc5cae8d482ab31f": {
+  "feed": "Technica",
+  "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+  "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "A flock of pigeons pecks at grain scattered on the floor of a large room. The scene would look downright bucolic if each bird weren't wearing a cluster of reflective markers on its head and back, as if it were about to play a small, feathery version of Gollum in The Lord of the Rings . At some point, the shadow of an approaching raptor looms on a monitor in one corner, and immediately afterward a plastic model raptor crosses the room, pulled by a motorized pulley."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "9e4f10e1868495ac": {
+  "feed": "YC Hacker News",
+  "title": "Why biology won't fall to AI the way math did",
+  "link": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Biology Is Not Math â Bart Kolendowski bartkolendowski.com writing 2026-12-26 Â· 14 min [light] Biology Is Not Math Why Biology will not fall to AI* *at least not in the way Math did by Bart Kolendowski Â· December 26, 2026 Â· ~14 minute read On November 20, a mathematician at Anthropic released a proof of the Riemann hypothesis, written with Claude."
+  ],
+  "published_on": "2026-12-26"
+ },
+ "535832d7115bdf52": {
+  "feed": "Technica",
+  "title": "2026 was the year that AI changed security forever",
+  "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels."
+  ],
+  "published_on": "2026-12-28"
  }
 }
