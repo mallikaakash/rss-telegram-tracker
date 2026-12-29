@@ -10565,5 +10565,32 @@
   "why": "",
   "points": [],
   "published_on": "2026-11-14"
+ },
+ "2fef947ee0385345": {
+  "url": "https://amund.blog/modded-nanogpt-stage3-sampled-head-ssmax/",
+  "title": "Training GPT-2 in 29.86 s: Spot-Checking Wrong Words & 42 Attention Dials | Amund Tveit's blog",
+  "domain": "amund.blog",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-29",
+  "tier": "hidden_gem",
+  "why": "Deep, highly technical breakdown of cutting-edge low-level LLM training speedrun optimizations with GPU profiler traces, PR links, and failed experiments.",
+  "points": [
+   "Shaves 245 ms off the 8xH100 GPT-2 speedrun (down to 29.86 s across 16 runs) to reach val loss <= 3.28.",
+   "Implements 1-in-4 row sampling when updating the lm_head during final training stages, tackling an identified ~3.6 ms/step bottleneck.",
+   "Adds 42 attention-scaling scalar parameters and details nine failed experimental approaches along the way."
+  ],
+  "published_on": "2026-11-29"
+ },
+ "765ffc549d559550": {
+  "url": "https://medium.com/@erwindev/serving-llms-on-kubernetes-lessons-from-6-months-in-production-6cdcf7659c9e",
+  "title": "Serving LLMs on Kubernetes: Lessons from 6 Months in Production | by Erwin Hermanto | Dec, 2026 | Medium",
+  "domain": "medium.com",
+  "query": "A deep technical postmortem or war story about running large-scale GPU training or inference infrastructure in production, from a small team or individual, not a big lab's PR blog.",
+  "date": "2026-12-29",
+  "tier": "skip",
+  "why": "Covers standard, widely documented Kubernetes GPU scheduling behaviors and basic inference failure modes without presenting novel infrastructure patterns.",
+  "points": [],
+  "published_on": "2026-12-16",
+  "reject_reason": "shallow"
  }
 }
