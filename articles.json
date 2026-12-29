@@ -121331,5 +121331,123 @@
    "Runs directly on resource-constrained ESP32-C3 chips and in-browser via WebAssembly with only 1.6 MB peak RAM."
   ],
   "published_on": "2026-12-29"
+ },
+ "8aff43deddcae3a8": {
+  "feed": "YC Hacker News",
+  "title": "A 26-year-old glibc bug that gives you root without a password",
+  "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+  "date": "2026-12-30",
+  "tier": "worth_a_skim",
+  "why": "A high-quality systems security deep-dive into how legacy glibc environment variable parsing creates a local root exploit across major Linux distributions.",
+  "points": [
+   "An unchecked OUTPUT_CHARSET environment variable in glibc's gettext/gconv since 1999 exposes a format string flaw in setuid binaries like su.",
+   "Allows unauthenticated local privilege escalation to root on Debian, Ubuntu, RHEL, Fedora, Amazon Linux, and Arch."
+  ],
+  "published_on": "2026-12-29"
+ },
+ "1fd12c35b2cf32f8": {
+  "feed": "Technica",
+  "title": "Politics overrules personal experience: partisanship and antidepressants",
+  "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "Covers political partisanship and public opinion on antidepressants, completely unrelated to backend engineering or ML.",
+  "points": [
+   "Studies how political figures influence partisan perceptions of medical treatments."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "off_topic"
+ },
+ "8f206ced244bf67a": {
+  "feed": "Interconnects (Nathan Lambert)",
+  "title": "2026 Interconnects year in review",
+  "link": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+  "date": "2026-12-30",
+  "tier": "worth_a_skim",
+  "why": "Offers perspective from a prominent open-LLM practitioner on model scaling efficiency, Chinese lab competition, and the open-source ecosystem.",
+  "points": [
+   "Author reflects on moving from Ai2 (OLMo models) to co-found Trillium Labs.",
+   "Flags recursive self-improvement (RSI) as a key mechanism driving down future model training size and cost."
+  ],
+  "published_on": "2026-12-29"
+ },
+ "1f1acd691f07bad7": {
+  "feed": "Simon Willison",
+  "title": "Datasette video advent calendar retrospective",
+  "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "Retrospective and promotional recap of personal daily video screencasts for Datasette features.",
+  "points": [
+   "Summarizes a 25-day video campaign launching small Datasette plugins and CLI features."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "shallow"
+ },
+ "81e160dd4034a024": {
+  "feed": "YC Hacker News",
+  "title": "Ask HN: Best short but information dense books?",
+  "link": "https://news.ycombinator.com/item?id=51109767",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "A general Hacker News community thread about short, dense books across varied non-technical disciplines.",
+  "points": [
+   "Crowdsources non-fiction book recommendations spanning philosophy, biology, and math."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "off_topic"
+ },
+ "23cc1782141a0adf": {
+  "feed": "Technica",
+  "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+  "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "Basic materials science reporting on hydrogels and impact absorption, irrelevant to ML and backend infrastructure.",
+  "points": [
+   "Hydrogel-soaked sponges leverage non-Newtonian shear-thickening properties to absorb high-impact drops."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "off_topic"
+ },
+ "9d770bc14e48a297": {
+  "feed": "YC Hacker News",
+  "title": "Europe's Electricity, Live",
+  "link": "https://380kv.eu/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "Directory linking to live European electrical grid frequency meters without technical or architectural substance.",
+  "points": [
+   "Provides real-time visualization links for European country-level power grid frequencies."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "off_topic"
+ },
+ "e14ef341ecf1ef67": {
+  "feed": "YC Hacker News",
+  "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+  "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+  "date": "2026-12-30",
+  "tier": "must_read",
+  "why": "Critical infrastructure security flaw in the Linux TCP stack allowing remote memory corruption and DoS on default configurations.",
+  "points": [
+   "Affects Linux kernels from v3.6 through v7.4; unpatched on older stable LTS branches (6.1, 6.6, 6.12) at disclosure.",
+   "Enables unauthenticated remote kernel memory corruption and DoS via crafted ICMPv4 packets on dual-stack hosts.",
+   "Requires immediate iptables filtering or disabling IPv4 path MTU discovery as an interim mitigation."
+  ],
+  "published_on": "2026-12-29"
+ },
+ "afa079acf892a50b": {
+  "feed": "YC Hacker News",
+  "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+  "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "General biographical human-interest story about the inventor of QR codes.",
+  "points": [
+   "Recounts how the QR code position detection pattern was inspired by playing Go."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "off_topic"
  }
 }
