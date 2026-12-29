@@ -121121,5 +121121,110 @@
    "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels."
   ],
   "published_on": "2026-12-28"
+ },
+ "02098b1a61cb41f2": {
+  "feed": "YC Hacker News",
+  "title": "Removing a fraud prevention test from Claude",
+  "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "date": "2026-12-29",
+  "tier": "low_priority",
+  "why": "This is a basic product support advisory explaining Anthropic's rollback of an invasive client-side telemetry test.",
+  "points": [
+   "Claude Desktop removed an abusive-account telemetry test that hashed hardware, TPM keys, and network settings from <10% of users."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "shallow"
+ },
+ "c1e338e4e327d6ce": {
+  "feed": "Technica",
+  "title": "Trump's attempts to prop up coal aren't working",
+  "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+  "date": "2026-12-29",
+  "tier": "low_priority",
+  "why": "Macro energy policy analysis has no relevance to ML training, distributed infra, or process optimization algorithms.",
+  "points": [
+   "US power demand rose 3% in 2026, driven primarily by solar growth while coal dropped to 15% of generation."
+  ],
+  "published_on": "2026-12-28",
+  "reject_reason": "off_topic"
+ },
+ "8972011734344569": {
+  "feed": "ClickHouse",
+  "title": "New functions you might have missed in 2026",
+  "link": "https://clickhouse.com/blog/new-functions-2026",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "ClickHouse added 217 new analytical functions in 2026 that backend and ML data engineers can leverage for high-performance feature calculation.",
+  "points": [
+   "ClickHouse introduced 217 SQL and utility functions across 2026 releases.",
+   "Highlights internal inspection features like querying `system.functions` via `naturalSortKey` for system-level schema auditing."
+  ],
+  "published_on": "2026-12-29"
+ },
+ "58f657657cdd2788": {
+  "feed": "YC Hacker News",
+  "title": "OpenRouter for Uncensored Models",
+  "link": "https://openuncensored.com",
+  "date": "2026-12-29",
+  "tier": "low_priority",
+  "why": "A commercial landing page for an uncensored model router, primarily focused on API pricing and product marketing.",
+  "points": [
+   "Highlights quantitative degradation from naive model abliteration, including a 12.7-point drop on TruthfulQA and tool-calling agent loops."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "marketing"
+ },
+ "45395bbec7365105": {
+  "feed": "Technica",
+  "title": "TV Technica: Our picks for best 2026 shows",
+  "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+  "date": "2026-12-29",
+  "tier": "low_priority",
+  "why": "Consumer television review roundup completely unrelated to technical work.",
+  "points": [
+   "Year-end entertainment review covering streaming television shows on Prime Video and Netflix."
+  ],
+  "published_on": "2026-12-28",
+  "reject_reason": "off_topic"
+ },
+ "e2333778a8808a27": {
+  "feed": "YC Hacker News",
+  "title": "The Mind of a DeepSeek Engineer",
+  "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+  "date": "2026-12-29",
+  "tier": "must_read",
+  "why": "Rare, strategic insight into DeepSeek's engineering culture from the developer behind the V4.1 primary attention kernel.",
+  "points": [
+   "Liu Shengyu, DeepSeek attention kernel developer, outlines why recursive self-improvement makes human intervention the ultimate bottleneck.",
+   "Contrasts open-weights development against closed-source monopolies, arguing against the 'Big Sleep Theory' of waiting for next-gen models.",
+   "Crucial perspective for senior engineers on how fast kernel and optimization expertise is being automated by AI systems."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "4e1f63eaa5ab3eba": {
+  "feed": "YC Hacker News",
+  "title": "rm -rf /usr (2011)",
+  "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+  "date": "2026-12-29",
+  "tier": "low_priority",
+  "why": "A well-known 2011 Bumblebee GitHub issue meme about a typo in an install script.",
+  "points": [
+   "A stray space in `rm -rf /usr /lib/...` historically wiped out system directories during Ubuntu driver installations."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "shallow"
+ },
+ "3d2199d80106420a": {
+  "feed": "YC Hacker News",
+  "title": "Humane",
+  "link": "https://www.yanirnulman.com/humane",
+  "date": "2026-12-29",
+  "tier": "low_priority",
+  "why": "A consumer hardware retrospective on the Humane Ai Pin with no relevance to distributed systems or applied ML modeling.",
+  "points": [
+   "Former Humane engineer recounts early prototype stages and capacitive touchpad thermal expansion challenges on the Ai Pin."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "off_topic"
  }
 }
