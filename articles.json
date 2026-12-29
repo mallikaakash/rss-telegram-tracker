@@ -121226,5 +121226,110 @@
   ],
   "published_on": "2026-12-29",
   "reject_reason": "off_topic"
+ },
+ "4079601c7c4ddd41": {
+  "feed": "YC Hacker News",
+  "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+  "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "Strategically notable security breach involving the exfiltration of Google's unreleased Gemini 4 model codebases.",
+  "points": [
+   "Unauthorized external access breached a standalone Google testing environment over December 24-25, 2026.",
+   "Attackers exfiltrated source code related to upcoming Gemini 4 Hydrogen and Carbon models."
+  ],
+  "published_on": "2026-12-29"
+ },
+ "5d6ba2c1d2eeda0c": {
+  "feed": "Technica",
+  "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+  "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+  "date": "2026-12-29",
+  "tier": "low_priority",
+  "why": "Covers US public health policy and politics, completely outside your engineering focus.",
+  "points": [
+   "Overview of 2026 US public health turmoil and expectations for 2027."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "off_topic"
+ },
+ "67a8f485f0b603ff": {
+  "feed": "GitHub Engineering",
+  "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+  "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "Excellent systems engineering retrospective by Stripe's former security lead on bcrypt design and AI-driven automated vulnerability discovery.",
+  "points": [
+   "Anthropic's Mythos model autonomously discovered a critical 27-year-old TCP flaw Provos authored in OpenBSD in 1998.",
+   "Bcrypt was specifically designed around an adjustable work factor so hashing cost could scale with hardware advancements."
+  ],
+  "published_on": "2026-12-29"
+ },
+ "ba1488b8e8197d92": {
+  "feed": "YC Hacker News",
+  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "link": "https://github.com/simeronAI/marlin",
+  "date": "2026-12-29",
+  "tier": "must_read",
+  "why": "Directly hits Priority 1 with a novel looped-transformer architecture and recurrent KV-cache mechanism for high-efficiency small language models.",
+  "points": [
+   "Introduces Marlin, an open-weight 4B looped language model running in 2.6 GB that rivals Gemma 12B and Mistral 24B.",
+   "Uses a parameter-free recurrent KV memory mechanism to drastically compress memory footprint while sustaining 115 tokens/sec.",
+   "Provides open-source PyTorch reference implementations and evaluation benchmarks on GitHub (arXiv:2612.39723)."
+  ],
+  "published_on": "2026-12-29"
+ },
+ "5a9f6d12c2565036": {
+  "feed": "Technica",
+  "title": "Film Technica: Our top picks for the best films of 2026",
+  "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+  "date": "2026-12-29",
+  "tier": "low_priority",
+  "why": "Movie reviews with zero relevance to ML systems or backend infrastructure.",
+  "points": [
+   "Technica's round-up of the best films from 2026."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "off_topic"
+ },
+ "cd103dbeb6bf8d0d": {
+  "feed": "YC Hacker News",
+  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+  "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "date": "2026-12-29",
+  "tier": "low_priority",
+  "why": "Consumer privacy policy update concerning game telemetry and chat log usage for AI training.",
+  "points": [
+   "PlayStation updated its terms to use gameplay, voice, and text data for ML training without a dedicated opt-out."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "off_topic"
+ },
+ "c1761349393f0604": {
+  "feed": "YC Hacker News",
+  "title": "Building language models from scratch [video]",
+  "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "date": "2026-12-29",
+  "tier": "low_priority",
+  "why": "A cultural and artistic linguistics presentation rather than a technical ML training deep-dive.",
+  "points": [
+   "A 40c3 philosophy talk exploring human-scale, quirky chatbots for artistic installations instead of technical training methodologies."
+  ],
+  "published_on": "2026-12-29",
+  "reject_reason": "shallow"
+ },
+ "f343a8a2fbad066b": {
+  "feed": "YC Hacker News",
+  "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+  "link": "https://kantiai.com/",
+  "date": "2026-12-29",
+  "tier": "worth_a_skim",
+  "why": "Impressive performance engineering demo showing sub-megabyte neural model inference on microcontrollers.",
+  "points": [
+   "Kanti Tiny packages a 24 kHz neural TTS engine, voice weights, and dictionary into just 254 KB written in plain C99.",
+   "Runs directly on resource-constrained ESP32-C3 chips and in-browser via WebAssembly with only 1.6 MB peak RAM."
+  ],
+  "published_on": "2026-12-29"
  }
 }
