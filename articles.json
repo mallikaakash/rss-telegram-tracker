@@ -121542,5 +121542,123 @@
    "Software supply-chain threats (TeamPCP) and government credential leaks highlighted major infrastructure vulnerabilities in 2026."
   ],
   "published_on": "2026-12-29"
+ },
+ "b0b7249c741619b0": {
+  "feed": "YC Hacker News",
+  "title": "Ladybird is now available for Windows",
+  "link": "https://ladybird.org/posts/windows-alpha/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "A desktop browser release for Windows is irrelevant to backend infrastructure and ML systems.",
+  "points": [
+   "Ladybird launched an alpha build for 64-bit Windows rendering via Direct3D."
+  ],
+  "published_on": "2026-12-30",
+  "reject_reason": "off_topic"
+ },
+ "5b91923a499a738f": {
+  "feed": "Technica",
+  "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+  "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "Consumer smart gadget reliability commentary has no bearing on ML engineering or backend systems.",
+  "points": [
+   "Discusses consumer frustrations with buggy smart appliances and poor vendor firmware support."
+  ],
+  "published_on": "2026-12-30",
+  "reject_reason": "off_topic"
+ },
+ "03a6920f747cbb6f": {
+  "feed": "Simon Willison",
+  "title": "Quoting Helen Toner",
+  "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "A speculative two-line quote regarding Google model weight exfiltration lacking technical detail or confirmation.",
+  "points": [
+   "Helen Toner notes Google's ambiguous statements may suggest unauthorized exfiltration of proprietary model weights."
+  ],
+  "published_on": "2026-12-30",
+  "reject_reason": "shallow"
+ },
+ "f67e43c3e8103aff": {
+  "feed": "GitHub Engineering",
+  "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+  "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+  "date": "2026-12-30",
+  "tier": "must_read",
+  "why": "Directly covers core priorities with GitHub's Copilot Fusion multi-model reasoning orchestration and high-concurrency Git storage architecture.",
+  "points": [
+   "Copilot Fusion dynamically allocates models, workflows, and reasoning effort per coding task to top agent benchmarks.",
+   "GitHub's new Git storage architecture isolates immutable object storage from branch coordination to support massive concurrent agent pushes.",
+   "Covers migrating the Copilot agent runtime to Rust for efficiency."
+  ],
+  "published_on": "2026-12-30"
+ },
+ "067a916093b3e328": {
+  "feed": "YC Hacker News",
+  "title": "How LLMs work, an intuitive and visual guide",
+  "link": "https://www.jonathanlhuang.com/llms/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "Covers elementary language modeling and tokenization basics far below the depth required for an ML engineer.",
+  "points": [
+   "Introduces next-token prediction and autoregressive generation starting from bigram probability tables."
+  ],
+  "published_on": "2026-12-30",
+  "reject_reason": "shallow"
+ },
+ "35bd4104f8215539": {
+  "feed": "Technica",
+  "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+  "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "Legal analysis of prediction markets and sports betting regulation is completely outside technical priorities.",
+  "points": [
+   "Courts pushed back against Kalshi's claims that sports-based event contracts are exempt from state gambling bans."
+  ],
+  "published_on": "2026-12-30",
+  "reject_reason": "off_topic"
+ },
+ "783824bab5751374": {
+  "feed": "YC Hacker News",
+  "title": "Show HN: Websites that closed for the holidays for security reasons",
+  "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "A list of organizations shutting web services over the holidays is off-target security trivia.",
+  "points": [
+   "Compiles 134 organizations taking public web portals offline as a holiday cyberattack preventative measure."
+  ],
+  "published_on": "2026-12-30",
+  "reject_reason": "off_topic"
+ },
+ "db2451eab8d44e5a": {
+  "feed": "YC Hacker News",
+  "title": "Debunking the cats vs. snakes response time myth",
+  "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "A biological fact-check on animal reaction times has no relevance to software engineering.",
+  "points": [
+   "Traces viral claims about cat reaction speed back to misinterpretations of a 1978 neurophysiology experiment."
+  ],
+  "published_on": "2026-12-30",
+  "reject_reason": "off_topic"
+ },
+ "cb2b84efff2d59e0": {
+  "feed": "YC Hacker News",
+  "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+  "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+  "date": "2026-12-30",
+  "tier": "worth_a_skim",
+  "why": "An insightful systems security deep-dive into how terminal escape sequences and answerbacks leak client environment details.",
+  "points": [
+   "Terminal answerbacks allow SSH servers to probe client font configurations, OS versions, and screen dimensions.",
+   "Legacy escape sequence support in modern terminal emulators introduces fingerprinting vectors that bypass Tor protections."
+  ],
+  "published_on": "2026-12-30"
  }
 }
