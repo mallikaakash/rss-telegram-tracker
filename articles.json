@@ -121449,5 +121449,98 @@
   ],
   "published_on": "2026-12-29",
   "reject_reason": "off_topic"
+ },
+ "5128115ea7592723": {
+  "feed": "YC Hacker News",
+  "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+  "link": "https://news.ycombinator.com/item?id=51090202",
+  "date": "2026-12-30",
+  "tier": "worth_a_skim",
+  "why": "Highlights crucial operational security risks regarding invasive proctoring desktop apps that backend engineers should be aware of.",
+  "points": [
+   "HackerRank desktop assessment app on macOS demands Full Disk Access and Accessibility permissions, bypassing sandboxing.",
+   "HN discussion connects invasive interview software to real-world corporate credential compromise precedents like 1Password and Binance."
+  ],
+  "published_on": "2026-12-28"
+ },
+ "1651f3127d97653f": {
+  "feed": "Simon Willison",
+  "title": "Jarvis",
+  "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "A personal micro-blog post describing voice-controlled 3D printing without technical architecture or ML depth.",
+  "points": [
+   "Briefly notes using voice control via OpenAI to drive Bambu Studio for 3D modeling."
+  ],
+  "published_on": "2026-12-30",
+  "reject_reason": "shallow"
+ },
+ "324e74a23e1d28a7": {
+  "feed": "YC Hacker News",
+  "title": "Surging electricity investment is transforming life in the global south",
+  "link": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "Empty post linking to broad macroeconomic trends with zero technical content.",
+  "points": [
+   "No readable text or technical relevance provided."
+  ],
+  "published_on": "2026-12-30",
+  "reject_reason": "off_topic"
+ },
+ "01bbc1661e753794": {
+  "feed": "Simon Willison",
+  "title": "Quoting Amos Wenger",
+  "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "Short quote about developer mindset without technical ML or systems insights.",
+  "points": [
+   "A quote discussing the transition from manual artisanal coding to AI-assisted agency."
+  ],
+  "published_on": "2026-12-30",
+  "reject_reason": "shallow"
+ },
+ "4b5e18e36cc9ce36": {
+  "feed": "YC Hacker News",
+  "title": "Beating Neural Nets with Code",
+  "link": "https://trinkle23897.github.io/beating-neural-nets/",
+  "date": "2026-12-30",
+  "tier": "must_read",
+  "why": "Fascinating exploration of LLM-generated heuristic code directly replacing gradient descent and neural network architectures on classic benchmarks.",
+  "points": [
+   "Frontier model generated pure Python heuristic code achieving 66.0% top-1 on ImageNet, beating AlexNet (56.5%) without neural nets or gradients.",
+   "Demonstrates Heuristic Learning (HL) where models update code-based policy logic directly across Atari, MuJoCo, and Go.",
+   "Presents an alternative paradigm where neural nets act only as stepping stones to synthesize interpretable heuristic programs."
+  ],
+  "published_on": "2026-12-30"
+ },
+ "5d15ba3af1200e9f": {
+  "feed": "YC Hacker News",
+  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+  "date": "2026-12-30",
+  "tier": "low_priority",
+  "why": "Empty placeholder/paywall text with no technical substance.",
+  "points": [
+   "Content blocked behind a JavaScript-disabled Twitter/X redirect page."
+  ],
+  "published_on": "2026-12-30",
+  "reject_reason": "shallow"
+ },
+ "46ddb5d571c310ca": {
+  "feed": "YC Hacker News",
+  "title": "Happy 17th Birthday to Krebsonsecurity.com",
+  "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+  "date": "2026-12-30",
+  "tier": "worth_a_skim",
+  "why": "A solid retrospective on modern botnets and the residential proxy supply chains powering mass web scraping for AI.",
+  "points": [
+   "Residential proxy botnets (e.g., Kimwolf, Popa) rebranded as cheap bandwidth infrastructure for large-scale AI web scraping.",
+   "42% of apps on LG smart TV app stores were found to bundle proxy node malware.",
+   "Software supply-chain threats (TeamPCP) and government credential leaks highlighted major infrastructure vulnerabilities in 2026."
+  ],
+  "published_on": "2026-12-29"
  }
 }
