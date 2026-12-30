@@ -121660,5 +121660,113 @@
    "Legacy escape sequence support in modern terminal emulators introduces fingerprinting vectors that bypass Tor protections."
   ],
   "published_on": "2026-12-30"
+ },
+ "7cf1e042a0e8544f": {
+  "feed": "YC Hacker News",
+  "title": "Cryptography's Main-Character-Syndrome Problem",
+  "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "[Cryptography] Cryptography's Main-Character-Syndrome Problem [Cryptography] Cryptography's Main-Character-Syndrome Problem Peter Gutmann pgut001 at cs.auckland.ac.nz Sat Dec 19 22:23:43 EST 2026 Previous message (by thread): [Cryptography] The October 2008 whitepaper draft against the January 2009 copy: observations and one inference Next message (by thread): [Cryptography] Everbit: post-quantum recursive proofs over binary fields Messages sorted by: [ date ] [ thread ] [ subject ] [ author ] My contribution to the debate: Cryptography's Main-Character-Syndrome Problem This morning I got the daily notification of data breaches, six today so far, with 164 total in the last week for Aus/NZ alone ( https://dailybriefing.groundwiresecurity.com/nz )."
+  ],
+  "published_on": "2026-12-30"
+ },
+ "94bb679db670a61e": {
+  "feed": "Technica",
+  "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+  "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band's infamous \"drummer curse.\" One of Spinal Tap's drummers perished in a \"bizarre gardening accident\"; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just \"a green globule\" behind; and a fourth blew up onstage in the film's final concert scene."
+  ],
+  "published_on": "2026-12-30"
+ },
+ "c4b749dd0b72a013": {
+  "feed": "Modal Blog",
+  "title": "Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal",
+  "link": "https://modal.com/blog/agent-ready-audit-logs-detecting-suspicious-activity-on-modal",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal Skip to content Kimi K3.2 Flash is now live on Model APIs: the most intelligent open model in its class. Kimi K3.2 Flash is now live on Model APIs: the most intelligent open model in its class. Learn more Download mark as .svg Download lockup as .svg Go to brand kit Product Resources Customers Pricing Docs Log in Sign up Product Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security Featured models Kimi K3.2 Flash MiniMax M4 Kimi K3.1 Pro GLM 5.4 See all models Tools GPU Glossary A fast guide to GPU concepts Modal-Bench Agents ranked on real Modal tasks LLM Engine Advisor Find the right setup to serve your LLM Resources Blog Changelog Startup Credits Partners Slack Community Company About Careers Events Featured Scaling to 1 million concurrent sandboxes in seconds Engineering Product Product Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security Featured models Kimi K3.2 Flash MiniMax M4 Kimi K3.1 Pro GLM 5.4 See all models Resources Tools GPU Glossary A fast guide to GPU concepts Modal-Bench Agents ranked on real Modal tasks LLM Engine Advisor Find the right setup to serve your LLM Resources Blog Changelog Startup Credits Partners Slack Community Company About Careers Events Featured Scaling to 1 million concurrent sandboxes in seconds Engineering Customers Pricing Docs Log in Sign up Introduction Simplifying agent access to audit logs What do suspicious patterns look like on Modal?"
+  ],
+  "published_on": "2026-12-30"
+ },
+ "13522b6c616fe838": {
+  "feed": "ClickHouse",
+  "title": "A database written in blood",
+  "link": "https://clickhouse.com/blog/a-database-written-in-blood",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> A database written in blood | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-30"
+ },
+ "0b0c51291f08ce03": {
+  "feed": "YC Hacker News",
+  "title": "RSS is the best social media network/platform/protocol, here's why",
+  "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "RSS is the best social media network/platform/protocol, here's why chrs.wales RSS is the best social media network/platform/protocol, here's why 29 December 2026 by Chrs56k I’m coming around to the idea that all social networks are bad. I think this is partly due to the sheer vastness of them. I don’t think human beings are really designed for a town square the size of the entire human race."
+  ],
+  "published_on": "2026-12-30"
+ },
+ "cb5f06b929e0c20f": {
+  "feed": "Technica",
+  "title": "The Trump Administration doesn't have a science policy; it has four",
+  "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "For most of my tenure at Ars, one of the easiest parts of my job has been tracking the science policy environment in the US. It's been easy because, for the most part, it hasn't changed much. Democratic administrations have supported research and wanted to act on the scientific community's conclusions on issues like climate change and pollution; Republican administrations have supported research and wanted to avoid taking action on those same conclusions."
+  ],
+  "published_on": "2026-12-30"
+ },
+ "fbb3bad57950ff1a": {
+  "feed": "YC Hacker News",
+  "title": "Down the USB-C rabbit hole",
+  "link": "https://chuck.is/usb-c/",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Embracing USB-C | Chuck Carroll Chuck Carroll Reading Writing Now Down the USB-C Rabbit Hole Published: 2026-12-27 I've recently fallen into a bit of a USB-C obsession (one cable/connector to rule them all!). I replaced some of my older USB-A type accessories that were showing their age (or straight-up broken) with USB-C equivalents. One thing I've learned is that some companies, especially cheap no-name brands on Amazon, make products that do not follow the official USB-C specification, and as a result, we have a bunch of products and adapters that don't work the way you'd expect them to."
+  ],
+  "published_on": "2026-12-30"
+ },
+ "babbf24b7bcf6547": {
+  "feed": "YC Hacker News",
+  "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+  "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "BBB(3, 3) > 10 ↑↑↑ 3 | Something Something Programming Something Something Programming About BBB(3, 3) > 10 ↑↑↑ 3 Dec 8, 2026 Lo, we have a new champion for the Beeping Busy Beaver game ! A 3-state 3-color Turing machine program that, when started on the blank tape, quasihalts after pentationally many steps ! ０ １ ２ Ａ １ＲＢ ２ＬＢ ２ＬＡ Ｂ １ＬＡ ０ＲＣ ０ＬＢ Ｃ ２ＲＣ ２ＲＢ ０ＬＣ I actually found this program a few weeks ago, on November 15 ."
+  ],
+  "published_on": "2026-12-30"
+ },
+ "b3d738b4e099d68b": {
+  "feed": "YC Hacker News",
+  "title": "NIST – Cryptographic Algorithm Transitions",
+  "link": "https://csrc.nist.gov/projects/crypto-transitions",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Cryptographic Algorithm Transitions | CSRC You are viewing this page in an unauthorized frame window. This is a potential security issue, you are being redirected to https://csrc.nist.gov . You have JavaScript disabled. This site requires JavaScript to be enabled for complete site functionality. An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States."
+  ],
+  "published_on": "2026-12-30"
  }
 }
