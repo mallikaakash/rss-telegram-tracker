@@ -10592,5 +10592,82 @@
   "points": [],
   "published_on": "2026-12-16",
   "reject_reason": "shallow"
+ },
+ "88529ad8e8ae9286": {
+  "url": "https://amund.blog/modded-nanogpt-sub-30s-record-attempt/",
+  "title": "Sub-30s LLM Pretraining on 8×H100? Modded-NanoGPT World Record Attempt (29.90 s) | Amund Tveit's blog",
+  "domain": "amund.blog",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2026-12-30",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-22"
+ },
+ "6e55972232145174": {
+  "url": "https://arxiv.org/abs/2612.08936",
+  "title": "[2612.08936] Training a 4B Lean Prover with Search and Reinforcement Learning: A Matched-Budget Comparison of Expert Iteration and GRPO",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2026-12-30",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-05"
+ },
+ "ef8c8812e1f903db": {
+  "url": "https://tekromancy.com/blog/flashattention-3-warp-specialization-wgmma-tma-hopper-blackwell-cuda/",
+  "title": "Inside FlashAttention-3 & Warp-Specialized CUDA Kernels: Asynchronous WGMMA, Tensor Memory Accelerator (TMA), and FP8 Ping-Pong Scheduling | Tekromancy",
+  "domain": "tekromancy.com",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-30",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-01"
+ },
+ "664c917c3045d720": {
+  "url": "https://karthikbalasubramanian.github.io/posts/every-fix-moves-the-bottleneck-cuda-gemm-ladder/",
+  "title": "Every Fix Moves the Bottleneck: Climbing the CUDA GEMM Ladder | Karthik Balasubramanian",
+  "domain": "karthikbalasubramanian.github.io",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2026-12-30",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-26"
+ },
+ "4aa5c5b67861080a": {
+  "url": "https://arxiv.org/html/2611.07084",
+  "title": "1Introduction",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-30",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-04"
+ },
+ "dbd08d08a4afeedf": {
+  "url": "https://aitoolmaps.com/open-source/ai-dynamo-dynamo",
+  "title": "Dynamo: what it does and how to start · AIToolMaps",
+  "domain": "aitoolmaps.com",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-30",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-18"
+ },
+ "95dac950d8970019": {
+  "url": "https://suhwanchoi.me/blog/posts/building-core.html",
+  "title": "Building CORE: Shared GPU Infrastructure for AI Research – Suhwan Choi · Blog",
+  "domain": "suhwanchoi.me",
+  "query": "A deep technical postmortem or war story about running large-scale GPU training or inference infrastructure in production, from a small team or individual, not a big lab's PR blog.",
+  "date": "2026-12-30",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-25"
  }
 }
