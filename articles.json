@@ -121768,5 +121768,77 @@
    "Cryptographic Algorithm Transitions | CSRC You are viewing this page in an unauthorized frame window. This is a potential security issue, you are being redirected to https://csrc.nist.gov . You have JavaScript disabled. This site requires JavaScript to be enabled for complete site functionality. An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States."
   ],
   "published_on": "2026-12-30"
+ },
+ "a6f96c9f371ca322": {
+  "feed": "YC Hacker News",
+  "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
+  "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "WhatsApp's Metadata Collection Undermines End-To-End Encryption Skip to main content Symbolic Software Est. 2017 Â· Paris, France business@symbolic.software Plan a review Menu Close Security Software Course About Blog Plan a review Watch our 2026 year in review WhatsApp’s Metadata Collection Undermines End-To-End Encryption Published December 30, 2026 Author Symbolic Software Reading time 3 min read Topics Research , Privacy , Reverse Engineering , End-to-End Encryption We reverse engineered WhatsApp for Mac ( 27.1.19 ) and found that it can compile a detailed history of your relationship with another person without reading a single message."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "59c929496e5ace6c": {
+  "feed": "ClickHouse",
+  "title": "ClickHouse releases in numbers: 2026",
+  "link": "https://clickhouse.com/blog/clickhouse-releases-in-numbers-2026",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   ". --> ClickHouse releases in numbers: 2026 | ClickHouse Skip to content Collapse the terminal Copy logo as SVG Download full logo Download logomark Open search Open region selector English Japanese Korean Chinese French Spanish Portuguese Arabic Open menu Products Get started with ClickHouse Cloud for free $300 in trial credits for 30 days to spend at your own pace."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "2f4697e81a262f0d": {
+  "feed": "YC Hacker News",
+  "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
+  "link": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The Global Impact of El Niño, as Shown in NASA Imagery - Yale E360 Close / ← → Search Search Yale Environment 360 Published at the Yale School of the Environment Explore Search About E360 E360 Digest December 30, 2026 The Global Impact of El Niño, as Shown in NASA Imagery Hurricane Lala passing over Hawaii in August. The cyclone brought upwards of 20 inches of rain to parts of the state, while downing trees, damaging bridges, and leaving more than 220,000 people without power."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "9fcadfbba58dd270": {
+  "feed": "YC Hacker News",
+  "title": "Computer, Please",
+  "link": "https://computerplease.dev/",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Computer, please. — computerplease.dev Skip to content computerplease .dev How it works Computer, please . A small Linux computer. It opens with your SSH key. ssh ssh.computerplease.dev Copy That’s the whole signup. Any username works. Port 22. No key? Run ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519 -N \"\" first. Machine preview Key A Key B Disk A notes.txt How it works ."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "5217b11db7ee8e25": {
+  "feed": "YC Hacker News",
+  "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
+  "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "California Outlaws Free AI Tools That Won't Secretly Tag Your Pictures Skip to content ☰ Latest Privacy Speech Tools ▾ Recommended Tools VPN Comparison Bill Tracker Surveillance Map Internet Blocks Tracker Documents Metadata Delete Link Unmasker Take Action ▾ Campaigns Age Verification Digital ID Chat Control Keep Android Open Encryption CBDC Contact your lawmakers USA UK EU Canada Australia Search Sign in Subscribe California Outlaws Free AI Tools That Won't Secretly Tag Your Pictures Lawmakers were warned that a screenshot can wipe the tag off a fake, and that a real photo can end up wearing one."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "6396aec831b3eeb0": {
+  "feed": "YC Hacker News",
+  "title": "Shrooms.md – recreational drugs for your agent",
+  "link": "https://github.com/xraymemory/shrooms.md",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "GitHub - xraymemory/shrooms.md: LOG IN, TURN ON, FREAK OUT · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place."
+  ],
+  "published_on": "2026-12-30"
  }
 }
