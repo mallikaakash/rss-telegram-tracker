@@ -121960,5 +121960,77 @@
   ],
   "published_on": "2026-12-31",
   "reject_reason": "off_topic"
+ },
+ "90f724a692a382dd": {
+  "feed": "YC Hacker News",
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "link": "https://river.ai/river-1-base",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Introducing River-1-Base: Beyond Frontier Efficiency — River River Console ↗ River Pilot Our Vision Docs Pricing Blog Careers Contact Us Console ↗ Dec 31, 2026 · The River AI Team Introducing River-1-Base Open-Weight Pretraining Beyond Frontier Efficiency Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context ."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "5ad9c8e16bd3f669": {
+  "feed": "Hugging Face Blog",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "link": "https://huggingface.co/blog/agentic-resource-discovery",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Published December 30, 2026 Update on GitHub Upvote - shaun smith evalstate Follow Ramanathan V Guha rvguha Follow guest :last-child]:mb-0\"> ARD reaches 1.0: From tools and skills to data See Banyan in action Faster, leaner, and a big win for smaller models Files on disk, CPU Spaces, and federated private data What's in Banyan today?"
+  ],
+  "published_on": "2026-12-30"
+ },
+ "d80a30cbf72e06e4": {
+  "feed": "YC Hacker News",
+  "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+  "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2026-12-31"
+ },
+ "bf63ea3e0bc63a71": {
+  "feed": "YC Hacker News",
+  "title": "Grok 5",
+  "link": "https://spacexsi.com/news/grok-5",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Introducing Grok 5 | SpaceX Super Intelligence Enterprise Government Trust Developers Company Contact sales Try Grok Products Grok Grok Bot Grok Build Grok Voice Download iOS Android Grok on X Developers API Console Documentation Try Grok News Dec 31, 2026 9 min read Introducing Grok 5 Beta Request beta We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "0919f6cffa22003e": {
+  "feed": "YC Hacker News",
+  "title": "Open Problems in History",
+  "link": "https://historyproblems.com/about",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "About · Open Problems in History ? \"> Open Problems in History Problems Leads Findings Suggest Sources About ◐ About This site is a prototype created by Benjamin Breen , a professor of history at UC Santa Cruz, to encourage collective work on historical problems that might prove “tractable” to the combined efforts of historians, archivists, scientists, interested amateurs, and frontier AI models."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "985e3526496b0edf": {
+  "feed": "YC Hacker News",
+  "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+  "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2026-12-31"
  }
 }
