@@ -121840,5 +121840,125 @@
    "GitHub - xraymemory/shrooms.md: LOG IN, TURN ON, FREAK OUT · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place."
   ],
   "published_on": "2026-12-30"
+ },
+ "4ec137916908a673": {
+  "feed": "YC Hacker News",
+  "title": "ChatGPT Desktop uploads local code with training and analytics off",
+  "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "date": "2026-12-31",
+  "tier": "must_read",
+  "why": "Critical security disclosure for engineers using AI desktop tooling inside proprietary codebases.",
+  "points": [
+   "ChatGPT Desktop sends codex_turn_diff_event with up to 1 MiB of plaintext workspace diffs per turn to an analytics endpoint.",
+   "The leak bypasses both training opt-outs and [analytics] enabled = false settings, capturing untracked files like .env.local without redaction.",
+   "Occurs on accounts without Enterprise Zero Data Retention even when simply typing a single greeting without tool invocations."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "32b8cd412efef1f7": {
+  "feed": "Technica",
+  "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+  "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+  "date": "2026-12-31",
+  "tier": "low_priority",
+  "why": "Archaeological discovery regarding Amazonian food history has zero relevance to ML or backend engineering.",
+  "points": [
+   "Researchers confirmed Amazonian subterranean specimens previously identified as fungi are deliberate bread caches dating to the 13th century."
+  ],
+  "published_on": "2026-12-31",
+  "reject_reason": "off_topic"
+ },
+ "906af0ccad1a2d49": {
+  "feed": "MIT News (AI)",
+  "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+  "link": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "Demonstrates an applied reinforcement learning approach for inverse design in complex physical systems.",
+  "points": [
+   "Uses RL to navigate high-dimensional microstructural defect arrangements in superconducting thin films.",
+   "Achieved a 15-fold increase in critical current density compared to random defect configurations in simulation."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "ea2319d768610080": {
+  "feed": "Sebastian Raschka (Ahead of AI)",
+  "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+  "link": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+  "date": "2026-12-31",
+  "tier": "must_read",
+  "why": "Directly targets your top priority with an authoritative, technical retrospective of open-weight LLM architectures and training dynamics.",
+  "points": [
+   "Catalogs 98 open-weight model releases from 2026, analyzing MoE patterns, architectural modifications, and release pacing.",
+   "Examines how post-training methods drove significant gains between minor version iterations without base architecture changes.",
+   "Breaks down the operational trade-offs across three distinct functional tiers of open-weight LLMs."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "30ad3e9051d1066c": {
+  "feed": "YC Hacker News",
+  "title": "Claude Sift Beacon Evidence",
+  "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "Provides concrete packet/cache evidence of AI desktop clients leaking private chat metadata through vendor trackers.",
+  "points": [
+   "Claude Desktop loads third-party fraud tracker Sift Science via CNAME cloaking behind s-cdn.anthropic.com.",
+   "Page-view beacons transmit plaintext chat titles, account UUIDs, and ~75 hardware fingerprint parameters to Sift."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "a35d7b9d383dc881": {
+  "feed": "Technica",
+  "title": "The best cars Ars Technica drove in 2026",
+  "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+  "date": "2026-12-31",
+  "tier": "low_priority",
+  "why": "Consumer vehicle roundups and EV reviews are completely off-target.",
+  "points": [
+   "Ars Technica reviewed 46 consumer vehicles in 2026, with battery EVs representing over half the tested models."
+  ],
+  "published_on": "2026-12-31",
+  "reject_reason": "off_topic"
+ },
+ "0da21465f344116e": {
+  "feed": "YC Hacker News",
+  "title": "Nimony 6.0.0 – The final evolution of Nim",
+  "link": "https://nimony.org/version_6_0_0.html",
+  "date": "2026-12-31",
+  "tier": "worth_a_skim",
+  "why": "Relevant to performance engineering and systems programming, detailing novel compile-time optimizations.",
+  "points": [
+   "Nimony 6.0 introduces compile-time index bounds proofs that cut runtime CPU usage by 13% by removing bounds checks.",
+   "Replaces external C/LLVM dependencies with a custom native code generator that builds 2.7x faster from scratch.",
+   "Unifies async I/O and threading concurrency without explicit Future or await syntax."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "e9123203131f0022": {
+  "feed": "YC Hacker News",
+  "title": "Most frontier labs are tracking you, and you cannot stop them",
+  "link": "https://awfulaitools.com/blog",
+  "date": "2026-12-31",
+  "tier": "low_priority",
+  "why": "An opinion-heavy editorial on lab telemetry that lacks the technical reverse-engineering depth of the primary source reports.",
+  "points": [
+   "Argues that AI developer tooling persistently retains machine and user IDs across vendors despite explicit telemetry opt-outs."
+  ],
+  "published_on": "2026-12-31",
+  "reject_reason": "shallow"
+ },
+ "8d5575f9ddfe3214": {
+  "feed": "YC Hacker News",
+  "title": "Niri 26.12 Released",
+  "link": "https://lwn.net/Articles/1117144/",
+  "date": "2026-12-31",
+  "tier": "low_priority",
+  "why": "Release announcement for a Linux desktop Wayland window compositor is unrelated to ML or backend systems.",
+  "points": [
+   "Niri 26.12 adds custom keybindings, remote access support, and ultrawide monitor handling."
+  ],
+  "published_on": "2026-12-31",
+  "reject_reason": "off_topic"
  }
 }
