@@ -10669,5 +10669,38 @@
   "why": "",
   "points": [],
   "published_on": "2026-12-25"
+ },
+ "d39046fe3cc747f7": {
+  "url": "https://www.mdpi.com/2073-431x/16/1/15",
+  "title": "Low-Bit Activation Compression for Pipeline-Parallel LLM Training over Bandwidth-Constrained Cross-Datacenter Links",
+  "domain": "mdpi.com",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2026-12-31",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-30"
+ },
+ "1f198ae49993217f": {
+  "url": "https://github.com/vllm-project/vllm-project.github.io/pull/454",
+  "title": "[Blog] vLLM-GR in Production: Serving OneTrans at TikTok by wangbin-cs · Pull Request #454 · vllm-project/vllm-project.github.io",
+  "domain": "github.com",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-31",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-12-11"
+ },
+ "b35b638be37753b6": {
+  "url": "https://aymensegni.com/posts/distributed-inference-01-mental-model",
+  "title": "Distributed AI Inference on Kubernetes, Part 1: The Mental Model - AxS's Journal",
+  "domain": "aymensegni.com",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2026-12-31",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "published_on": "2026-11-30"
  }
 }
