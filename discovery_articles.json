@@ -10702,5 +10702,125 @@
   "why": "",
   "points": [],
   "published_on": "2026-11-30"
+ },
+ "2fa93f2178d74df1": {
+  "url": "https://arxiv.org/abs/2611.32294",
+  "title": "DAiSy: Online Data Selection by Adaptive Utility Estimation for LLM Pretraining",
+  "domain": "arxiv.org",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2027-01-01",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-11-24"
+ },
+ "49272b3ce5759ad6": {
+  "url": "https://arxiv.org/html/2611.31790v1",
+  "title": "Byte Patches versus BPE at Matched Data:A Matched-Twin Comparison at 350M Parameters",
+  "domain": "arxiv.org",
+  "query": "An under-the-radar research paper or preprint with a surprising or counter-intuitive finding about scaling laws, tokenizers, or small language models.",
+  "date": "2027-01-01",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-11-24"
+ },
+ "66b454e643dffdad": {
+  "url": "https://supercharleszhu.github.io/posts/2026-11-26-00/",
+  "title": "From FlashAttention-3 to FlashAttention-4: tcgen05, TMEM, 2CTA, and Lazy Rescaling on Blackwell | ZCache",
+  "domain": "supercharleszhu.github.io",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2027-01-01",
+  "tier": "hidden_gem",
+  "why": "Rigorous, low-level technical deep dive into Blackwell SM100 microarchitecture and its fundamental synchronization changes in FlashAttention-4.",
+  "points": [
+   "Details how FA4 moves score and output accumulators out of registers into Tensor Memory (TMEM), turning TMEM into an exchange workspace between Tensor Cores and CUDA warps.",
+   "Explains the decoupled warp specialization where dedicated MMA warps issue tcgen05 instructions while separate warps handle softmax and lazy output rescaling.",
+   "Analyzes cooperative two-CTA MMA execution and early probability handoff to PV prior to full tile completion."
+  ],
+  "published_on": "2026-11-26"
+ },
+ "b02cbeb27234bca4": {
+  "url": "https://ggluo.github.io/blog/flash-attention-2",
+  "title": "The Details of Flash Attention | Guanxiong Luo",
+  "domain": "ggluo.github.io",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2027-01-01",
+  "tier": "solid_find",
+  "why": "Hands-on implementation walkthrough detailing eight progressive CUDA attention kernels with realistic benchmark numbers and useful negative results.",
+  "points": [
+   "Implements eight iterative CUDA kernels achieving a 121.8x speedup over naive attention on an RTX 4500 Ada.",
+   "Explicitly documents and analyzes two specific optimizations that unexpectedly degraded performance.",
+   "Provides an end-to-end breakdown bridging online softmax math with low-level register/shared memory management."
+  ],
+  "published_on": "2026-12-12"
+ },
+ "c854599b2c4006ee": {
+  "url": "https://shilpathota.medium.com/deep-dive-into-inference-engines-part-4-pagedattention-internals-0b86799dd989",
+  "title": "Medium",
+  "domain": "shilpathota.medium.com",
+  "query": "A niche blog post explaining GPU kernel internals or memory layout tricks for transformer inference, written for someone who already knows the basics.",
+  "date": "2027-01-01",
+  "tier": "skip",
+  "why": "Standard Medium tutorial restating well-established PagedAttention and vLLM concepts covered extensively since 2023.",
+  "points": [],
+  "published_on": "2026-12-29",
+  "reject_reason": "shallow"
+ },
+ "e8f718be300c7f49": {
+  "url": "https://arxiv.org/abs/2612.43155",
+  "title": "[2612.43155] SMCCL: Multi-Rank NCCL on a Single GPU",
+  "domain": "arxiv.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2027-01-01",
+  "tier": "hidden_gem",
+  "why": "Fascinating systems research paper presenting an exact single-GPU emulator for multi-rank NCCL communication via SM partitioning.",
+  "points": [
+   "Assigns distinct SM subsets to individual ranks and replaces inter-node transports with GPU global memory buffers without modifying NCCL algorithms.",
+   "Achieves bit-identical FP32 execution for pipeline-parallel GPT runs compared against multi-GPU B200 setups.",
+   "Reduces 8-byte all-reduce latency to 7.8 microseconds (compared to 13.2 microseconds on native NCCL) while validating against 1,142 collective test cases."
+  ],
+  "published_on": "2026-12-27"
+ },
+ "a934a5357346773c": {
+  "url": "https://doi.org/10.1145/3828523.3857136",
+  "title": "Towards High-Throughput Collective Communication via Harnessing PCIe and Dedicated Interconnects | Proceedings of the 2026 ACM SIGOPS Annual Technical Conference",
+  "domain": "doi.org",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2027-01-01",
+  "tier": "skip",
+  "why": "Paywalled/empty ACM landing page snippet containing only author affiliations and metadata without the paper's body or technical findings.",
+  "points": [],
+  "published_on": "2026-11-14",
+  "reject_reason": "shallow"
+ },
+ "05ebaf0dbd5592de": {
+  "url": "https://hotrepo.ai/llm-d/llm-d-router",
+  "title": "llm-d/llm-d-router: Cache- and load-aware LLM inference request routing | HotRepo",
+  "domain": "hotrepo.ai",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2027-01-01",
+  "tier": "skip",
+  "why": "Third-party automated repository summary aggregator page providing high-level marketing descriptions of an open-source router.",
+  "points": [],
+  "published_on": "2026-11-10",
+  "reject_reason": "shallow"
+ },
+ "086648ad1358ef3e": {
+  "url": "https://aitherium.com/blog/our-main-server-died-our-private-cloud-didnt-blink-twice/",
+  "title": "Our Main Server Died. Our Private Cloud Didn't Blink — Twice.",
+  "domain": "aitherium.com",
+  "query": "A deep technical postmortem or war story about running large-scale GPU training or inference infrastructure in production, from a small team or individual, not a big lab's PR blog.",
+  "date": "2027-01-01",
+  "tier": "solid_find",
+  "why": "Practical small-scale infra postmortem exploring real-world failover mechanics and edge cases across a hybrid homelab and cloud mesh.",
+  "points": [
+   "Details failure modes and recovery procedures across a heterogeneous 4-node cluster (RTX 5090, DGX Spark, OptiPlex, Framework Laptop).",
+   "Shares production routing architecture using Headscale WireGuard mesh, Cloudflare tunnels, and an EC2 control core.",
+   "Exposes operational blind spots in textbook high-availability homelab setups during an extended primary host outage."
+  ],
+  "published_on": "2026-12-21"
  }
 }
