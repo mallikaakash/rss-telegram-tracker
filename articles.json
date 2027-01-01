@@ -122032,5 +122032,101 @@
    "Comments"
   ],
   "published_on": "2026-12-31"
+ },
+ "89121f33ffdff5b5": {
+  "feed": "YC Hacker News",
+  "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+  "link": "https://thelastshelf.org/",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The Last Shelf: keep what you read, share what you keep The last shelf standing. Help preserve a piece of human literature. Free and open source, no account needed Find a book Search 157 million books and papers, and download only the one you want. Search Preserve books Some books are almost gone. How much disk space can you lend them? GB Preserve books Some books are almost gone Libraries share their books in big bundles called torrents."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "c530fce9a48a9259": {
+  "feed": "Simon Willison",
+  "title": "Quoting Ben Collins",
+  "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments."
+  ],
+  "published_on": "2027-01-01"
+ },
+ "32cc0a7aa8e26327": {
+  "feed": "YC Hacker News",
+  "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+  "link": "https://github.com/openai/codex/issues/71902",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content · Issue #71902 · openai/codex · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place."
+  ],
+  "published_on": "2027-01-01"
+ },
+ "7e12399281ecf091": {
+  "feed": "Simon Willison",
+  "title": "unkernel",
+  "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "7f856eaa3582717f": {
+  "feed": "YC Hacker News",
+  "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+  "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "REVEALED: Dow quietly dumped record amount of likely cancer-causing toxin into Mississippi River DONATE Replaces Ghost's Sign In link with a normal donation link. =================================================================== --> Code injection -> Site header. Nothing in Site footer. LIVE for everyone. To hide it again, set PREVIEW_ONLY back to true."
+  ],
+  "published_on": "2027-01-01"
+ },
+ "3c8da843a2a499da": {
+  "feed": "Simon Willison",
+  "title": "Grok 5 and River-1-Base",
+  "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models."
+  ],
+  "published_on": "2026-12-31"
+ },
+ "f6fdc2fed6a626c6": {
+  "feed": "YC Hacker News",
+  "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+  "link": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2026-12-30"
+ },
+ "0957f0fed41a830c": {
+  "feed": "YC Hacker News",
+  "title": "Squid reveal a different evolutionary route to complex nervous systems",
+  "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Squid Are Breaking the Rules of How Brains Grow Close Menu Facebook X (Twitter) Instagram Biology Chemistry Earth Health Physics Science Space Technology Facebook X (Twitter) Pinterest YouTube RSS Home » Biology » Squid Are Breaking the Rules of How Brains Grow Biology Squid Are Breaking the Rules of How Brains Grow By Johns Hopkins Medicine December 31, 2026 No Comments 6 Mins Read Facebook Twitter Pinterest Telegram LinkedIn WhatsApp Email Reddit Share Facebook Twitter LinkedIn Pinterest Telegram Email Reddit Euprymna berryi is a small species of bobtail squid native to the Indo-Pacific."
+  ],
+  "published_on": "2026-12-31"
  }
 }
