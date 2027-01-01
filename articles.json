@@ -122128,5 +122128,136 @@
    "Squid Are Breaking the Rules of How Brains Grow Close Menu Facebook X (Twitter) Instagram Biology Chemistry Earth Health Physics Science Space Technology Facebook X (Twitter) Pinterest YouTube RSS Home » Biology » Squid Are Breaking the Rules of How Brains Grow Biology Squid Are Breaking the Rules of How Brains Grow By Johns Hopkins Medicine December 31, 2026 No Comments 6 Mins Read Facebook Twitter Pinterest Telegram LinkedIn WhatsApp Email Reddit Share Facebook Twitter LinkedIn Pinterest Telegram Email Reddit Euprymna berryi is a small species of bobtail squid native to the Indo-Pacific."
   ],
   "published_on": "2026-12-31"
+ },
+ "a6a0e07060c5d23f": {
+  "feed": "YC Hacker News",
+  "title": "localhost has automatic subdomains",
+  "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "Useful backend networking tip for local multi-service testing without configuring /etc/hosts or local certificates.",
+  "points": [
+   "All subdomains under *.localhost automatically resolve to 127.0.0.1 across modern systems.",
+   "Browsers treat *.localhost subdomains as secure contexts, avoiding HTTPS configuration during local service development."
+  ],
+  "published_on": "2027-01-01"
+ },
+ "c963a1607a6f1a90": {
+  "feed": "Technica",
+  "title": "Bacterial debris can reset cells' internal clocks",
+  "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+  "date": "2027-01-01",
+  "tier": "low_priority",
+  "why": "Covers biological cellular biology and circadian rhythms with no relevance to ML, backend systems, or process optimization.",
+  "points": [
+   "Bacterial exposure can shift cellular circadian clocks by up to 12 hours."
+  ],
+  "published_on": "2027-01-01",
+  "reject_reason": "off_topic"
+ },
+ "2d6c79949b3425e5": {
+  "feed": "YC Hacker News",
+  "title": "TRELLIS.3",
+  "link": "https://microsoft.github.io/TRELLIS.3/",
+  "date": "2027-01-01",
+  "tier": "must_read",
+  "why": "Introduces a novel generative modeling architecture using VAE-free flow matching on explicit 3D geometry with composable conditioning.",
+  "points": [
+   "Eliminates VAEs by running 3D flow matching directly on explicit voxel-block geometry (16³ voxels).",
+   "Decouples generation tasks into a unified target-domain formulation conditioned on semantics, spatial cues, and adjacent geometry.",
+   "Designed for agentic inference workflows, allowing incremental generation, local editing, and part decomposition."
+  ],
+  "published_on": "2027-01-01"
+ },
+ "b37f8985f987572a": {
+  "feed": "Technica",
+  "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+  "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+  "date": "2027-01-01",
+  "tier": "low_priority",
+  "why": "Historical human-interest piece about early female NSA programmers with no technical ML or backend engineering depth.",
+  "points": [
+   "Highlights the historical contributions of women programmers at the NSA from the 1960s to 1980s."
+  ],
+  "published_on": "2027-01-01",
+  "reject_reason": "off_topic"
+ },
+ "09e6e4c93d579597": {
+  "feed": "YC Hacker News",
+  "title": "What if the bottleneck is software demand, not supply?",
+  "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+  "date": "2027-01-01",
+  "tier": "worth_a_skim",
+  "why": "Provides a useful product-level perspective for senior engineers on why AI-driven code generation may hit market demand ceilings.",
+  "points": [
+   "App store additions are accelerating while consumer download demand remains flat, pointing to a demand-side bottleneck.",
+   "Faster LLM-driven software production creates little value without finding genuinely underserved user problems."
+  ],
+  "published_on": "2027-01-01"
+ },
+ "2a237d265509a32d": {
+  "feed": "Technica",
+  "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+  "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+  "date": "2027-01-01",
+  "tier": "low_priority",
+  "why": "Entertainment news trailer release with zero relevance to technical engineering priorities.",
+  "points": [
+   "Disney released the trailer for Ahsoka Season 2."
+  ],
+  "published_on": "2027-01-01",
+  "reject_reason": "off_topic"
+ },
+ "5ffcdbc4e94886d9": {
+  "feed": "YC Hacker News",
+  "title": "Public Domain Day 2027 in Literature",
+  "link": "https://standardebooks.org/blog/public-domain-day-2027",
+  "date": "2027-01-01",
+  "tier": "low_priority",
+  "why": "General cultural announcement regarding literary works entering the public domain in 2027.",
+  "points": [
+   "Books published in 1931, including works by Virginia Woolf and William Faulkner, entered the US public domain."
+  ],
+  "published_on": "2027-01-01",
+  "reject_reason": "off_topic"
+ },
+ "a50bf715e48b6c15": {
+  "feed": "Technica",
+  "title": "Strange prehistoric squid was the chunkiest of its kind",
+  "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+  "date": "2027-01-01",
+  "tier": "low_priority",
+  "why": "Paleontology article about prehistoric squid fossils completely unrelated to computing or ML.",
+  "points": [
+   "Fossilized rostrums from the Sundance Formation reveal Wyoteuthis linsterorum, an unusually thick Jurassic cephalopod."
+  ],
+  "published_on": "2027-01-01",
+  "reject_reason": "off_topic"
+ },
+ "ae1f821a8a66da2d": {
+  "feed": "YC Hacker News",
+  "title": "Chongqing on Cyberpunk 35mm",
+  "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+  "date": "2027-01-01",
+  "tier": "low_priority",
+  "why": "Personal travelogue and film photography essay with no software or machine learning content.",
+  "points": [
+   "Explores Chongqing architecture and street scenes using 35mm film photography."
+  ],
+  "published_on": "2027-01-01",
+  "reject_reason": "off_topic"
+ },
+ "b9e991443f396415": {
+  "feed": "Technica",
+  "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+  "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+  "date": "2027-01-01",
+  "tier": "low_priority",
+  "why": "Broad journalistic overview of robotics and autonomous systems deployment lacking architectural or technical depth.",
+  "points": [
+   "High-level recap of physical AI deployments in drones, autonomous vehicles, and warehouse robotics throughout 2026."
+  ],
+  "published_on": "2027-01-01",
+  "reject_reason": "shallow"
  }
 }
