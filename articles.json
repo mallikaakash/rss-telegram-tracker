@@ -122259,5 +122259,84 @@
   ],
   "published_on": "2027-01-01",
   "reject_reason": "shallow"
+ },
+ "fd7000602dea3fcd": {
+  "feed": "YC Hacker News",
+  "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+  "link": "https://ooopsie.dev/",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "Deepens hardware mental models for low-level performance engineering and CPU profiling.",
+  "points": [
+   "Interactive visual simulation of out-of-order execution, register renaming (RAT), branch prediction, and pipeline stages produced with Matt Godbolt.",
+   "Lets users tweak execution unit sizes, cache geometries, and latency models to observe instruction stalls and IPC impacts cycle-by-cycle."
+  ],
+  "published_on": "2027-01-01"
+ },
+ "fad64511b3e03956": {
+  "feed": "Technica",
+  "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+  "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+  "date": "2027-01-02",
+  "tier": "low_priority",
+  "why": "Covers tabletop fluid dynamics experiments in physics, with no relevance to ML or backend engineering.",
+  "points": [
+   "Researchers simulated quantum fluid wakes using soap film between nylon wires."
+  ],
+  "published_on": "2027-01-01",
+  "reject_reason": "off_topic"
+ },
+ "fc8b7ec607a952e3": {
+  "feed": "YC Hacker News",
+  "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+  "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+  "date": "2027-01-02",
+  "tier": "low_priority",
+  "why": "Announcement of digitized public-domain cookbooks from the Internet Archive.",
+  "points": [
+   "Internet Archive released fifty public-domain EPUBs including the 1931 Joy of Cooking."
+  ],
+  "published_on": "2027-01-01",
+  "reject_reason": "off_topic"
+ },
+ "0cd76b46ab14c540": {
+  "feed": "YC Hacker News",
+  "title": "Ask HN: What tools are you using to avoid AI lock in?",
+  "link": "https://news.ycombinator.com/item?id=51147014",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "Offers pragmatic backend perspectives on mitigating LLM vendor lock-in across agentic harnesses and APIs.",
+  "points": [
+   "Engineers emphasize decoupling model providers via SDK abstraction layers and evals rather than relying on heavy orchestration frameworks.",
+   "Harness migration friction primarily stems from vendor-specific MCP integrations and tooling rather than the underlying prompt completions."
+  ],
+  "published_on": "2027-01-01"
+ },
+ "16424d3f7c685a39": {
+  "feed": "YC Hacker News",
+  "title": "Detecting speech without AI in just 18 KiB of C",
+  "link": "https://arxiv.org/abs/2612.49265",
+  "date": "2027-01-02",
+  "tier": "must_read",
+  "why": "A masterclass in performance engineering and classical ML that matches neural network accuracy at a fraction of the compute footprint.",
+  "points": [
+   "Achieves 801x real-time streaming VAD in 1,532 lines of C99 without heap allocation or external runtimes, producing an 18 KiB binary.",
+   "Replaces heavy deep learning weights with 857 closed-form Gaussian parameters (1.29 KiB) using regularized QDA in an 8D Fisher subspace and a two-state HMM.",
+   "Matches or beats Silero v5 on ROC-AUC (0.9764 vs 0.9684) and false alarms at 5% miss while cutting onset/offset latency to 70/60 ms."
+  ],
+  "published_on": "2027-01-01"
+ },
+ "b18fd62b67714a6a": {
+  "feed": "YC Hacker News",
+  "title": "Is there anything left in the dream of cold fusion?",
+  "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+  "date": "2027-01-02",
+  "tier": "low_priority",
+  "why": "Philosophical and historical review of cold fusion physics, unrelated to software infrastructure or ML.",
+  "points": [
+   "Examines the sociology and ongoing experimental work around low-energy nuclear reactions and exotic atoms."
+  ],
+  "published_on": "2027-01-01",
+  "reject_reason": "off_topic"
  }
 }
