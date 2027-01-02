@@ -122338,5 +122338,77 @@
   ],
   "published_on": "2027-01-01",
   "reject_reason": "off_topic"
+ },
+ "abbfb570ef668cab": {
+  "feed": "YC Hacker News",
+  "title": "Stewart Brand has died",
+  "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2027-01-02"
+ },
+ "83307abb14b368f8": {
+  "feed": "Sebastian Raschka (Ahead of AI)",
+  "title": "My AI Predictions for 2027",
+  "link": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Happy New Year! My annual State of LLMs 2026 article got a bit out of hand this time. I ended up with 12,000 words and 48 figures, and I could probably spend several hours talking about all the technical developments from last year. So, for this 20-minute episode, I thought it would be more fun to focus on the predictions. I spend the first few minutes grading my 5 predictions for 2026 (I was fairly generous with the partial credit) and the remainder of the episode on my 5 predictions for 2027."
+  ],
+  "published_on": "2027-01-02"
+ },
+ "e95e6495008e725c": {
+  "feed": "YC Hacker News",
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "2026 in LLMs: The year of tools in a loop Simon Willison’s Weblog Newsletter Sponsored by: Langfuse — Langfuse is the open source platform for agent tracing and evals – set up OTel-native tracing, evaluate and understand your AI agents. Self-host or try Langfuse Cloud 2026 in LLMs: The year of tools in a loop 1st January 2027 2026 was an extraordinary year for LLMs."
+  ],
+  "published_on": "2027-01-02"
+ },
+ "62f44b8fb6c2d371": {
+  "feed": "YC Hacker News",
+  "title": "StarCraft Ghost Full Game Restored (Mostly)",
+  "link": "https://ghost.hack.build",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2027-01-02"
+ },
+ "020ae5a193fc7f69": {
+  "feed": "YC Hacker News",
+  "title": "Blood language: More sweat and tears than proper benchmarking",
+  "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Exposing the \"Blood\" language as marketing trash · GitHub Skip to content --> Search Gists Search Gists All gists Back to GitHub Sign in Sign up Sign in Sign up You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window."
+  ],
+  "published_on": "2027-01-02"
+ },
+ "d9a24dc744926f1f": {
+  "feed": "YC Hacker News",
+  "title": "3D printing: How we print our own server parts",
+  "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "How Hetzner 3D print Custom Server Parts Ask AI AI AI New Inference API With open-weight AI models GPU-Line For AI workloads Need help? Find self service guides, technical details and helpful information in our Docs Dedicated Dedicated Server Finder Find the right server for you AX-Line AMD based performance EX-Line Intel based performance GPU-Line Maximum workloads & ai SX-Line For large amounts of data DX-Line Dell server for heavy computing Server Auction Refurbished dedicated deals Server Auction Save money and do good for the planet with refurbished servers Cloud Cloud Cloud Overview Affordable Cloud Hosting Cost-Optimized Perfect for test environments Regular Performance Best price-performance ratio General Purpose Ideal for business applications European Cloud Lower costs, more data sovereignty – with Hetzner Cloud Storage Storage Object Storage S3-compatible storage Storage Box Cheap backup servers Sovereignty starts with hosting it yourself Start self-hosting with Hetzner Managed Managed Web & Mail Webhosting Simple & cheap web hosting Domain Check Search for domains Registration Robot Domain registration Servers Managed Server Fully managed servers Cloud Storage Storage Share GDPR-compliant storage Need help?"
+  ],
+  "published_on": "2026-12-30"
  }
 }
