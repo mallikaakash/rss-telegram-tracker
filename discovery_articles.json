@@ -10822,5 +10822,98 @@
    "Exposes operational blind spots in textbook high-availability homelab setups during an extended primary host outage."
   ],
   "published_on": "2026-12-21"
+ },
+ "a25e9fdf4e567606": {
+  "url": "https://arxiv.org/abs/2611.26756",
+  "title": "Reinforcement Learning Restores Reasoning after Corrupted SFT",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2027-01-02",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-11-19"
+ },
+ "f01d3ad88ae16f7a": {
+  "url": "https://arxiv.org/abs/2509.04419",
+  "title": "Towards a Unified View of Large Language Model Post-Training",
+  "domain": "arxiv.org",
+  "query": "An obscure but rigorous engineering write-up on post-training techniques for language models: RLHF, GRPO, DPO, or reasoning RL, with real ablations.",
+  "date": "2027-01-02",
+  "tier": "skip",
+  "why": "",
+  "points": [],
+  "reject_reason": "stale",
+  "published_on": "2026-12-01"
+ },
+ "181210e5b3be2dac": {
+  "url": "https://ddigimon.github.io/posts/2026/12/graft/",
+  "title": "Latent Knowledge in LLMs and Data Selection for Continued Pretraining (GRAFT) - Xinnan Dai’s Homepage",
+  "domain": "ddigimon.github.io",
+  "query": "A deeply technical personal blog post explaining a novel trick for LLM pretraining at scale, written by a practitioner rather than a company blog.",
+  "date": "2027-01-02",
+  "tier": "solid_find",
+  "why": "A thoughtful personal research post proposing an interpretability-driven approach (GRAFT) to map latent knowledge graphs and guide LLM continued pretraining data selection.",
+  "points": [
+   "Explores using internal MLP up-projection activations directly rather than training expensive external interpretability probes.",
+   "Models LLM reasoning as traversing paths through an internal graph structure of semantic entities and relations.",
+   "Suggests that later punctuation tokens act as information aggregation anchors across sequence context."
+  ],
+  "published_on": "2026-12-03"
+ },
+ "8a66cb530a793939": {
+  "url": "https://research.elamur.ai/free/en/papers/anthony-2024-demystifying-communication-characteristics-distributed-transformer/",
+  "title": "Demystifying the Communication Characteristics for Distributed",
+  "domain": "research.elamur.ai",
+  "query": "A little-known write-up on distributed training internals - FSDP, tensor or pipeline parallelism, collective communication - with concrete numbers, not a tutorial.",
+  "date": "2027-01-02",
+  "tier": "skip",
+  "why": "This is an automated third-party summary aggregator of an existing 2024 arXiv paper rather than primary research or original commentary.",
+  "points": [],
+  "published_on": "2026-11-20",
+  "reject_reason": "shallow"
+ },
+ "44b09ce064b9be44": {
+  "url": "https://deepwiki.com/kvcache-ai/Mooncake",
+  "title": "kvcache-ai/Mooncake | DeepWiki",
+  "domain": "deepwiki.com",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2027-01-02",
+  "tier": "skip",
+  "why": "This is an automated documentation scraper/mirror of an open-source GitHub repository.",
+  "points": [],
+  "published_on": "2026-12-28",
+  "reject_reason": "shallow"
+ },
+ "d58984f6e5d664b7": {
+  "url": "https://www.kimi.ai/blog/mooncake",
+  "title": "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving",
+  "domain": "kimi.ai",
+  "query": "A hidden-gem GitHub repository with an exceptionally well-written README or design doc about ML systems infrastructure or inference serving.",
+  "date": "2027-01-02",
+  "tier": "solid_find",
+  "why": "An informative production engineering post from Moonshot AI breaking down Mooncake's KV-cache disaggregated serving architecture and transfer benchmarks.",
+  "points": [
+   "Decouples prefill and decode stages while pooling host CPU, DRAM, and SSDs across GPU clusters to relieve KV-cache pressure.",
+   "Achieves 87 GB/s (4x200G RoCE) and 190 GB/s (8x400G RoCE) transfer bandwidth for 40 GB KV-cache chunks, outperforming TCP by up to 4.6x.",
+   "Features topology-aware RDMA routing and automatic multi-NIC failover to increase request handling by 75% under strict SLOs."
+  ],
+  "published_on": "2026-12-30"
+ },
+ "081961edc2908a20": {
+  "url": "https://tsvinc.dev/posts/router-couldnt-tell-reboot-from-deploy/",
+  "title": "My router couldn't tell a reboot from a deploy · tsvinc",
+  "domain": "tsvinc.dev",
+  "query": "A deep technical postmortem or war story about running large-scale GPU training or inference infrastructure in production, from a small team or individual, not a big lab's PR blog.",
+  "date": "2027-01-02",
+  "tier": "hidden_gem",
+  "why": "A delightfully rigorous, hands-on personal infrastructure postmortem debugging distributed lease timeouts, failover logic, and systemd shutdown semantics for a custom multi-GPU routing proxy.",
+  "points": [
+   "Diagnoses how a 15-minute lease designed to survive 0.3-second deploys caused 15 minutes of HTTP 424 model-unavailable outages on routine reboots.",
+   "Explores querying systemd state directly to differentiate a brief process restart from an operating system reboot or planned poweroff.",
+   "Documents practical edge cases in standby node failovers for localized LLM inference routing across consumer GPUs."
+  ],
+  "published_on": "2026-11-14"
  }
 }
