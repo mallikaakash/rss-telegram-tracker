@@ -122410,5 +122410,77 @@
    "How Hetzner 3D print Custom Server Parts Ask AI AI AI New Inference API With open-weight AI models GPU-Line For AI workloads Need help? Find self service guides, technical details and helpful information in our Docs Dedicated Dedicated Server Finder Find the right server for you AX-Line AMD based performance EX-Line Intel based performance GPU-Line Maximum workloads & ai SX-Line For large amounts of data DX-Line Dell server for heavy computing Server Auction Refurbished dedicated deals Server Auction Save money and do good for the planet with refurbished servers Cloud Cloud Cloud Overview Affordable Cloud Hosting Cost-Optimized Perfect for test environments Regular Performance Best price-performance ratio General Purpose Ideal for business applications European Cloud Lower costs, more data sovereignty – with Hetzner Cloud Storage Storage Object Storage S3-compatible storage Storage Box Cheap backup servers Sovereignty starts with hosting it yourself Start self-hosting with Hetzner Managed Managed Web & Mail Webhosting Simple & cheap web hosting Domain Check Search for domains Registration Robot Domain registration Servers Managed Server Fully managed servers Cloud Storage Storage Share GDPR-compliant storage Need help?"
   ],
   "published_on": "2026-12-30"
+ },
+ "b0435c4e735a9c9c": {
+  "feed": "YC Hacker News",
+  "title": "CoMaps release 2026.12.27 – Indoor maps",
+  "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "--> Release 2026.12.27 - Indoor maps and a further improved dark mode | CoMaps --> DE CoMaps Community Donate News Help About Us EN There are no translations available for this page Get Involved Donate Contribute Code Add Place Info Freedom Awaits Download now Google Play App Store F-Droid App Gallery --> Download Release 2026.12.27 - Indoor maps and a further improved dark mode 27 December 2026 The CoMaps Team Release Available on : App Store | F-Droid | Google Play | Flathub | Codeberg ."
+  ],
+  "published_on": "2027-01-02"
+ },
+ "f0a85c1f0d09ad2c": {
+  "feed": "Simon Willison",
+  "title": "No more trivial problems",
+  "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents"
+  ],
+  "published_on": "2027-01-02"
+ },
+ "0646df5656e053bb": {
+  "feed": "YC Hacker News",
+  "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+  "link": "https://42-decks.vercel.app/",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2027-01-02"
+ },
+ "9ecd87c61efea270": {
+  "feed": "YC Hacker News",
+  "title": "Old Dell Optiplex running 27B model at 15 tps",
+  "link": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Dell Optiplex 9010 as an AI server – George's Techblog Skip to content George's Techblog George Georgovassilis writes about information technology architecture Dell Optiplex 9010 as an AI server George Georgovassilis AI , hardware , linux 31 Dec 2026 Inside the Dell Optiplex 9010: Corsair TX550M power supply and two NVIDIA P106-100 cards fitted at the bottom of the case."
+  ],
+  "published_on": "2027-01-02"
+ },
+ "3d2dec59bf165b86": {
+  "feed": "YC Hacker News",
+  "title": "Amazon loads its lorries onto trains to cross the Alps",
+  "link": "https://www.railwaypro.com/wp/amazon-loads-its-lorries-onto-trains-to-cross-the-alps/",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "Comments"
+  ],
+  "published_on": "2026-12-30"
+ },
+ "f247011b80db75c4": {
+  "feed": "YC Hacker News",
+  "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+  "link": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+  "date": "2027-01-02",
+  "tier": "worth_a_skim",
+  "why": "",
+  "points": [
+   "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again. Skip to content ☰ Latest Privacy Speech Tools ▾ Recommended Tools VPN Comparison Bill Tracker Surveillance Map Internet Blocks Tracker Documents Metadata Delete Link Unmasker Take Action ▾ Campaigns Age Verification Digital ID Chat Control Keep Android Open Encryption CBDC Contact your lawmakers USA UK EU Canada Australia Search Sign in Subscribe France Wants More ID Checks."
+  ],
+  "published_on": "2027-01-02"
  }
 }
